@@ -1,5 +1,116 @@
 [
  {
+  "id": "W7240029253",
+  "doi": "10.1108/srj-03-2025-0267",
+  "title": "The fraud triangle and greenwashing in environmentally sensitive sector companies in Southeast Asia",
+  "authors": [
+   "Yani Zulvina",
+   "Djoko Suhardjanto",
+   "Setianingtyas Honggowati",
+   "Wahyu Widarjo"
+  ],
+  "journal": "Social Responsibility Journal",
+  "journal_id": "srj",
+  "year": 2026,
+  "published": "2026-11-27",
+  "type": "article",
+  "language": "en",
+  "stream": "adjacent",
+  "terms": {
+   "adjacent": [
+    "greenwashing"
+   ]
+  },
+  "has_abstract": true,
+  "mentions_sustainability": true,
+  "first_seen": "2026-11-30"
+ },
+ {
+  "id": "W7239782802",
+  "doi": "10.1016/j.jenvman.2026.131434",
+  "title": "Modelling integrated rewilding and fire management strategies to enhance long-term carbon dynamics under climate change",
+  "authors": [
+   "Gian Luca Spadoni",
+   "S. Djacenko",
+   "C. Passamani",
+   "F.W. Rainsford",
+   "Silvio Daniele Oggioni",
+   "Núria Aquilué",
+   "Adrián Regos",
+   "José V. Moris",
+   "Antonio Tomao",
+   "Natalie Piazza",
+   "L.M.W. Rossi",
+   "Giorgio Alberti"
+  ],
+  "journal": "Journal of Environmental Management",
+  "journal_id": "jem",
+  "year": 2026,
+  "published": "2026-11-25",
+  "type": "article",
+  "language": "en",
+  "stream": "adjacent",
+  "terms": {
+   "adjacent": [
+    "business-as-usual"
+   ]
+  },
+  "has_abstract": true,
+  "mentions_sustainability": false,
+  "first_seen": "2026-11-30"
+ },
+ {
+  "id": "W4406428497",
+  "doi": "10.1016/j.jenvman.2025.124104",
+  "title": "Assessing the ecological and economic transformation pathways of plastic production system",
+  "authors": [
+   "Ibrahim Issifu",
+   "Ilyass Dahmouni",
+   "U. Rashid Sumaila"
+  ],
+  "journal": "Journal of Environmental Management",
+  "journal_id": "jem",
+  "year": 2025,
+  "published": "2025-01-13",
+  "type": "article",
+  "language": "en",
+  "stream": "adjacent",
+  "terms": {
+   "adjacent": [
+    "business-as-usual"
+   ]
+  },
+  "has_abstract": true,
+  "mentions_sustainability": false,
+  "first_seen": "2026-11-30"
+ },
+ {
+  "id": "W4224251724",
+  "doi": "10.1016/j.jenvman.2022.115024",
+  "title": "Changes in water use and wastewater generation influenced by the COVID-19 pandemic: A case study of China",
+  "authors": [
+   "Xuexiu Jia",
+   "Khurram Shahzad",
+   "Jiří Jaromír Klemeš",
+   "Xiaoping Jia"
+  ],
+  "journal": "Journal of Environmental Management",
+  "journal_id": "jem",
+  "year": 2022,
+  "published": "2022-04-07",
+  "type": "article",
+  "language": "en",
+  "stream": "adjacent",
+  "terms": {
+   "adjacent": [
+    "business-as-usual"
+   ]
+  },
+  "has_abstract": false,
+  "mentions_sustainability": false,
+  "first_seen": "2026-11-30"
+ },
+ {
   "id": "W7236680905",
   "doi": "10.1002/bse.71880",
   "title": "Green Marketing Research: An Umbrella Review of Systematic Reviews and Bibliometric Analyses With an Integrated Future Research Agenda",
@@ -280,7 +391,7 @@
   "authors": [
    "O. Oladiran",
    "P. Hallam",
-   "S. Taneja",
+   "Shilpa Taneja",
    "H. Westlake",
    "M. Abbas"
   ],
@@ -2040,7 +2151,7 @@
   "authors": [
    "Lhassan Essajide",
    "Slimane Ed‐Dafali",
-   "Hicham Sbai",
+   "Hicham Sbaï",
    "Khaled Hussainey"
   ],
   "journal": "Business Strategy and the Environment",
@@ -2237,7 +2348,7 @@
  {
   "id": "W7163353021",
   "doi": "10.1002/csr.70736",
-  "title": "Engineering CEOs , Sustainability Performance, and Greenwashing: Evidence From Australian Listed Firms",
+  "title": "Engineering CEOs, Sustainability Performance, and Greenwashing: Evidence From Australian Listed Firms",
   "authors": [
    "Sulochana Dissanayake",
    "R.M.N.C. Swarnapali"
@@ -2383,7 +2494,8 @@
   },
   "has_abstract": false,
   "mentions_sustainability": true,
-  "first_seen": "2026-11-17"
+  "first_seen": "2026-11-17",
+  "missing_since": "2026-11-30"
  },
  {
   "id": "W7162102458",
@@ -2700,7 +2812,7 @@
   "title": "Environmental and cost trade-offs uncertainty in ecodesign: a new approach to communicate life cycle impacts",
   "authors": [
    "Carlos Hernandez",
-   "L. C. Dias",
+   "Luís Cândido Dias",
    "Carla Rodrigues",
    "Fausto Miguel Cereja Seixas Freire"
   ],
@@ -3342,7 +3454,7 @@
   "title": "Classification of the EU taxonomy for sustainable activities among other sustainable finance taxonomies worldwide",
   "authors": [
    "Sarina Achterfeldt",
-   "M. Traverso"
+   "Marzia Traverso"
   ],
   "journal": "Clean Technologies and Environmental Policy",
   "journal_id": "ctep",
@@ -3587,7 +3699,7 @@
    ]
   },
   "has_abstract": true,
-  "mentions_sustainability": true,
+  "mentions_sustainability": false,
   "first_seen": "2026-11-17"
  },
  {
@@ -3696,7 +3808,7 @@
  {
   "id": "W7119534877",
   "doi": "10.1002/csr.70399",
-  "title": "Corporate Social Responsibility ( CSR ) in Mining: An Integrated Institutional and Agency Theory Perspective",
+  "title": "Corporate Social Responsibility (CSR) in Mining: An Integrated Institutional and Agency Theory Perspective",
   "authors": [
    "Felipe Moura Oliveira",
    "Elaine Aparecida da Silva"
@@ -4137,7 +4249,7 @@
   "authors": [
    "Ones Amri",
    "Davide Calandra",
-   "Paolo Pietro Biancone",
+   "Paolo Biancone",
    "Hasna Chaibi"
   ],
   "journal": "Corporate Social Responsibility and Environmental Management",
@@ -6102,7 +6214,7 @@
    "Shikha Daga",
    "Kiran Yadav",
    "Dharmendra Singh",
-   "Dragan Pamucar",
+   "Dragan Stevan Pamucar",
    "Vladimir Šimić"
   ],
   "journal": "Journal of Environmental Management",
@@ -6405,7 +6517,7 @@
  {
   "id": "W4406450535",
   "doi": "10.1002/csr.3098",
-  "title": "Seaweed Aquaculture for Carbon Farming: An Assessment Under the EU 's QU .A.L. ITY (Quantification, Additionality, Long‐Term Storage, Sustainability) Framework",
+  "title": "Seaweed Aquaculture for Carbon Farming: An Assessment Under the EU 's QU.A.L. ITY (Quantification, Additionality, Long‐Term Storage, Sustainability) Framework",
   "authors": [
    "Adam D. Hughes",
    "Jeffrey R. Fedenko",
@@ -8526,7 +8638,7 @@
  {
   "id": "W4392018507",
   "doi": "10.1002/csr.2748",
-  "title": "ESG , ESG rating divergence and earnings management: Evidence from China",
+  "title": "ESG, ESG rating divergence and earnings management: Evidence from China",
   "authors": [
    "Zhihong Mao",
    "Siyang Wang",
@@ -9228,7 +9340,7 @@
    "Fernando Caixeta Lisboa",
    "Pedro Manuel Saraiva",
    "Fausto Miguel Cereja Seixas Freire",
-   "Anakalo A. Shitandi"
+   "Anakalo Shitandi"
   ],
   "journal": "Journal of Cleaner Production",
   "journal_id": "jclp",
@@ -10553,6 +10665,35 @@
   "first_seen": "2026-11-17"
  },
  {
+  "id": "W4294646914",
+  "doi": "10.1016/j.jenvman.2022.116134",
+  "title": "Trajectories of Wildfire Behavior Under Climate Change. Can Forest Management Mitigate the Increasing Hazard?",
+  "authors": [
+   "Lauma Elza Miezïte",
+   "Aitor Améztegui",
+   "Miquel De Cáceres",
+   "Lluís Coll",
+   "Alejandra Morán‐Ordóñez",
+   "Cristina Vega‐García",
+   "Marcos Rodrígues"
+  ],
+  "journal": "Journal of Environmental Management",
+  "journal_id": "jem",
+  "year": 2022,
+  "published": "2022-09-05",
+  "type": "article",
+  "language": "en",
+  "stream": "adjacent",
+  "terms": {
+   "adjacent": [
+    "business-as-usual"
+   ]
+  },
+  "has_abstract": true,
+  "mentions_sustainability": false,
+  "first_seen": "2026-11-17"
+ },
+ {
   "id": "W4294131786",
   "doi": "10.1016/j.jclepro.2022.133914",
   "title": "Evaluating the future terrestrial ecosystem contributions to carbon neutrality in Qinghai-Tibet Plateau",
@@ -10696,7 +10837,7 @@
    "Petra A. Nylund",
    "Nivedita Agarwal",
    "Carina Probst",
-   "Alexander Brem"
+   "Alexander Michael Brem"
   ],
   "journal": "Journal of Cleaner Production",
   "journal_id": "jclp",
@@ -11100,35 +11241,6 @@
   "first_seen": "2026-11-17"
  },
  {
-  "id": "W4294646914",
-  "doi": "10.1016/j.jenvman.2022.116134",
-  "title": "Trajectories of Wildfire Behavior Under Climate Change. Can Forest Management Mitigate the Increasing Hazard?",
-  "authors": [
-   "Lauma Elza Miezïte",
-   "Aitor Améztegui",
-   "Miquel De Cáceres",
-   "Lluís Coll",
-   "Alejandra Morán‐Ordóñez",
-   "Cristina Vega‐García",
-   "Marcos Rodrígues"
-  ],
-  "journal": "Journal of Environmental Management",
-  "journal_id": "jem",
-  "year": 2022,
-  "published": "2022-01-01",
-  "type": "article",
-  "language": "en",
-  "stream": "adjacent",
-  "terms": {
-   "adjacent": [
-    "business-as-usual"
-   ]
-  },
-  "has_abstract": true,
-  "mentions_sustainability": false,
-  "first_seen": "2026-11-17"
- },
- {
   "id": "W3216341992",
   "doi": "10.1016/j.jenvman.2021.114137",
   "title": "Integral analysis of environmental and economic performance of combined agricultural intensification & bioenergy production in the Orinoquia region",
@@ -11370,7 +11482,7 @@
   "doi": "10.1016/j.jclepro.2021.128377",
   "title": "Environmental performance of bioplastic packaging on fresh food produce: A consequential life cycle assessment",
   "authors": [
-   "George Bishop",
+   "George D. Bishop",
    "David Styles",
    "Piet N.L. Lens"
   ],
@@ -14597,7 +14709,8 @@
   },
   "has_abstract": true,
   "mentions_sustainability": true,
-  "first_seen": "2026-11-17"
+  "first_seen": "2026-11-17",
+  "missing_since": "2026-11-30"
  },
  {
   "id": "W2170758224",
@@ -14810,7 +14923,7 @@
    "Dorothea Kleine",
    "M. das Gracas Brightwell",
    "Nurjk Agloni",
-   "Rita Afonso",
+   "Rita de Cassia Monteiro Afonso",
    "Roberto Bartholo"
   ],
   "journal": "Journal of Cleaner Production",
@@ -14909,7 +15022,7 @@
   "title": "Climate policy under sustainable discounted utilitarianism",
   "authors": [
    "Simon Dietz",
-   "Geir B. Asheim"
+   "Geir Bjarne Asheim"
   ],
   "journal": "Journal of Environmental Economics and Management",
   "journal_id": "jeem",
