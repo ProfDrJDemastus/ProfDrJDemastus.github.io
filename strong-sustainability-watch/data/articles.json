@@ -1,5 +1,159 @@
 [
  {
+  "id": "W7134121695",
+  "doi": "10.1016/j.ecolecon.2026.109322",
+  "url": "https://doi.org/10.1016/j.ecolecon.2026.109322",
+  "title": "The race between technological progress and degrowth",
+  "authors": [
+   "Marc Morgan",
+   "Marco Ranaldi"
+  ],
+  "journal": "Ecological Economics",
+  "journal_id": "ee",
+  "quartile": "Q1",
+  "published": "2026-11-28",
+  "type": "article",
+  "added": "2026-11-30",
+  "abstract": "This paper introduces novel applications of the Kaya identity to assess the drivers of global greenhouse gas emissions. Drawing on counterfactual emission-reduction scenarios, we quantify the adjustments in technology and economic growth required to remain within the IPCC’s 2 °C carbon budget by 2050 and explore their distributional implications. Our results reveal a race between technological progress and degrowth pathways, mediated by inequalities between rich and poor countries. Building on this analysis, we develop a simple analytical model that formalizes the trade-off under conditions of global inequality. To place these transformations in historical perspective, we compare them with episodes of war, epidemics, economic crisis, and rapid technological change that provide benchmarks for the scale of adjustment implied by a binding carbon budget. Historical evidence suggests that emissions reductions of the required magnitude have more often been associated with contractions in output than with technological improvement. Production would need to decarbonize at a rate two to three times faster than any historical precedent for the world to remain on a 2 °C pathway without sacrificing economic growth.",
+  "keywords": [
+   "Kaya identity",
+   "greenhouse gas emissions",
+   "carbon balance",
+   "technological change",
+   "consumption behaviour",
+   "global inequality",
+   "planetary sustainability",
+   "ecological constraints"
+  ],
+  "cited": [],
+  "score": 6.3,
+  "terms": [
+   "degrowth"
+  ],
+  "theories": [
+   {
+    "id": "degrowth",
+    "why": [
+     "mentions \"degrowth\""
+    ]
+   }
+  ],
+  "watched": []
+ },
+ {
+  "id": "W7240241739",
+  "doi": "10.1007/s10551-026-06526-y",
+  "url": "https://doi.org/10.1007/s10551-026-06526-y",
+  "title": "Between Scarcity and Virtue: How Collective Memory Shapes Organizational Capacity for Sufficiency Ethics",
+  "authors": [
+   "Saheli Nath"
+  ],
+  "journal": "Journal of Business Ethics",
+  "journal_id": "jbe",
+  "quartile": "Q1",
+  "published": "2026-11-27",
+  "type": "article",
+  "added": "2026-11-30",
+  "abstract": "",
+  "keywords": [
+   "collective memory",
+   "scarcity",
+   "virtue",
+   "Weberian ideal type",
+   "ecosystem boundaries",
+   "sustainability transitions",
+   "business ethics"
+  ],
+  "cited": [
+   "W1517861947",
+   "W4386706488",
+   "W7161033982"
+  ],
+  "score": 4.6,
+  "terms": [
+   "sufficiency"
+  ],
+  "theories": [
+   {
+    "id": "sufficiency-post-growth-organizing",
+    "why": [
+     "cites Bocken & Short 2016",
+     "cites Gossen et al. 2026"
+    ]
+   },
+   {
+    "id": "planetary-boundaries",
+    "why": [
+     "cites Richardson et al. 2023"
+    ]
+   }
+  ],
+  "watched": []
+ },
+ {
+  "id": "W7238894131",
+  "doi": "10.1007/s10551-026-06522-2",
+  "url": "https://doi.org/10.1007/s10551-026-06522-2",
+  "title": "Upholding Sufficiency-Ethical Practices: Insights from a Sufficiency-Oriented Community in Ecuador",
+  "authors": [
+   "Heidy Montero",
+   "Manon Dominique Rosalie Filler",
+   "Laura Olkkonen"
+  ],
+  "journal": "Journal of Business Ethics",
+  "journal_id": "jbe",
+  "quartile": "Q1",
+  "published": "2026-11-23",
+  "type": "article",
+  "added": "2026-11-30",
+  "abstract": "The concept of sufficiency presents a compelling alternative to the dominant paradigm of unrestrained economic growth and resource exploitation, emphasizing the importance of achieving a balance between needs and wants to ensure well-being within planetary boundaries. With intensifying ecological and social pressures, sufficiency offers not only a theoretical critique of unlimited growth but also a practical framework for moving toward sustainable lifestyles. Prior research, while examining sufficiency through practices like goods repair and seasonal consumption, has inadequately addressed the ethical grounding of these practices, despite the fact that practices are the means by which ethical principles become visible. To address this gap, this study investigates how ethical virtues serve as organizing principles for sufficiency practices, drawing on social practice theory to bridge virtue ethics and sufficiency. Utilizing qualitative data obtained from an Ecuadorian non-profit organization, we develop a process model that explains how sufficiency-ethical practices are established, formalized, disseminated and upheld. This work extends the literature on the intersection of sufficiency and ethics by providing a comprehensive exploration of organizational virtues as organizing principles for sufficiency practices and by shedding light on the potential for fostering sufficiency-oriented communities that enhance resilience, justice, solidarity and environmental stewardship.",
+  "keywords": [
+   "sufficiency",
+   "moral virtues",
+   "social practice theory",
+   "virtue ethics",
+   "sustainable living",
+   "needs and wants",
+   "organizational virtue",
+   "nonprofit organizations",
+   "Ecuador",
+   "resilience",
+   "solidarity",
+   "environmental stewardship"
+  ],
+  "cited": [
+   "W1517861947",
+   "W2894770321"
+  ],
+  "score": 6.2,
+  "terms": [
+   "planetary boundaries",
+   "sufficiency"
+  ],
+  "theories": [
+   {
+    "id": "sufficiency-post-growth-organizing",
+    "why": [
+     "mentions \"sufficiency-oriented\"",
+     "cites Bocken & Short 2016"
+    ]
+   },
+   {
+    "id": "ecological-economics",
+    "why": [
+     "cites Bonnedahl & Heikkurinen 2018"
+    ]
+   },
+   {
+    "id": "planetary-boundaries",
+    "why": [
+     "mentions \"planetary boundaries\""
+    ]
+   }
+  ],
+  "watched": []
+ },
+ {
   "id": "W7237862083",
   "doi": "10.1007/s10551-026-06525-z",
   "url": "https://doi.org/10.1007/s10551-026-06525-z",
