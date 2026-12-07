@@ -1,5 +1,104 @@
 [
  {
+  "id": "W7242242482",
+  "doi": "10.1002/csr.71216",
+  "title": "Circular Economy and Sustainable Supply Chains: A Review of Concepts, Drivers, Barriers, Sectoral Applications, and an Agenda for Future Research",
+  "authors": [
+   "Ahsan Habib"
+  ],
+  "journal": "Corporate Social Responsibility and Environmental Management",
+  "journal_id": "csrem",
+  "year": 2026,
+  "published": "2026-12-02",
+  "type": "article",
+  "language": "en",
+  "stream": "adjacent",
+  "terms": {
+   "adjacent": [
+    "greenwashing"
+   ]
+  },
+  "has_abstract": true,
+  "mentions_sustainability": true,
+  "first_seen": "2026-12-07"
+ },
+ {
+  "id": "W7242094831",
+  "doi": "10.1016/j.tourman.2026.105585",
+  "title": "Scalable Regenerative Tourism: Post-growth scaling pathways from change to transformation",
+  "authors": [
+   "Matias Thuen Jørgensen",
+   "Flemming Søgaard Sørensen",
+   "Jordi Vegas Macias"
+  ],
+  "journal": "Tourism Management",
+  "journal_id": "tm",
+  "year": 2026,
+  "published": "2026-12-02",
+  "type": "article",
+  "language": "en",
+  "stream": "adjacent",
+  "terms": {
+   "adjacent": [
+    "greenwashing"
+   ]
+  },
+  "has_abstract": true,
+  "mentions_sustainability": false,
+  "first_seen": "2026-12-07"
+ },
+ {
+  "id": "W7242565794",
+  "doi": "10.1016/j.jclepro.2026.150090",
+  "title": "Artificial intelligence and corporate greenwashing: The role of firm productivity and green innovation",
+  "authors": [
+   "Khalid M. Al-Harbi",
+   "Brahim Bergougui",
+   "Abdulrahman Alomair",
+   "Abdulaziz Saud Al Naim"
+  ],
+  "journal": "Journal of Cleaner Production",
+  "journal_id": "jclp",
+  "year": 2026,
+  "published": "2026-12-01",
+  "type": "article",
+  "language": "en",
+  "stream": "adjacent",
+  "terms": {
+   "adjacent": [
+    "greenwashing"
+   ]
+  },
+  "has_abstract": true,
+  "mentions_sustainability": true,
+  "first_seen": "2026-12-07"
+ },
+ {
+  "id": "W4310225075",
+  "doi": "10.2139/ssrn.4292038",
+  "title": "Greening the Greenwashers – How to Push Greenwashers Towards More Sustainable Trajectories",
+  "authors": [
+   "Dejan Glavas",
+   "Gilles Grolleau",
+   "Naoufel Mzoughi"
+  ],
+  "journal": "Journal of Cleaner Production",
+  "journal_id": "jclp",
+  "year": 2022,
+  "published": "2022-11-28",
+  "type": "article",
+  "language": "en",
+  "stream": "adjacent",
+  "terms": {
+   "adjacent": [
+    "greenwashing"
+   ]
+  },
+  "has_abstract": false,
+  "mentions_sustainability": true,
+  "first_seen": "2026-12-07"
+ },
+ {
   "id": "W7240029253",
   "doi": "10.1108/srj-03-2025-0267",
   "title": "The fraud triangle and greenwashing in environmentally sensitive sector companies in Southeast Asia",
@@ -32,7 +131,7 @@
   "authors": [
    "Gian Luca Spadoni",
    "S. Djacenko",
-   "C. Passamani",
+   "Cinzia Passamani",
    "F.W. Rainsford",
    "Silvio Daniele Oggioni",
    "Núria Aquilué",
@@ -40,7 +139,7 @@
    "José V. Moris",
    "Antonio Tomao",
    "Natalie Piazza",
-   "L.M.W. Rossi",
+   "Lorenzo Matteo Walter Rossi",
    "Giorgio Alberti"
   ],
   "journal": "Journal of Environmental Management",
@@ -392,7 +491,7 @@
    "O. Oladiran",
    "P. Hallam",
    "Shilpa Taneja",
-   "H. Westlake",
+   "Henrie Westlake",
    "M. Abbas"
   ],
   "journal": "Business Strategy and the Environment",
@@ -6194,7 +6293,7 @@
   "journal_id": "jclp",
   "year": 2025,
   "published": "2025-03-17",
-  "type": "article",
+  "type": "review",
   "language": "en",
   "stream": "adjacent",
   "terms": {
@@ -7813,7 +7912,7 @@
   "journal_id": "jclp",
   "year": 2024,
   "published": "2024-08-16",
-  "type": "article",
+  "type": "review",
   "language": "en",
   "stream": "adjacent",
   "terms": {
@@ -9364,7 +9463,7 @@
   "title": "Two interventions for mitigating the harms of greenwashing on consumer perceptions",
   "authors": [
    "Ravi Dutta‐Powell",
-   "Joshua Ju-suk Rhee",
+   "Joshua J. Rhee",
    "Saul Wodak"
   ],
   "journal": "Business Strategy and the Environment",
@@ -10494,7 +10593,7 @@
  {
   "id": "W4304192477",
   "doi": "10.1108/srj-03-2022-0113",
-  "title": "Biodiversity management approaches in small and innovative businesses: insights from asystems thinkingperspective",
+  "title": "Biodiversity management approaches in small and innovative businesses: insights from a systems thinking perspective",
   "authors": [
    "Riccardo Torelli",
    "Federica Balluchi"
@@ -10667,7 +10766,7 @@
  {
   "id": "W4294646914",
   "doi": "10.1016/j.jenvman.2022.116134",
-  "title": "Trajectories of Wildfire Behavior Under Climate Change. Can Forest Management Mitigate the Increasing Hazard?",
+  "title": "Trajectories of wildfire behavior under climate change. Can forest management mitigate the increasing hazard?",
   "authors": [
    "Lauma Elza Miezïte",
    "Aitor Améztegui",
@@ -11776,7 +11875,7 @@
   "journal_id": "jclp",
   "year": 2021,
   "published": "2021-03-28",
-  "type": "article",
+  "type": "review",
   "language": "en",
   "stream": "core",
   "terms": {
@@ -12787,6 +12886,31 @@
   "terms": {
    "adjacent": [
     "greenwashing"
+   ]
+  },
+  "has_abstract": false,
+  "mentions_sustainability": false,
+  "first_seen": "2026-11-17"
+ },
+ {
+  "id": "W2527594252",
+  "doi": "10.1016/j.jeem.2019.102290",
+  "title": "Resolving intergenerational conflict over the environment under the Pareto criterion",
+  "authors": [
+   "Torben M. Andersen",
+   "Joydeep Bhattacharya",
+   "Pan Liu"
+  ],
+  "journal": "Journal of Environmental Economics and Management",
+  "journal_id": "jeem",
+  "year": 2019,
+  "published": "2019-12-31",
+  "type": "article",
+  "language": "en",
+  "stream": "adjacent",
+  "terms": {
+   "adjacent": [
+    "business-as-usual"
    ]
   },
   "has_abstract": false,
@@ -14510,31 +14634,6 @@
    ]
   },
   "has_abstract": true,
-  "mentions_sustainability": false,
-  "first_seen": "2026-11-17"
- },
- {
-  "id": "W2527594252",
-  "doi": "10.2139/ssrn.2851346",
-  "title": "Resolving Intergenerational Conflict Over the Environment Under the Pareto Criterion",
-  "authors": [
-   "Torben M. Andersen",
-   "Joydeep Bhattacharya",
-   "Pan Liu"
-  ],
-  "journal": "Journal of Environmental Economics and Management",
-  "journal_id": "jeem",
-  "year": 2016,
-  "published": "2016-01-01",
-  "type": "article",
-  "language": "en",
-  "stream": "adjacent",
-  "terms": {
-   "adjacent": [
-    "business-as-usual"
-   ]
-  },
-  "has_abstract": false,
   "mentions_sustainability": false,
   "first_seen": "2026-11-17"
  },

@@ -82,5 +82,33 @@
   },
   "issns_with_no_results": [],
   "capped": []
+ },
+ {
+  "date": "2026-12-07",
+  "first_run": false,
+  "ok": true,
+  "requests": 326,
+  "retrieved": 2287,
+  "records": 624,
+  "core": 76,
+  "adjacent": 548,
+  "new": 4,
+  "per_journal": {
+   "bas": 5,
+   "bse": 163,
+   "ce": 3,
+   "ctep": 8,
+   "csrem": 102,
+   "jclp": 187,
+   "jeem": 8,
+   "jem": 79,
+   "oae": 12,
+   "srj": 16,
+   "jri": 3,
+   "sampj": 31,
+   "tm": 5
+  },
+  "issns_with_no_results": [],
+  "capped": []
  }
 ]
