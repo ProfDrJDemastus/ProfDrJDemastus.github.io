@@ -1,5 +1,182 @@
 [
  {
+  "id": "W7242106142",
+  "doi": "10.1016/j.ecolecon.2026.109324",
+  "url": "https://doi.org/10.1016/j.ecolecon.2026.109324",
+  "title": "Comparing ecological economics and employment relations perspectives on working time reduction: towards a joint research agenda",
+  "authors": [
+   "Gina Moran",
+   "Milena Büchs",
+   "Vera Trappmann"
+  ],
+  "journal": "Ecological Economics",
+  "journal_id": "ee",
+  "quartile": "Q1",
+  "published": "2026-12-02",
+  "type": "article",
+  "added": "2026-12-07",
+  "abstract": "Working time (WT) exists at a critical intersection between ecology, society, and the economy. Working time reduction (WTR) is a key policy proposal and research focus within both Ecological Economics (EE) and Employment Relations (ER). While EE examines the ecological embeddedness of economies, ER examines the experience, contestation and regulation of the employment relationship. Despite the potential complementarities between these fields, research has yet to identify synergies that could yield a more holistic and transformative research agenda for WTR. We conduct a semi-systematic literature review of the EE and ER literatures on WTR, comparing how they discuss several key themes including how WTR relates to economic growth and capitalism, how WTR is justified, and what policies are seen as necessary complements to WTR. A key difference underlying EE and ER’s positions is their perspectives on growth and justification for WTR: EE largely supports post-growth, therefore viewing WTR as necessary to protect employment in a context of increasing productivity and planned de/post-growth to bring the economies of rich countries to a sustainable scale; whereas ER views WTR as necessary to protect employment in the context of productivity gains and economic recession/stagnation. These perspectives also influence whether they believe WTR should come with reductions in incomes. While neither field is consistently explicitly anti-capitalist, ER more clearly conceptualises WTR as a contested issue within capitalism. We argue combining arguments from both disciplines can help create a more holistic understanding of WTR and propose a future research agenda for WTR across EE and ER.",
+  "keywords": [
+   "working time reduction",
+   "employment relations",
+   "post-growth",
+   "economic growth",
+   "capitalism",
+   "productivity",
+   "employment protection",
+   "income loss",
+   "research agenda"
+  ],
+  "cited": [],
+  "score": 3.7,
+  "terms": [
+   "ecological economics",
+   "post-growth",
+   "embeddedness"
+  ],
+  "theories": [
+   {
+    "id": "ecological-economics",
+    "why": [
+     "mentions \"ecological economics\""
+    ]
+   },
+   {
+    "id": "degrowth",
+    "why": [
+     "mentions \"post-growth\""
+    ]
+   },
+   {
+    "id": "ecological-embeddedness",
+    "why": [
+     "mentions \"ecological embeddedness\""
+    ]
+   }
+  ],
+  "watched": []
+ },
+ {
+  "id": "W7241998050",
+  "doi": "10.1016/j.spc.2026.11.014",
+  "url": "https://doi.org/10.1016/j.spc.2026.11.014",
+  "title": "Absolute environmental sustainability assessment of green materials: An analysis of food packaging industry in Denmark",
+  "authors": [
+   "Tobias Neuberth",
+   "Lineker Max Goulart Coelho"
+  ],
+  "journal": "Sustainable Production and Consumption",
+  "journal_id": "spc",
+  "quartile": "Q1",
+  "published": "2026-12-01",
+  "type": "article",
+  "added": "2026-12-07",
+  "abstract": "This study evaluates whether green materials can operate within Earth's ecological limits by conducting an Absolute Environmental Sustainability Assessment (AESA) of very lightweight plastic carrier bags (VLPCBs) made with green materials. Although green materials, also known as biobased products, are often proposed as environmentally preferable alternatives to fossil-based plastics, as they are normally biodegradable, renewable and non-toxic, their absolute sustainability performance remains insufficiently understood. By linking life cycle impacts directly to quantified global ecological thresholds, AESA enables the determination of the extent to which each material remains within the Safe Operating Space (SOS) for humanity. The Planetary Boundaries Life Cycle Impact Assessment (PB-LCIA) approach was applied to VLPCBs, considering three scenarios with single-use carrier bags made of: polylactic acid (PLA), thermoplastic starch (TPS1) at 35% biobased, and thermoplastic starch (TPS2) at 100% biobased. The results show that AESA outcomes are highly sensitive to the selected SOS allocation framework. While the baseline approach indicated transgression of the allocated SOS in most impact categories, alternative allocation approaches resulted in substantially different outcomes, ranging from complete compliance with the ecological limits to more stringent assessments. Intermediate allocation approaches produced mixed results, highlighting the strong influence of allocation choices on AESA conclusions. The study demonstrates that using green materials does not guarantee alignment with absolute environmental limits and highlights the need for more systemic strategies, beyond switching to bio-based materials, to achieve truly sustainable packaging solutions. However, the results should be interpreted within the scope of PB-LCIA, and considering limitations related to methodological assumptions.",
+  "keywords": [
+   "eco-friendly materials",
+   "bioplastics",
+   "food packaging",
+   "planetary boundaries",
+   "safe operating space",
+   "allocation methods",
+   "polylactic acid",
+   "thermoplastic starch",
+   "life cycle impact assessment",
+   "ecological thresholds",
+   "single-use plastic alternatives"
+  ],
+  "cited": [
+   "W1999167944",
+   "W2096885696",
+   "W4386706488"
+  ],
+  "score": 6.6,
+  "terms": [
+   "planetary boundaries",
+   "ecological limits",
+   "safe operating space",
+   "absolute sustainability",
+   "absolute environmental sustainability"
+  ],
+  "theories": [
+   {
+    "id": "planetary-boundaries",
+    "why": [
+     "mentions \"planetary boundaries\"",
+     "mentions \"safe operating space\"",
+     "cites Rockström et al. 2009",
+     "cites Steffen et al. 2015",
+     "cites Richardson et al. 2023"
+    ]
+   },
+   {
+    "id": "absolute-biophysical-accounting",
+    "why": [
+     "mentions \"absolute environmental sustainability\""
+    ]
+   }
+  ],
+  "watched": []
+ },
+ {
+  "id": "W7241596336",
+  "doi": "10.1007/s10551-026-06530-2",
+  "url": "https://doi.org/10.1007/s10551-026-06530-2",
+  "title": "Just Enough and the Ethics of Triple Reciprocity in Indigenous Ecopreneurship: The Collective Calibration of Sufficiency as a Foundation for Alternative Organizing",
+  "authors": [
+   "Simona Grande",
+   "Ricciardi Francesca"
+  ],
+  "journal": "Journal of Business Ethics",
+  "journal_id": "jbe",
+  "quartile": "Q1",
+  "published": "2026-11-30",
+  "type": "article",
+  "added": "2026-12-07",
+  "abstract": "Contemporary forms of economic organizing increasingly operate beyond ecological and social limits, prompting calls for alternative foundations. The principle of sufficiency has emerged as a compelling ethical alternative to addressing these challenges through self-limitation and self-accountability. Drawing on ethnographic fieldwork in Australia, this article explores the development of sufficiency at the meso-organizational level, rather than individual or societal, by investigating how sufficiency is framed and practiced as a moral principle in ecopreneurship informed by Indigenous ethics. The findings reveal that sufficiency manifests through a model of triple reciprocity encompassing moral obligations toward (i) present communities, (ii) past and future generations, and (iii) the natural environment. These obligations are collectively calibrated according to a “just enough” principle of systemic relational justice, where “too much” is defined by unjust consequences for others’ ability to access “enough”. This study contributes to conversations in business ethics, entrepreneurship, and Indigenous studies in management. It repositions sufficiency-oriented ecopreneurship as a morally embedded and dialogical process, grounded in boundary-related responsibility, care, and ecological accountability. In doing so, it positions sufficiency as a foundation for alternative organizing—one that resists the unjust imposition of insufficiency on others, whether human or more-than-human, present and future.",
+  "keywords": [
+   "sufficiency",
+   "indigenous ethics",
+   "relational justice",
+   "intergenerational justice",
+   "care",
+   "alternative organizing",
+   "more-than-human",
+   "self-limitation"
+  ],
+  "cited": [
+   "W1517861947",
+   "W2894770321",
+   "W4386706488"
+  ],
+  "score": 4.6,
+  "terms": [
+   "sufficiency"
+  ],
+  "theories": [
+   {
+    "id": "sufficiency-post-growth-organizing",
+    "why": [
+     "mentions \"sufficiency-oriented\"",
+     "cites Bocken & Short 2016"
+    ]
+   },
+   {
+    "id": "ecological-economics",
+    "why": [
+     "cites Bonnedahl & Heikkurinen 2018"
+    ]
+   },
+   {
+    "id": "planetary-boundaries",
+    "why": [
+     "cites Richardson et al. 2023"
+    ]
+   }
+  ],
+  "watched": []
+ },
+ {
   "id": "W7134121695",
   "doi": "10.1016/j.ecolecon.2026.109322",
   "url": "https://doi.org/10.1016/j.ecolecon.2026.109322",
