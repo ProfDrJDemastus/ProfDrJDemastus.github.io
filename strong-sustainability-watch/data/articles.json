@@ -1,5 +1,113 @@
 [
  {
+  "id": "W7249578302",
+  "doi": "10.1007/s10551-026-06523-1",
+  "url": "https://doi.org/10.1007/s10551-026-06523-1",
+  "title": "Is it Enough? An Integrated Conceptualization & Empirical Exploration of Sufficiency-Oriented Business",
+  "authors": [
+   "Emma Johnson",
+   "Oksana Mont"
+  ],
+  "journal": "Journal of Business Ethics",
+  "journal_id": "jbe",
+  "quartile": "Q1",
+  "published": "2026-12-09",
+  "type": "article",
+  "added": "2026-12-14",
+  "abstract": "Efficiency-focused sustainability strategies have struggled to deliver the transformative environmental impacts initially envisioned. Rather than reducing production and consumption, they often reinforce growth. Sufficiency strategies have been proposed as a necessary alternative. However, research on sufficiency-oriented business remains limited and shaped by two dominant assumptions. First, that sufficiency in business is primarily external and consumer-facing rather than internal and production-focused. And second, that sufficiency-oriented business is compatible with efficiency-driven and growth-oriented models. This paper challenges these assumptions by positioning sufficiency-oriented business as both an ethical and strategic imperative for firms to operate within planetary boundaries––extending business ethics discussions beyond instrumental logics for sustainability and toward intrinsic responsibilities. Drawing on an integrative literature review and five illustrative case companies, this paper develops a triple-layered framework that links (I) normative and organizational structures, (II) production processes and operative strategies, and (III) relationships with society, employees, and customers. The findings highlight that sufficiency-oriented business demand not only new business strategies but also reconfigured organizational structures and stronger societal embeddedness, offering a foundation for realigning business success with ecological and social well-being rather than unlimited economic growth.",
+  "keywords": [
+   "sufficiency",
+   "planetary boundaries",
+   "business ethics",
+   "organizational structure",
+   "production process",
+   "stakeholder relations"
+  ],
+  "cited": [
+   "W1517861947",
+   "W3037473845",
+   "W4416225666"
+  ],
+  "score": 6.8,
+  "terms": [
+   "planetary boundaries",
+   "sufficiency",
+   "embeddedness"
+  ],
+  "theories": [
+   {
+    "id": "sufficiency-post-growth-organizing",
+    "why": [
+     "mentions \"sufficiency-oriented\"",
+     "cites Bocken & Short 2016",
+     "cites Niessen & Bocken 2026"
+    ]
+   },
+   {
+    "id": "circular-society",
+    "why": [
+     "cites Calisto Friant et al. 2020"
+    ]
+   },
+   {
+    "id": "planetary-boundaries",
+    "why": [
+     "mentions \"planetary boundaries\""
+    ]
+   }
+  ],
+  "watched": []
+ },
+ {
+  "id": "W7248793668",
+  "doi": "10.1007/s10551-026-06557-5",
+  "url": "https://doi.org/10.1007/s10551-026-06557-5",
+  "title": "Selective Downscaling for Degrowth: Abductive Exploration of Stakeholder Consequences to Normative Claims",
+  "authors": [
+   "Shivinder Nijjer",
+   "Puneet Kaur",
+   "Amandeep Dhir",
+   "Naeem Ashraf"
+  ],
+  "journal": "Journal of Business Ethics",
+  "journal_id": "jbe",
+  "quartile": "Q1",
+  "published": "2026-12-08",
+  "type": "article",
+  "added": "2026-12-14",
+  "abstract": "",
+  "keywords": [
+   "degrowth",
+   "stakeholder theory",
+   "organizational viability",
+   "just transition",
+   "business ethics",
+   "stakeholder salience"
+  ],
+  "cited": [
+   "W1517861947"
+  ],
+  "score": 7.1,
+  "terms": [
+   "degrowth"
+  ],
+  "theories": [
+   {
+    "id": "sufficiency-post-growth-organizing",
+    "why": [
+     "cites Bocken & Short 2016"
+    ]
+   },
+   {
+    "id": "degrowth",
+    "why": [
+     "mentions \"degrowth\""
+    ]
+   }
+  ],
+  "watched": []
+ },
+ {
   "id": "W7242106142",
   "doi": "10.1016/j.ecolecon.2026.109324",
   "url": "https://doi.org/10.1016/j.ecolecon.2026.109324",
