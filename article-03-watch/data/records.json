@@ -1,5 +1,30 @@
 [
  {
+  "id": "W7247756454",
+  "doi": "10.1002/csr.71218",
+  "title": "Heterogeneous ESG Effects on Corporate Reputation: The Role of Visibility, Innovation Orientation, and Greenwashing",
+  "authors": [
+   "João J. Ferreira",
+   "Zuopeng Zhang",
+   "Faisal Shahzad"
+  ],
+  "journal": "Corporate Social Responsibility and Environmental Management",
+  "journal_id": "csrem",
+  "year": 2026,
+  "published": "2026-12-06",
+  "type": "article",
+  "language": "en",
+  "stream": "adjacent",
+  "terms": {
+   "adjacent": [
+    "greenwashing"
+   ]
+  },
+  "has_abstract": true,
+  "mentions_sustainability": false,
+  "first_seen": "2026-12-14"
+ },
+ {
   "id": "W7242242482",
   "doi": "10.1002/csr.71216",
   "title": "Circular Economy and Sustainable Supply Chains: A Review of Concepts, Drivers, Barriers, Sectoral Applications, and an Agenda for Future Research",
@@ -6750,7 +6775,7 @@
    "Yang Chen",
    "Shang Jiang",
    "King Yoong Lim",
-   "Diego  M. Morris"
+   "Diego M. Morris"
   ],
   "journal": "Business Strategy and the Environment",
   "journal_id": "bse",
@@ -11193,7 +11218,7 @@
   "title": "Are corporate climate efforts genuine? An empirical analysis of the climate ‘talk–walk’ hypothesis",
   "authors": [
    "David Coen",
-   "Kyle  S. Herman",
+   "Kyle S. Herman",
    "Tom Pegram"
   ],
   "journal": "Business Strategy and the Environment",
