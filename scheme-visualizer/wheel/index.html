@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Magnificent multitude of schemes</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Libre+Caslon+Text:wght@400;700&display=swap">
+<style>
+/* VOICE work with a poster's pleasure, a research wall chart
+   IDEA the beer-style family poster: a crest at the center, super-families as large roundels, styles as smaller roundels, every member at the rim
+   PICTURE the full radial tree with bundled cross-links, filling the first screen
+   COLOUR white ground, ink tree, teal lead; leaves in materiality hues; links ink, blue and magenta by type
+   TYPE Libre Caslon Text for crest and roundels, Inter for labels
+   LAYOUT title and controls across the top, poster left, reading panel right on wide screens and below on phones */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0d1416);--ink:light-dark(#14161a,#e6ecee);--mut:light-dark(#5a6068,#9aa5aa);--rule:light-dark(#c9cfd3,#2c3c42);--tint:light-dark(#f2f6f6,#13201f);--acc:light-dark(#0b5d63,#5fbcc2);--F:light-dark(#0b5d63,#5fbcc2);--I:light-dark(#b5651d,#e3a566);--D:light-dark(#6b4fa0,#ad94dc);--T:light-dark(#3f7d2a,#82c466);--N:light-dark(#7a808a,#8a929b);--Llin:light-dark(#14161a,#e6ecee);--Lorg:light-dark(#1f5fbf,#78a8f0);--Lcit:light-dark(#b0306a,#ec7fae)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Inter,system-ui,sans-serif;overflow-x:clip}
+h1{font:400 clamp(30px,4.6vw,46px)/1.06 "Libre Caslon Text",Georgia,serif;letter-spacing:-.02em;margin:0;text-wrap:balance}
+.band{padding:clamp(20px,3.5vw,40px) max(4vw,16px)}.wrap{max-width:1360px;margin:0 auto}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+<div class="sv-back" style="padding:12px max(5vw,16px);border-bottom:1px solid var(--rule,#d9dde0);font:15px Inter,system-ui,sans-serif"><a href="../" style="color:var(--acc,#0b5d63);text-decoration:none;display:inline-block;padding:6px 0">&larr; Sustainability Scheme Visualizer</a></div>
+
+<style>
+.lead{margin:10px 0 0;color:var(--mut);max-width:78ch}
+.tg{display:flex;flex-wrap:wrap;gap:8px 10px;margin-top:16px;align-items:center}
+.tg button{font:15px Inter,sans-serif;min-height:44px;padding:0 14px;border-radius:22px;border:1.5px solid var(--rule);background:var(--bg);color:var(--ink);cursor:pointer;display:inline-flex;gap:8px;align-items:center}
+.tg button[aria-pressed=true]{border-color:var(--ink)}.tg button[aria-pressed=false]{opacity:.5}
+.tg button:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+.tg i{width:22px;height:0;border-top:3px solid currentColor;display:inline-block}
+.mk{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:14px;margin-top:12px}.mk span{display:inline-flex;gap:7px;align-items:center;white-space:nowrap}.mk b{width:12px;height:12px;border-radius:50%;display:inline-block}
+</style>
+<header class="band" style="padding-bottom:4px"><div class="wrap">
+<h1>The magnificent multitude of schemes</h1>
+<p class="lead">Four super-families branch into scheme families, then into individual schemes and versions at the rim. Curves crossing the middle show how schemes in different families are tied. Hover over a scheme, family or super-family to preview its ties, or tap it to pin it and list them.</p>
+<div class="tg" id="tg">
+<button type="button" data-t="lin" aria-pressed="true" style="color:var(--Llin)"><i></i><span style="color:var(--ink)">Lineage and alignment</span></button>
+<button type="button" data-t="org" aria-pressed="true" style="color:var(--Lorg)"><i></i><span style="color:var(--ink)">Shared founding body</span></button>
+<button type="button" data-t="cit" aria-pressed="true" style="color:var(--Lcit)"><i></i><span style="color:var(--ink)">Cites</span></button>
+</div>
+<div class="mk"><span><b style="background:var(--F)"></b>F financial</span><span><b style="background:var(--I)"></b>I impact</span><span><b style="background:var(--D)"></b>D double</span><span><b style="background:var(--T)"></b>T threshold-based</span><span><b style="background:var(--N)"></b>N none stated</span><span><b style="border:2px solid var(--ink)"></b>Absorbed, superseded or ended</span></div>
+</div></header>
+
+<style>
+.main{display:grid;grid-template-columns:minmax(0,1fr);gap:20px}
+.scroll{overflow-x:auto}
+.fig{position:relative;aspect-ratio:1/1;min-width:920px;max-width:1240px;margin:0 auto}
+.fig svg{position:absolute;inset:0;width:100%;height:100%}
+.fig text{font:12px Inter,system-ui,sans-serif;fill:var(--ink)}
+.leaf,.grp{cursor:pointer}.grp:focus-visible rect,.grp:focus-visible circle{stroke:var(--acc);stroke-width:3}
+.tip{position:absolute;pointer-events:none;background:var(--bg);border:1px solid var(--ink);border-radius:8px;padding:10px 12px;font-size:13px;line-height:1.4;width:230px;box-shadow:0 4px 14px rgba(0,0,0,.12);opacity:0;transition:opacity .12s;z-index:2}.tip.on{opacity:1}.tip b{font:400 17px/1.2 'Libre Caslon Text',Georgia,serif;display:block;margin-bottom:2px}.tip .m{color:var(--mut)}.tip .c{display:flex;gap:10px;margin-top:6px;flex-wrap:wrap}.tip .c span{white-space:nowrap}.leaf:focus-visible circle{stroke:var(--acc);stroke-width:3}
+.side{border:1px solid var(--rule);border-radius:10px;padding:16px;max-width:1000px;margin:0 auto;width:100%}
+.side h2{font:400 22px/1.15 "Libre Caslon Text",Georgia,serif;margin:0 0 4px}.side h3{font:600 14px Inter,sans-serif;margin:14px 0 4px}
+.side p,.side li{font-size:15px;margin:0 0 6px}.side ul{padding-left:18px;margin:0}
+.side .m{color:var(--mut);font-size:14px}
+.note{font-size:13px;color:var(--mut);margin-top:14px;max-width:90ch}
+</style>
+<section class="band" style="padding-top:12px"><div class="wrap">
+<div class="main">
+<div class="scroll"><div class="fig" id="fig"><div class="tip" id="tip" role="tooltip"></div><svg id="svg" role="img" aria-label="Radial family tree of sustainability schemes with cross-family links"></svg></div></div>
+<aside class="side" id="side" aria-live="polite"></aside>
+</div>
+<p class="note">Prototype. Schemes, versions, years and materiality codes are provisional, from desk knowledge, and need checking; links are hand-entered from known founding bodies, alignment statements and cross-references, not mined from the documents. Sustainability stages are not used. Layout method: radial hierarchy with edge bundling (Holten, 2006).</p>
+</div></section>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.8.5/d3.min.js"></script>
+<script>
+{
+const L=(id,name,year,m,ended)=>({id,name,year,m,ended:!!ended});
+const TREE={name:'Sustainability schemes',children:[
+ {name:'Disclosure',children:[
+  {name:'GRI line',children:[L('g1','GRI G1',2000,'I',1),L('g2','GRI G2',2002,'I',1),L('g3','GRI G3',2006,'I',1),L('g31','GRI G3.1',2011,'I',1),L('g4','GRI G4',2013,'I',1),L('g16','GRI Standards',2016,'I',1),L('g21','GRI 2021',2021,'I')]},
+  {name:'ISSB line',children:[L('cdsb','CDSB Framework',2010,'F',1),L('iirc','Integrated Reporting',2013,'F',1),L('tcfd','TCFD',2017,'F',1),L('sasb','SASB Standards',2018,'F',1),L('issb','IFRS S1 and S2',2023,'F'),L('tpt','TPT Framework',2023,'F',1)]},
+  {name:'EU line',children:[L('nfrd','NFRD',2014,'D',1),L('sfdr','SFDR',2019,'D'),L('tax','EU Taxonomy',2020,'T'),L('csrd','CSRD',2022,'D'),L('esrs','ESRS',2023,'D')]},
+  {name:'Investor and nature',children:[L('cdp','CDP',2000,'F'),L('tnfd','TNFD',2023,'D')]},
+  {name:'Ratings',children:[L('csa','S&P Global CSA',1999,'F'),L('ecov','EcoVadis',2007,'N'),L('sust','Sustainalytics',2008,'F'),L('msci','MSCI ESG Ratings',2010,'F')]}]},
+ {name:'Measurement',children:[
+  {name:'Carbon accounting',children:[L('ghgp','GHG Protocol',2001,'N'),L('i14064','ISO 14064',2006,'N'),L('pas2050','PAS 2050',2008,'N'),L('pas2060','PAS 2060',2010,'N'),L('i14067','ISO 14067',2013,'N'),L('pcaf','PCAF',2015,'N'),L('i14068','ISO 14068-1',2023,'N')]},
+  {name:'Impact accounting',children:[L('lca','ISO 14040 and 14044',1997,'N'),L('ncp','Natural Capital Protocol',2016,'D')]},
+  {name:'Assurance',children:[L('aa1000','AA1000',1999,'N'),L('isae3000','ISAE 3000',2003,'N'),L('isae3410','ISAE 3410',2012,'N'),L('issa5000','ISSA 5000',2024,'N')]}]},
+ {name:'Conformity',children:[
+  {name:'Management systems',children:[L('bs','BS 7750',1992,'N',1),L('emas','EMAS',1993,'N'),L('i96','ISO 14001:1996',1996,'N',1),L('i04','ISO 14001:2004',2004,'N',1),L('i50001','ISO 50001',2011,'N'),L('i20121','ISO 20121',2012,'N'),L('i15','ISO 14001:2015',2015,'N',1),L('i45001','ISO 45001',2018,'N'),L('i26','ISO 14001:2026',2026,'N')]},
+  {name:'Ecolabels',children:[L('angel','Blue Angel',1978,'N'),L('swan','Nordic Swan',1989,'N'),L('euel','EU Ecolabel',1992,'N'),L('gk','Green Key',1994,'N'),L('i14020','ISO 14020 series',1998,'N'),L('c2c','Cradle to Cradle',2005,'N')]},
+  {name:'Commodity certification',children:[L('fair','Fairtrade',1988,'N'),L('ra','Rainforest Alliance',1992,'N'),L('fsc','FSC',1993,'N'),L('msc','MSC',1997,'N'),L('pefc','PEFC',1999,'N')]},
+  {name:'Buildings',children:[L('breeam','BREEAM',1990,'N'),L('leed','LEED',1998,'N'),L('well','WELL',2014,'N')]},
+  {name:'Company certification',children:[L('bc','B Corp',2007,'N')]},
+  {name:'Targets',children:[L('sbti','SBTi',2015,'T'),L('sbtn','SBTN',2023,'T')]}]},
+ {name:'Principles',children:[
+  {name:'UN agenda',children:[L('ungc','UN Global Compact',2000,'N'),L('sdgs','SDGs',2015,'N'),L('sdgc','SDG Compass',2015,'N')]},
+  {name:'Due diligence',children:[L('oecd','OECD MNE Guidelines',1976,'I'),L('ungps','UN Guiding Principles',2011,'I'),L('csddd','CSDDD',2024,'I')]},
+  {name:'Guidance standards',children:[L('bs8900','BS 8900',2006,'N'),L('i26000','ISO 26000',2010,'N'),L('i20400','ISO 20400',2017,'N')]},
+  {name:'Tourism criteria',children:[L('gstc','GSTC Criteria',2008,'N')]},
+  {name:'Thresholds and systems',children:[L('tns','The Natural Step',1989,'N'),L('natcap','Natural Capitalism',1999,'N'),L('pb','Planetary Boundaries',2009,'T'),L('dough','Doughnut Economics',2012,'T'),L('pbb','PB for Business',2019,'T'),L('sdpi','SDPI (UNRISD)',2022,'T')]},
+  {name:'Circularity',children:[L('circ','Circular Economy',2012,'N'),L('bs8001','BS 8001',2017,'N'),L('i59000','ISO 59000 series',2024,'N')]},
+  {name:'Climate commitments',children:[L('re100','RE100',2014,'N'),L('gfanz','GFANZ',2021,'N'),L('iwa42','IWA 42 net zero',2022,'N'),L('vcmi','VCMI Claims Code',2023,'N')]}]}]};
+const LINKS=[
+ ['tcfd','tnfd','lin','TNFD is modeled on TCFD'],['tcfd','issb','lin','IFRS S2 builds on TCFD; ISSB took over its monitoring'],['sasb','issb','lin','SASB absorbed into the IFRS Foundation'],['iirc','issb','lin','IIRC absorbed into the IFRS Foundation'],['cdsb','issb','lin','CDSB absorbed into the IFRS Foundation'],['tpt','issb','lin','TPT materials moved to the IFRS Foundation'],
+ ['nfrd','csrd','lin','CSRD replaces NFRD'],['csrd','esrs','lin','ESRS are the CSRD reporting standards'],['esrs','g21','lin','ESRS and GRI interoperability'],['esrs','issb','lin','ESRS and ISSB interoperability'],
+ ['bs','i96','lin','ISO 14001 grew from BS 7750'],['emas','i15','lin','EMAS includes ISO 14001 requirements'],['pas2050','i14067','lin','ISO 14067 drew on PAS 2050'],['pas2060','i14068','lin','ISO 14068-1 follows PAS 2060 on carbon neutrality'],['bs8001','i59000','lin','ISO 59000 follows BS 8001 on circular economy'],['circ','bs8001','lin','BS 8001 builds on circular economy thinking'],
+ ['gk','gstc','lin','Green Key is GSTC-recognized'],['pb','dough','lin','The doughnut ceiling uses planetary boundaries'],['pb','pbb','lin','Translates planetary boundaries for companies'],
+ ['oecd','ungps','lin','2011 OECD update aligned with the UNGPs'],['ungps','csddd','lin','CSDDD builds on UNGP due diligence'],['oecd','csddd','lin','CSDDD builds on OECD due diligence'],['sdgs','sdgc','lin','SDG Compass guides business on the SDGs'],
+ ['isae3000','issa5000','lin','ISSA 5000 succeeds ISAE 3000 for sustainability assurance'],['sbti','sbtn','lin','SBTN extends the SBTi model to nature'],['sbtn','tnfd','lin','TNFD and SBTN aligned guidance'],['fsc','pefc','lin','PEFC formed as an alternative to FSC'],['i26000','g21','lin','GRI and ISO 26000 linkage guidance'],
+ ['g21','tnfd','org','UNEP behind both'],['g21','gstc','org','UNEP behind both'],['tnfd','gstc','org','UNEP behind both'],['tnfd','sbti','org','WWF behind both'],['fsc','msc','org','WWF co-founded both'],['msc','sbti','org','WWF behind both'],['fsc','tnfd','org','WWF behind both'],['sbti','ghgp','org','WRI behind both'],
+ ['esrs','emas','org','European Commission behind both'],['euel','emas','org','European Commission behind both'],['csddd','csrd','org','European Commission behind both'],
+ ['tcfd','sasb','org','Michael Bloomberg chaired both'],['gfanz','tcfd','org','Michael Bloomberg co-chaired GFANZ and chaired TCFD'],['cdp','sbti','org','CDP co-founded SBTi'],['ungc','sbti','org','UN Global Compact co-founded SBTi'],['cdp','re100','org','CDP partners on RE100'],
+ ['ra','gstc','org','Rainforest Alliance behind both'],['g21','sdgc','org','GRI co-developed SDG Compass'],['ungc','sdgc','org','UN Global Compact co-developed SDG Compass'],['ghgp','sdgc','org','WBCSD behind both'],['ungc','sdgs','org','United Nations behind both'],
+ ['i26','i26000','org','ISO behind both'],['i26','i14064','org','ISO behind both'],['i26','i59000','org','ISO behind both'],['i26','i14020','org','ISO behind both'],['bs','bs8900','org','BSI behind both'],['bs8900','bs8001','org','BSI behind both'],['pas2050','bs','org','BSI behind both'],
+ ['issb','ghgp','cit','IFRS S2 requires GHG Protocol'],['esrs','ghgp','cit','ESRS E1 uses GHG Protocol'],['g21','ghgp','cit','GRI 305 uses GHG Protocol'],['sbti','ghgp','cit','SBTi uses GHG Protocol'],['tcfd','ghgp','cit','TCFD metrics use GHG Protocol'],['i14064','ghgp','cit','ISO 14064 is consistent with GHG Protocol'],['pcaf','ghgp','cit','PCAF builds on GHG Protocol Scope 3'],
+ ['cdp','tcfd','cit','CDP aligned with TCFD'],['cdp','issb','cit','CDP aligned with IFRS S2'],['tnfd','issb','cit','TNFD aligns with ISSB'],['esrs','tcfd','cit','ESRS E1 draws on TCFD'],['tnfd','ncp','cit','TNFD draws on the Natural Capital Protocol'],
+ ['sfdr','tax','cit','SFDR uses the EU Taxonomy'],['csrd','tax','cit','CSRD requires Taxonomy disclosures'],['vcmi','sbti','cit','VCMI claims require science-based targets'],['sdpi','pb','cit','SDPI sets thresholds with planetary boundaries']];
+const TYPES={lin:'Lineage and alignment',org:'Shared founding body',cit:'Cites'};
+const on={lin:true,org:true,cit:true};let sel=null,hov=null;
+const esc=v=>String(v).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const root=d3.hierarchy(TREE);
+d3.cluster().size([2*Math.PI,1]).separation((a,b)=>a.parent===b.parent?1:1.8)(root);
+const leaves=root.leaves(),byId={};leaves.forEach(l=>byId[l.data.id]=l);
+const GR={};root.descendants().filter(n=>n.depth===1||n.depth===2).forEach((n,i)=>{n.data.gid='grp'+i;GR[n.data.gid]=n});
+const node=id=>byId[id]||GR[id],members=id=>node(id).leaves().map(l=>l.data.id);
+const deg={};LINKS.forEach(([a,b])=>{deg[a]=(deg[a]||0)+1;deg[b]=(deg[b]||0)+1});
+const MN={F:'Financial',I:'Impact',D:'Double',T:'Threshold-based',N:'None stated'};
+const svg=d3.select('#svg');
+function draw(){
+ const box=document.getElementById('fig'),W=box.clientWidth,H=box.clientHeight,R=Math.min(W,H)/2-158,cx=W/2,cy=H/2;
+ const RAD=[0,R*.36,R*.66,R];root.each(n=>n.r=RAD[n.depth]);
+ let prevF=null;root.descendants().filter(n=>n.depth===2).forEach(n=>{n.w=Math.max(70,n.data.name.length*6.6+18);if(prevF){const [ax,ay]=[cx+prevF.r*Math.sin(prevF.x),cy-prevF.r*Math.cos(prevF.x)],[bx,by]=[cx+n.r*Math.sin(n.x),cy-n.r*Math.cos(n.x)];if(Math.abs(ax-bx)<(prevF.w+n.w)/2+6&&Math.abs(ay-by)<30)n.r=prevF.r===R*.66?R*.78:R*.66}prevF=n});
+ const P=n=>[cx+n.r*Math.sin(n.x),cy-n.r*Math.cos(n.x)];
+ const line=d3.lineRadial().curve(d3.curveBundle.beta(.82)).radius(d=>d.r).angle(d=>d.x);
+ const foc=hov||sel,fset=new Set(foc?members(foc):[]),active=new Set(fset);if(foc)LINKS.forEach(([a,b,t])=>{if(!on[t])return;if(fset.has(a))active.add(b);if(fset.has(b))active.add(a)});
+ const fn=foc?node(foc):null,anc=new Set(fn?fn.ancestors():[]),desc=new Set(fn&&!byId[foc]?fn.descendants():[]);
+ let g='';
+ root.links().forEach(({source:s,target:t})=>{const [x1,y1]=P(s),[x2,y2]=P(t);const hl=anc.has(t)||desc.has(t);g+=`<line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" stroke="${hl?'var(--ink)':'var(--rule)'}" stroke-width="${hl?2.4:t.depth===3?1:1.6}"/>`});
+ g+=`<g transform="translate(${cx},${cy})">`;
+ LINKS.forEach(([a,b,t,why])=>{if(!on[t])return;const hit=foc&&(fset.has(a)||fset.has(b));const op=foc?(hit?.95:.08):.55;
+  g+=`<path d="${line(byId[a].path(byId[b]))}" fill="none" stroke="var(--L${t})" stroke-width="${hit?2.6:1.5}" stroke-opacity="${op}" ${t==='lin'?'stroke-dasharray="5 3"':''}><title>${esc(why)}</title></path>`});
+ g+='</g>';
+ root.children.forEach(n=>{const [x,y]=P(n),on1=fn===n;g+=`<g class="grp" data-id="${n.data.gid}" tabindex="0" role="button" aria-label="${esc(n.data.name)} super-family"><circle cx="${x}" cy="${y}" r="44" fill="${on1?'var(--tint)':'var(--bg)'}" stroke="var(--ink)" stroke-width="${on1?3:2}"/><circle cx="${x}" cy="${y}" r="39" fill="none" stroke="var(--ink)" stroke-width=".8"/><text x="${x}" y="${y}" dy=".35em" text-anchor="middle" style="font:700 13px 'Libre Caslon Text',Georgia,serif">${esc(n.data.name)}</text></g>`});
+ root.descendants().filter(n=>n.depth===2).forEach(n=>{const [x,y]=P(n),w=n.w;
+  const on2=fn===n;g+=`<g class="grp" data-id="${n.data.gid}" tabindex="0" role="button" aria-label="${esc(n.data.name)} family"><rect x="${x-w/2}" y="${y-13}" width="${w}" height="26" rx="13" fill="${on2?'var(--ink)':'var(--bg)'}" stroke="var(--ink)" stroke-width="1.2"/><text x="${x}" y="${y}" dy=".35em" text-anchor="middle" style="font:600 12px Inter,sans-serif;fill:${on2?'var(--bg)':'var(--ink)'}">${esc(n.data.name)}</text></g>`});
+ const cr=Math.max(38,R*.13);g+=`<circle cx="${cx}" cy="${cy}" r="${cr}" fill="var(--ink)"/><circle cx="${cx}" cy="${cy}" r="${cr-5}" fill="none" stroke="var(--bg)" stroke-width="1"/><text x="${cx}" y="${cy-8}" text-anchor="middle" style="font:700 ${Math.round(cr/3.6)}px 'Libre Caslon Text',Georgia,serif;fill:var(--bg)">Schemes</text><text x="${cx}" y="${cy+14}" text-anchor="middle" style="font:12px Inter,sans-serif;fill:var(--bg)">${leaves.length} members</text>`;
+ leaves.forEach(n=>{const [x,y]=P(n),d=n.data,deg=n.x*180/Math.PI,flip=n.x>Math.PI,dim=foc&&!active.has(d.id),inF=fset.has(d.id);
+  const col=`var(--${d.m})`;
+  g+=`<g class="leaf" tabindex="0" role="button" aria-label="${esc(d.name)}, ${d.year}" data-id="${d.id}" opacity="${dim?.25:1}"><circle cx="${x}" cy="${y}" r="${d.id===foc?8:6}" fill="${d.ended?'var(--bg)':col}" stroke="${col}" stroke-width="2"/>`+
+  `<text transform="translate(${x},${y}) rotate(${flip?deg+90:deg-90})" x="${flip?-12:12}" dy=".35em" text-anchor="${flip?'end':'start'}" style="${inF?'font-weight:600':''}">${esc(d.name)} <tspan fill="var(--mut)">${d.year}</tspan></text></g>`});
+ svg.attr('viewBox',`0 0 ${W} ${H}`).html(g);
+}
+function side(){
+ const el=document.getElementById('side');
+ if(!sel){const top=Object.entries(deg).sort((a,b)=>b[1]-a[1]).slice(0,3).map(([id,n])=>`${byId[id].data.name} (${n})`).join(', ');
+  const fams={};LINKS.forEach(([a,b])=>{const fa=byId[a].parent.parent.data.name,fb=byId[b].parent.parent.data.name;if(fa!==fb){const k=[fa,fb].sort().join(' and ');fams[k]=(fams[k]||0)+1}});
+  el.innerHTML=`<h2>Reading the poster</h2><p>The rim holds every scheme and version, oldest first within each family. Hollow dots are absorbed, superseded or ended.</p><h3>In this sample</h3><ul><li>${LINKS.length} cross-ties among ${leaves.length} members.</li><li>Most tied: ${esc(top)}.</li><li>Ties between super-families: ${Object.entries(fams).map(([k,v])=>esc(k)+' '+v).join('; ')}.</li><li>Current schemes with no cross-ties yet: ${esc(leaves.filter(l=>!deg[l.data.id]&&!l.data.ended).map(l=>l.data.name).join(', '))}.</li></ul><h3>Next step</h3><p>Add the sector schemes from the industry scheme list as extra families, and replace hand-entered ties with coded founders and mined citations.</p>`;return}
+ const btn=`<p style="margin-top:12px"><button type="button" id="clr" style="font:14px Inter,sans-serif;min-height:40px;padding:0 14px;border:1px solid var(--acc);color:var(--acc);background:var(--bg);border-radius:6px;cursor:pointer">Show all ties</button></p>`;
+ if(GR[sel]){const s=sumGroup(sel);
+  el.innerHTML=`<h2>${esc(s.n.data.name)}</h2><p class="m">${s.n.depth===1?'Super-family':'Family in '+esc(s.n.parent.data.name)} · ${s.ms.length} members · ${Math.min(...s.ys)} to ${Math.max(...s.ys)}</p><p>${s.inner} ties inside and ${s.out} to other ${s.n.depth===1?'super-families':'families'}.${s.part.length?' Most tied to '+s.part.slice(0,3).map(([f,c])=>esc(f)+' ('+c+')').join(', ')+'.':' It has no outside ties in this sample.'}</p><h3>Members</h3><p>${s.ms.slice().sort((a,b)=>a.year-b.year).map(m=>esc(m.name)+' <span class="m">'+m.year+'</span>').join(', ')}</p>${s.outs.length?`<h3>Ties to other ${s.n.depth===1?'super-families':'families'}</h3><ul>${s.outs.map(([a,b,t,why])=>{const ia=s.set.has(a),me=byId[ia?a:b].data.name,o=byId[ia?b:a].data.name;return`<li><b>${esc(me)}</b> and <b>${esc(o)}</b>: ${esc(why)} <span class="m">(${TYPES[t].toLowerCase()})</span></li>`}).join('')}</ul>`:''}`+btn;
+  document.getElementById('clr').addEventListener('click',()=>{sel=null;draw();side()});return}
+ const n=byId[sel],d=n.data,ties=LINKS.filter(([a,b,t])=>on[t]&&(a===sel||b===sel));
+ el.innerHTML=`<h2>${esc(d.name)}</h2><p class="m">${d.year} · ${esc(n.parent.data.name)} · ${esc(n.parent.parent.data.name)}</p><p>Materiality: ${MN[d.m]}${d.ended?'. No longer current.':'.'}</p><h3>${ties.length} ties shown</h3><ul>${ties.map(([a,b,t,why])=>`<li><b>${esc(byId[a===sel?b:a].data.name)}</b>: ${esc(why)} <span class="m">(${TYPES[t].toLowerCase()})</span></li>`).join('')||'<li>None in this sample.</li>'}</ul><p style="margin-top:12px"><button type="button" id="clr" style="font:14px Inter,sans-serif;min-height:40px;padding:0 14px;border:1px solid var(--acc);color:var(--acc);background:var(--bg);border-radius:6px;cursor:pointer">Show all ties</button></p>`;
+ document.getElementById('clr').addEventListener('click',()=>{sel=null;draw();side()});
+}
+const tip=document.getElementById('tip'),fig=document.getElementById('fig');
+const tipNote=id=>sel===id?'Click to unpin':'Click to pin and list ties';
+const sumGroup=id=>{const n=GR[id],ms=n.leaves().map(l=>l.data),set=new Set(ms.map(m=>m.id)),ys=ms.map(m=>m.year),mc={};ms.forEach(m=>mc[m.m]=(mc[m.m]||0)+1);
+ let inner=0,out=0;const part={},outs=[];LINKS.forEach(l=>{if(!on[l[2]])return;const ia=set.has(l[0]),ib=set.has(l[1]);if(ia&&ib)inner++;else if(ia||ib){out++;const o=byId[ia?l[1]:l[0]],f=o.ancestors().find(x=>x.depth===n.depth).data.name;part[f]=(part[f]||0)+1;outs.push(l)}});
+ return{n,ms,ys,mc,inner,out,part:Object.entries(part).sort((a,b)=>b[1]-a[1]),outs,set}};
+const showTip=(id,ev)=>{if(GR[id]){const s=sumGroup(id);
+  tip.innerHTML=`<b>${esc(s.n.data.name)}</b><span class="m">${s.n.depth===1?'Super-family':'Family in '+esc(s.n.parent.data.name)} · ${s.ms.length} members · ${Math.min(...s.ys)} to ${Math.max(...s.ys)}</span><div>Materiality: ${['F','I','D','T','N'].filter(k=>s.mc[k]).map(k=>k+' '+s.mc[k]).join(', ')}</div><div>${s.inner} ties inside, ${s.out} to other ${s.n.depth===1?'super-families':'families'}</div>${s.part.length?`<div class="m">Most tied to: ${s.part.slice(0,3).map(([f,c])=>esc(f)+' ('+c+')').join(', ')}</div>`:''}<div class="m" id="tipn" style="margin-top:4px">${tipNote(id)}</div>`;}
+ else{const n=byId[id],d=n.data,c={lin:0,org:0,cit:0};LINKS.forEach(([a,b,t])=>{if(a===id||b===id)c[t]++});
+ tip.innerHTML=`<b>${esc(d.name)}</b><span class="m">${d.year} · ${esc(n.parent.data.name)} · ${esc(n.parent.parent.data.name)}</span><div>Materiality: ${MN[d.m]}${d.ended?' · no longer current':''}</div><div class="c"><span style="color:var(--Llin)">${c.lin} lineage</span><span style="color:var(--Lorg)">${c.org} shared body</span><span style="color:var(--Lcit)">${c.cit} citation</span></div><div class="m" id="tipn" style="margin-top:4px">${tipNote(id)}</div>`;}
+ const r=fig.getBoundingClientRect();let x=ev.clientX-r.left+14,y=ev.clientY-r.top+14;if(x+240>fig.clientWidth)x=ev.clientX-r.left-244;if(y+150>fig.clientHeight)y=ev.clientY-r.top-154;tip.style.left=x+'px';tip.style.top=y+'px';tip.classList.add('on')};
+const svgEl=document.getElementById('svg');
+svgEl.addEventListener('pointermove',e=>{if(e.pointerType==='touch')return;const g=e.target.closest('.leaf, .grp'),id=g?g.dataset.id:null;if(id!==hov){hov=id;draw()}if(id)showTip(id,e);else tip.classList.remove('on')});
+svgEl.addEventListener('pointerleave',()=>{if(hov){hov=null;draw()}tip.classList.remove('on')});
+svgEl.addEventListener('keyup',e=>{if(e.key!=='Tab')return;const g=document.activeElement&&document.activeElement.closest&&document.activeElement.closest('.leaf, .grp');if(!g)return;const b=g.getBoundingClientRect();showTip(g.dataset.id,{clientX:b.right,clientY:b.bottom})});
+const pick=t=>{const g=t.closest('.leaf, .grp');if(!g)return;sel=sel===g.dataset.id?null:g.dataset.id;draw();side();const n=document.getElementById('tipn');if(n&&hov)n.textContent=tipNote(hov)};
+document.getElementById('svg').addEventListener('click',e=>pick(e.target));
+document.getElementById('svg').addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();pick(e.target)}});
+document.getElementById('tg').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const t=b.dataset.t;on[t]=!on[t];b.setAttribute('aria-pressed',String(on[t]));draw();side()});
+const ro=new ResizeObserver(draw);ro.observe(document.getElementById('fig'));side();
+}
+</script>
+</body></html>
