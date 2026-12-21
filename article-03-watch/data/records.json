@@ -1,5 +1,155 @@
 [
  {
+  "id": "W7252942892",
+  "doi": "10.1108/sampj-01-2026-0112",
+  "title": "From symbolic decoupling to substantive coupling: semantic alignment between bank sustainability reports and sustainable finance standards",
+  "authors": [
+   "Olaf Weber",
+   "Qian Wang"
+  ],
+  "journal": "Sustainability Accounting, Management and Policy Journal",
+  "journal_id": "sampj",
+  "year": 2026,
+  "published": "2026-12-21",
+  "type": "article",
+  "language": "en",
+  "stream": "adjacent",
+  "terms": {
+   "adjacent": [
+    "greenwashing"
+   ]
+  },
+  "has_abstract": true,
+  "mentions_sustainability": true,
+  "first_seen": "2026-12-21"
+ },
+ {
+  "id": "W7252625946",
+  "doi": "10.1002/bse.71990",
+  "title": "From Ethicality to Action: How Sustainable Fashion Brands Turn Beliefs Into Purchases",
+  "authors": [
+   "Muhammad Kashif Javed",
+   "Aqsa Manzoor",
+   "Talat Qadeer"
+  ],
+  "journal": "Business Strategy and the Environment",
+  "journal_id": "bse",
+  "year": 2026,
+  "published": "2026-12-16",
+  "type": "article",
+  "language": "en",
+  "stream": "adjacent",
+  "terms": {
+   "adjacent": [
+    "greenwashing"
+   ]
+  },
+  "has_abstract": true,
+  "mentions_sustainability": true,
+  "first_seen": "2026-12-21"
+ },
+ {
+  "id": "W7252713482",
+  "doi": "10.1002/csr.71244",
+  "title": "Constraining Regulatory Capture in China: How Stakeholder Engagement Can Curb Corporate Pseudo‐Innovation",
+  "authors": [
+   "Xin Chen",
+   "Zhaopeng Chu",
+   "Jun Yang"
+  ],
+  "journal": "Corporate Social Responsibility and Environmental Management",
+  "journal_id": "csrem",
+  "year": 2026,
+  "published": "2026-12-16",
+  "type": "article",
+  "language": "en",
+  "stream": "adjacent",
+  "terms": {
+   "adjacent": [
+    "greenwashing"
+   ]
+  },
+  "has_abstract": true,
+  "mentions_sustainability": false,
+  "first_seen": "2026-12-21"
+ },
+ {
+  "id": "W7252430645",
+  "doi": "10.1002/csr.71247",
+  "title": "Greenwashing and Abnormal Audit Fees: Evidence From U.S. Listed Firms",
+  "authors": [
+   "FJ Mohaimen",
+   "Muhammad Nurul Houqe",
+   "Walid Cheffi"
+  ],
+  "journal": "Corporate Social Responsibility and Environmental Management",
+  "journal_id": "csrem",
+  "year": 2026,
+  "published": "2026-12-14",
+  "type": "article",
+  "language": "en",
+  "stream": "adjacent",
+  "terms": {
+   "adjacent": [
+    "greenwashing"
+   ]
+  },
+  "has_abstract": true,
+  "mentions_sustainability": true,
+  "first_seen": "2026-12-21"
+ },
+ {
+  "id": "W7252389077",
+  "doi": "10.1002/csr.71252",
+  "title": "Distrust, Discomfort, and Disengagement: Linking Hotels' Disconfirming Sustainability Signals to Guests' Negative Responses and Pro‐Environmental Behavior Withdrawal",
+  "authors": [
+   "Chichaya Leruksa",
+   "Pipatpong Fakfare",
+   "Rob Law"
+  ],
+  "journal": "Corporate Social Responsibility and Environmental Management",
+  "journal_id": "csrem",
+  "year": 2026,
+  "published": "2026-12-14",
+  "type": "article",
+  "language": "en",
+  "stream": "adjacent",
+  "terms": {
+   "adjacent": [
+    "greenwashing"
+   ]
+  },
+  "has_abstract": true,
+  "mentions_sustainability": true,
+  "first_seen": "2026-12-21"
+ },
+ {
+  "id": "W7250732026",
+  "doi": "10.1016/j.jenvman.2026.131611",
+  "title": "Potential and limits of susceptibility-guided harvest allocation for reducing forest susceptibility to spruce bark beetle damage at the national scale",
+  "authors": [
+   "Nicolás Cattaneo",
+   "Paal Krokene",
+   "Marta Vergarechea",
+   "Rasmus Astrup"
+  ],
+  "journal": "Journal of Environmental Management",
+  "journal_id": "jem",
+  "year": 2026,
+  "published": "2026-12-12",
+  "type": "article",
+  "language": "en",
+  "stream": "adjacent",
+  "terms": {
+   "adjacent": [
+    "business-as-usual"
+   ]
+  },
+  "has_abstract": true,
+  "mentions_sustainability": false,
+  "first_seen": "2026-12-21"
+ },
+ {
   "id": "W7247756454",
   "doi": "10.1002/csr.71218",
   "title": "Heterogeneous ESG Effects on Corporate Reputation: The Role of Visibility, Innovation Orientation, and Greenwashing",
@@ -190,7 +340,7 @@
   "authors": [
    "Ibrahim Issifu",
    "Ilyass Dahmouni",
-   "U. Rashid Sumaila"
+   "Ussif Rashid Sumaila"
   ],
   "journal": "Journal of Environmental Management",
   "journal_id": "jem",
@@ -1444,7 +1594,7 @@
   "authors": [
    "José Bardales",
    "Hai Van Le",
-   "Jessica Kaminsky",
+   "Jessica A. Kaminsky",
    "Anderson Rodrigo de Queiroz"
   ],
   "journal": "Journal of Cleaner Production",
@@ -1565,7 +1715,7 @@
   "doi": "10.1002/csr.70864",
   "title": "The Business Case for Sustainability: An Empirical Analysis of 21 Companies' Engagement With the United Nations Sustainable Development Goals",
   "authors": [
-   "Michael W. Hansen",
+   "Michael Wendelboe Hansen",
    "Henrik Gundelach"
   ],
   "journal": "Corporate Social Responsibility and Environmental Management",
@@ -2501,7 +2651,7 @@
    "Elizabeth L. Kalies",
    "Matthew Ganser",
    "Nicolás Andrés Grosso-Giordano",
-   "Joseph Fargione"
+   "Joseph E. Fargione"
   ],
   "journal": "Journal of Cleaner Production",
   "journal_id": "jclp",
@@ -2962,7 +3112,7 @@
   "title": "ESG Disclosure as a Strategic Information Mechanism: A Bibliometric Review",
   "authors": [
    "Tan Dat Nguyen",
-   "Tran Quang Duong Hoang",
+   "Duong Tran Quang Hoang",
    "Qian Long Kweh"
   ],
   "journal": "Business Strategy and the Environment",
@@ -4092,9 +4242,9 @@
   "doi": "10.1016/j.jeem.2025.103274",
   "title": "Might India’s use of groundwater be weakly sustainable?",
   "authors": [
-   "David Blakeslee",
+   "David S. Blakeslee",
    "Mathilde Degois",
-   "Ram Fishman",
+   "Ram Mukul Fishman",
    "Esha Dilip Zaveri"
   ],
   "journal": "Journal of Environmental Economics and Management",
@@ -4373,7 +4523,7 @@
   "authors": [
    "Ones Amri",
    "Davide Calandra",
-   "Paolo Biancone",
+   "Paolo Pietro Biancone",
    "Hasna Chaibi"
   ],
   "journal": "Corporate Social Responsibility and Environmental Management",
@@ -5247,7 +5397,7 @@
    "Saeed Rabea Baatwah",
    "Waleed M. Alahdal",
    "Abbas Abdelrahman Adam Abdalla",
-   "Zalailah Salleh"
+   "Zalailah binti Salleh"
   ],
   "journal": "Journal of Environmental Management",
   "journal_id": "jem",
@@ -7733,7 +7883,7 @@
   "authors": [
    "Célia Santos",
    "Arnaldo Coelho",
-   "Alzira Marques"
+   "Alzira Maria Ascensão Marques"
   ],
   "journal": "Social Responsibility Journal",
   "journal_id": "srj",
@@ -7955,7 +8105,7 @@
   "title": "Consumers' purchase behavior of Cradle to Cradle Certified® products—The role of trust and supply chain transparency",
   "authors": [
    "Svenja Damberg",
-   "Ulla A. Saari",
+   "Ulla Anneli Saari",
    "Morgane M.C. Fritz",
    "Vytautė Dlugoborskytė",
    "Katerina Božič"
@@ -8392,7 +8542,7 @@
   "title": "Habitat quality on the edge of anthropogenic pressures: Predicting the impact of land use changes in the Brazilian Upper Paraguay river Basin",
   "authors": [
    "Mélanie Broquet",
-   "Felipe S. Campos",
+   "Felipe Siqueira Campos",
    "Pedro Cabral",
    "João David"
   ],
@@ -8713,7 +8863,7 @@
    "Odilanei Morais dos Santos",
    "Hafez Abdo",
    "Marcelo Álvaro da Silva Macedo",
-   "Luciano Losekann"
+   "Luciano Dias Losekann"
   ],
   "journal": "Corporate Social Responsibility and Environmental Management",
   "journal_id": "csrem",
@@ -9850,7 +10000,7 @@
   "title": "Integration of ecosystem services and life cycle assessment allows improved accounting of sustainability benefits of nature-based solutions for brownfield redevelopment",
   "authors": [
    "Khaled Alshehri",
-   "Michael Harbottle",
+   "Michael John Harbottle",
    "Devin Sapsford",
    "Alistair Beames",
    "Peter John Cleall"
@@ -9919,7 +10069,8 @@
   },
   "has_abstract": true,
   "mentions_sustainability": false,
-  "first_seen": "2026-11-17"
+  "first_seen": "2026-11-17",
+  "missing_since": "2026-12-21"
  },
  {
   "id": "W4366768599",
@@ -9931,7 +10082,7 @@
    "Erik Roos Lindgreen",
    "Sandra Caeiro",
    "Roberta Salomone",
-   "Tomás B. Ramos"
+   "Tomás Barros Ramos"
   ],
   "journal": "Corporate Social Responsibility and Environmental Management",
   "journal_id": "csrem",
@@ -11658,7 +11809,7 @@
   "doi": "10.1016/j.jclepro.2021.128016",
   "title": "Measuring the sustainability of investment funds: A critical review of methods and frameworks in sustainable finance",
   "authors": [
-   "I. Popescu",
+   "Ioana-Stefania Popescu",
    "Claudia Hitaj",
    "Enrico Benetto"
   ],
@@ -11739,7 +11890,7 @@
    "Santiago Aguirre",
    "Edwin Puertas",
    "Giulia Bruno",
-   "Paolo C. Priarone",
+   "Paolo Claudio Priarone",
    "Luca Settineri"
   ],
   "journal": "Journal of Cleaner Production",
@@ -12073,7 +12224,7 @@
   "doi": "10.1016/j.jclepro.2020.125779",
   "title": "Wind energy for sustainable development: Driving factors and future outlook",
   "authors": [
-   "Perry Sadorsky"
+   "Perry A. Sadorsky"
   ],
   "journal": "Journal of Cleaner Production",
   "journal_id": "jclp",
@@ -12200,7 +12351,7 @@
   "title": "Development of an integrated sustainability matrix to depict challenges and trade-offs of introducing bio-based plastics in the food packaging value chain",
   "authors": [
    "Spyridoula Gerassimidou",
-   "Olwenn Martin",
+   "Olwenn Viviane Martin",
    "Stephen P. Chapman",
    "John Ν. Hahladakis",
    "Eleni Iacovidou"
@@ -12595,7 +12746,7 @@
    "Wayan G. Santika",
    "M. Anisuzzaman",
    "Tania Urmee",
-   "Parisa A. Bahri",
+   "Parisa Arabzadeh Bahri",
    "Rodrigo A. Escobar"
   ],
   "journal": "Journal of Cleaner Production",
@@ -12621,7 +12772,7 @@
   "authors": [
    "Mallory Elise Flowers",
    "Daniel C. Matisoff",
-   "Douglas S. Noonan"
+   "Douglas Simpson Noonan"
   ],
   "journal": "Business Strategy and the Environment",
   "journal_id": "bse",
@@ -12734,7 +12885,8 @@
   },
   "has_abstract": true,
   "mentions_sustainability": true,
-  "first_seen": "2026-11-17"
+  "first_seen": "2026-11-17",
+  "missing_since": "2026-12-21"
  },
  {
   "id": "W3008515000",
@@ -13193,7 +13345,8 @@
   },
   "has_abstract": true,
   "mentions_sustainability": true,
-  "first_seen": "2026-11-17"
+  "first_seen": "2026-11-17",
+  "missing_since": "2026-12-21"
  },
  {
   "id": "W2971675239",
@@ -13357,7 +13510,7 @@
   "title": "Integrated sustainability and resilience assessment framework: From theory to practice",
   "authors": [
    "Samira Roostaie",
-   "N. O. Nawari",
+   "Nawari O. Nawari",
    "Charles Joseph Kibert"
   ],
   "journal": "Journal of Cleaner Production",
@@ -13637,7 +13790,7 @@
   "authors": [
    "Simon H. Roberts",
    "Colin J. Axon",
-   "Nigel Goddard",
+   "Nigel H. Goddard",
    "Barney D. Foran",
    "Benjamin S. Warr"
   ],
@@ -14360,7 +14513,7 @@
   "title": "Ambiguity, reasoned determination, and climate-change policy",
   "authors": [
    "Robert G. Chambers",
-   "Tigran Melkonyan"
+   "Tigran A. Melkonyan"
   ],
   "journal": "Journal of Environmental Economics and Management",
   "journal_id": "jeem",
@@ -14471,7 +14624,7 @@
    "Annie V. Weisbrod",
    "Debalina Sengupta",
    "Seung‐Jin Lee",
-   "Jane Bare",
+   "Jane C. Bare",
    "Ed Zanoli",
    "Gurbakhash Singh Bhander",
    "Manuel Ceja"
@@ -14499,7 +14652,7 @@
   "authors": [
    "Evelien de Hoop",
    "Auke J K Pols",
-   "Henny Romijn"
+   "Henny A. Romijn"
   ],
   "journal": "Journal of Responsible Innovation",
   "journal_id": "jri",
