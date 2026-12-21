@@ -1,5 +1,278 @@
 [
  {
+  "id": "W7128690074",
+  "doi": "10.1016/j.ecolecon.2026.109356",
+  "url": "https://doi.org/10.1016/j.ecolecon.2026.109356",
+  "title": "Circular bioeconomy: always the same hijacking? Revisiting Pearce and Turner's genealogy in light of Georgescu-Roegen's bioeconomics",
+  "authors": [
+   "Franck-Dominique Vivien",
+   "Baptiste Monsaingeon"
+  ],
+  "journal": "Ecological Economics",
+  "journal_id": "ee",
+  "quartile": "Q1",
+  "published": "2026-12-17",
+  "type": "article",
+  "added": "2026-12-21",
+  "abstract": "This paper critically revisits the genealogy of the circular economy concept, highlighting a conceptual “hijacking” in its reinterpretation by Pearce and Turner (1990). Through a close reading of foundational texts and Georgescu-Roegen's bioeconomic perspective, we analyze how the circular economy shifted from a critique of mechanistic epistemology to a celebrated pillar of ecological economics. Our findings reveal a striking reversal: Pearce and Turner frame circular economy as an innovative paradigm aligned with strong sustainability, whereas Georgescu-Roegen saw it as emblematic of standard economics. This semantic drift obscures thermodynamic constraints and perpetuates myths of technological and economical optimism. We argue that current narratives promoting a “circular bioeconomy” risk reinforcing these misconceptions. Addressing this hijacking requires renewed attention to material limits, entropy, and the normative foundations of ecological economics.",
+  "keywords": [
+   "circular economy",
+   "circular bioeconomy",
+   "Georgescu-Roegen",
+   "bioeconomics",
+   "genealogy of concepts",
+   "strong sustainability",
+   "thermodynamic constraints",
+   "entropy",
+   "material limits",
+   "ecological economics"
+  ],
+  "cited": [
+   "W3037473845"
+  ],
+  "score": 3.1,
+  "terms": [
+   "strong sustainability",
+   "ecological economics"
+  ],
+  "theories": [
+   {
+    "id": "ecological-economics",
+    "why": [
+     "mentions \"ecological economics\"",
+     "mentions \"strong sustainability\""
+    ]
+   },
+   {
+    "id": "circular-society",
+    "why": [
+     "cites Calisto Friant et al. 2020"
+    ]
+   }
+  ],
+  "watched": []
+ },
+ {
+  "id": "W7252552565",
+  "doi": "10.1007/s10098-026-03638-x",
+  "url": "https://doi.org/10.1007/s10098-026-03638-x",
+  "title": "Integrating planetary boundaries into sustainable planning and optimization of bio-based supply chains: an avocado oil case study",
+  "authors": [
+   "Samir Meramo",
+   "Ángel Darío González-Delgado"
+  ],
+  "journal": "Clean Technologies and Environmental Policy",
+  "journal_id": "ctep",
+  "quartile": "Q2",
+  "published": "2026-12-16",
+  "type": "article",
+  "added": "2026-12-21",
+  "abstract": "The planetary boundaries (PB) framework defines a safe operating space for critical Earth-system processes, yet PB-based thresholds are rarely incorporated directly into supply-chain optimization alongside economic and social objectives. This study develops a multi-objective framework that integrates life-cycle assessment, techno-economic assessment, social life-cycle indicators, and superstructure optimization. Global PB-compatible budgets for climate change, marine eutrophication, freshwater eutrophication, land use, and water use are converted to annual per-capita safe operating spaces using an equal-per-capita allocation rule and the 2024 world population. The resulting category-specific ratios enter the environmental objective alongside total annualized cost and fair-salary risk. The framework is applied to avocado oil produced from non-edible avocado side streams in northern Colombia and delivered to food and cosmetics customers in Hamburg. The environmental corner solution selects a water-integration configuration in Sincelejo-Sucre, with an aggregate PB-based score of 1.33, an annual cost of USD 4.31 million, and a social impact of 9.22 × 10 6 medium-risk hours. Optimization of the economic and social objectives selects a heat-integration configuration at the same location, with a cost of USD 2.36 million, a social impact of 6.97 × 10 6 medium-risk hours, and a higher environmental score of 1.92. Enumeration of all feasible discrete designs identifies these two alternatives as the Pareto-efficient set. The principal contribution is the direct incorporation of downscaled PB thresholds into a cradle-to-grave, three-pillar optimization model for a non-fuel bio-based product, making the allocation assumptions and sustainability trade-offs explicit.",
+  "keywords": [
+   "planetary boundaries",
+   "avocado oil",
+   "multi-objective optimization",
+   "superstructure optimization",
+   "life cycle assessment",
+   "techno-economic analysis",
+   "heat integration",
+   "water integration",
+   "sustainability trade-offs"
+  ],
+  "cited": [
+   "W4386706488"
+  ],
+  "score": 4.6,
+  "terms": [
+   "planetary boundaries",
+   "safe operating space"
+  ],
+  "theories": [
+   {
+    "id": "planetary-boundaries",
+    "why": [
+     "mentions \"planetary boundaries\"",
+     "mentions \"safe operating space\"",
+     "cites Richardson et al. 2023"
+    ]
+   },
+   {
+    "id": "absolute-biophysical-accounting",
+    "why": [
+     "mentions \"planetary boundaries\" with \"life-cycle\""
+    ]
+   }
+  ],
+  "watched": []
+ },
+ {
+  "id": "W7252038059",
+  "doi": "10.1007/s10551-026-06533-z",
+  "url": "https://doi.org/10.1007/s10551-026-06533-z",
+  "title": "Sufficiency Ethics: Organizing for Enoughness",
+  "authors": [
+   "Pasi Heikkurinen",
+   "Maike Gossen",
+   "Nancy M. P. Bocken",
+   "Thomas Princen"
+  ],
+  "journal": "Journal of Business Ethics",
+  "journal_id": "jbe",
+  "quartile": "Q1",
+  "published": "2026-12-14",
+  "type": "article",
+  "added": "2026-12-21",
+  "abstract": "This article introduces sufficiency ethics as an alternative foundation for reorienting human organizations, most importantly business, under conditions of ecological overshoot. We conceptualize sufficiency as a process of “just enough” involving an ongoing balancing between deficiency and excess and distinguish it from, while relating it to, sustainability. The article develops the metaethical foundations of sufficiency through a process ontology of finitude and an epistemology of thresholds and subsequently articulates sufficiency as an integrative normative framework encompassing virtue ethics, deontology, and utilitarianism. A central contribution is the argument that sufficiency requires attention to both the quantity and the quality of organizational action, evaluating practices in relation to matter-energy throughput, social value, and their contribution to human and ecological flourishing. By situating the contributions to this Special Issue within the emerging framework of sufficiency ethics, we illustrate how sufficiency offers a moral orientation for organizations operating amid the ecological crisis. The article concludes by outlining key research directions and posing ethical questions for scholars and practitioners seeking to align organizational action with ecological limits, ecological justice, and an understanding of enoughness.",
+  "keywords": [
+   "ecological overshoot",
+   "business ethics",
+   "organizational ethics",
+   "ecological limits",
+   "ecological justice",
+   "threshold",
+   "virtue ethics",
+   "deontology",
+   "utilitarianism",
+   "social values",
+   "environmental crisis",
+   "eudaimonia"
+  ],
+  "cited": [
+   "W1517861947",
+   "W2894770321",
+   "W4386706488"
+  ],
+  "score": 5.2,
+  "terms": [
+   "ecological limits",
+   "ecological overshoot",
+   "throughput",
+   "sufficiency"
+  ],
+  "theories": [
+   {
+    "id": "sufficiency-post-growth-organizing",
+    "why": [
+     "mentions \"sufficiency\" with \"organizations\"",
+     "cites Bocken & Short 2016"
+    ]
+   },
+   {
+    "id": "ecological-economics",
+    "why": [
+     "cites Bonnedahl & Heikkurinen 2018"
+    ]
+   },
+   {
+    "id": "planetary-boundaries",
+    "why": [
+     "cites Richardson et al. 2023"
+    ]
+   }
+  ],
+  "watched": [
+   "Bocken",
+   "Heikkurinen"
+  ]
+ },
+ {
+  "id": "W7252620493",
+  "doi": "10.1016/j.spc.2026.12.007",
+  "url": "https://doi.org/10.1016/j.spc.2026.12.007",
+  "title": "Safe but not just: Absolute environmental sustainability of polylactic acid production across allocation principles, producing countries and recycling strategies",
+  "authors": [
+   "Ricardo Rebolledo-Leiva",
+   "Antonio Carlos Farrapo Junior",
+   "Diogo A. Lopes Silva",
+   "Sara González‐García"
+  ],
+  "journal": "Sustainable Production and Consumption",
+  "journal_id": "spc",
+  "quartile": "Q1",
+  "published": "2026-12-01",
+  "type": "article",
+  "added": "2026-12-21",
+  "abstract": "",
+  "keywords": [
+   "polylactic acid",
+   "just transition",
+   "biopolymer production",
+   "recycling strategies",
+   "solvent-based recycling",
+   "freshwater eutrophication",
+   "climate change impacts",
+   "carbon storage",
+   "bioeconomy",
+   "bioplastic feedstock"
+  ],
+  "cited": [
+   "W1999167944",
+   "W4378905467",
+   "W4386706488"
+  ],
+  "score": 4.6,
+  "terms": [
+   "absolute environmental sustainability"
+  ],
+  "theories": [
+   {
+    "id": "planetary-boundaries",
+    "why": [
+     "cites Steffen et al. 2015",
+     "cites Richardson et al. 2023",
+     "cites Rockström et al. 2023"
+    ]
+   },
+   {
+    "id": "absolute-biophysical-accounting",
+    "why": [
+     "mentions \"absolute environmental sustainability\""
+    ]
+   }
+  ],
+  "watched": []
+ },
+ {
+  "id": "W7252818592",
+  "doi": "10.1111/basr.70083",
+  "url": "https://doi.org/10.1111/basr.70083",
+  "title": "The Nexus Between Environmental Management Accounting and Bioeconomy: The Past, the Present, and Future",
+  "authors": [
+   "Ioannis E. Nikolaou"
+  ],
+  "journal": "Business and Society Review",
+  "journal_id": "bsr",
+  "quartile": "Q3",
+  "published": "2026-12-01",
+  "type": "article",
+  "added": "2026-12-21",
+  "abstract": "Corporate sustainability topics are rapidly expanding their content to include bioeconomy. Although initially the concept was a political narrative, it later became necessary for the business community to achieve viability. An essential condition for the effective role of businesses in sustainability is the upgrading and harmonization of the Environmental Management Accounting (EMA) techniques with the new concepts of bioeconomy and circular economy. This paper aims to develop an analytical framework for identifying potential links between EMA and business‐related bioeconomy issues. It aims to highlight the strengths and weaknesses of the existing literature, primarily to identify gaps in scientific research. This will contribute to a future research agenda that will assist scholars in the field of business and society in conducting theoretical and empirical studies. The findings reveal a significant gap in the business‐and‐society literature concerning bioeconomy issues. At the same time, it seems that despite the rapid progress of the field of EMA, there is an equally significant lag in the integration of bioeconomy issues that are crucial for achieving strong sustainability and a complete circular economy in the future rather than merely promoting a business‐case perspective.",
+  "keywords": [
+   "environmental management accounting",
+   "bioeconomy",
+   "circular economy",
+   "corporate sustainability",
+   "business and society",
+   "strong sustainability",
+   "research gaps",
+   "analytical framework"
+  ],
+  "cited": [],
+  "score": 2.4,
+  "terms": [
+   "strong sustainability"
+  ],
+  "theories": [
+   {
+    "id": "ecological-economics",
+    "why": [
+     "mentions \"strong sustainability\""
+    ]
+   }
+  ],
+  "watched": []
+ },
+ {
   "id": "W7249578302",
   "doi": "10.1007/s10551-026-06523-1",
   "url": "https://doi.org/10.1007/s10551-026-06523-1",
