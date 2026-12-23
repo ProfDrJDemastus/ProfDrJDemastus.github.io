@@ -11,9 +11,9 @@ sfdr,SFDR,SFDR,2019,Disclosure,EU line,Double,Regulation,Regulator,Mandatory,Sel
 tax,EU Taxonomy,EU Taxonomy,2020,Disclosure,EU line,Threshold-based,Taxonomy,Regulator,Mandatory,Self-declaration,Organization,Cross-sector,Multi-issue,E,Investors,Active,European Commission
 csrd,CSRD,CSRD,2022,Disclosure,EU line,Double,Regulation,Regulator,Mandatory,Third party,Organization,Cross-sector,Multi-issue,ESG,Stakeholders,Active,European Commission
 esrs,ESRS,ESRS,2023,Disclosure,EU line,Double,Reporting standard,Regulator,Mandatory,Third party,Organization,Cross-sector,Multi-issue,ESG,Stakeholders,Active,EFRAG; European Commission
-cdp,CDP,CDP,2000,Disclosure,Investor and nature,Financial,Rating,NGO,Voluntary,Second party,Organization,Cross-sector,Multi-issue,E,Investors,Active,CDP
+cdp,CDP,CDP,2000,Disclosure,Investor and nature,Double,Rating,NGO,Voluntary,Second party,Organization,Cross-sector,Multi-issue,E,Investors,Active,CDP
 tnfd,TNFD,TNFD,2023,Disclosure,Investor and nature,Double,Reporting framework,Multi-stakeholder,Voluntary,Self-declaration,Organization,Cross-sector,Single-issue,E,Investors,Active,UNEP; UNDP; WWF; Global Canopy
-csa,S&P Global CSA,S&P CSA,1999,Disclosure,Ratings,Financial,Rating,Company,Voluntary,Second party,Organization,Cross-sector,Multi-issue,ESG,Investors,Active,S&P Global
+csa,S&P Global CSA,S&P CSA,1999,Disclosure,Ratings,Double,Rating,Company,Voluntary,Second party,Organization,Cross-sector,Multi-issue,ESG,Investors,Active,S&P Global
 ecov,EcoVadis,EcoVadis,2007,Disclosure,Ratings,Not stated,Rating,Company,Voluntary,Second party,Organization,Cross-sector,Multi-issue,ESG,Buyers,Active,EcoVadis
 sust,Sustainalytics ESG Risk Ratings,Sustainalytics,2008,Disclosure,Ratings,Financial,Rating,Company,Voluntary,Second party,Organization,Cross-sector,Multi-issue,ESG,Investors,Active,Morningstar
 msci,MSCI ESG Ratings,MSCI ESG,2010,Disclosure,Ratings,Financial,Rating,Company,Voluntary,Second party,Organization,Cross-sector,Multi-issue,ESG,Investors,Active,MSCI
@@ -63,13 +63,13 @@ bs8900,BS 8900,BS 8900,2006,Principles,Guidance standards,Not stated,Guidance,In
 i26000,ISO 26000,ISO 26000,2010,Principles,Guidance standards,Not stated,Guidance,Independent standard setter,Voluntary,None,Organization,Cross-sector,Multi-issue,ESG,Management,Active,ISO
 i20400,ISO 20400,ISO 20400,2017,Principles,Guidance standards,Not stated,Guidance,Independent standard setter,Voluntary,None,Organization,Cross-sector,Multi-issue,ESG,Management,Active,ISO
 gstc,GSTC Criteria,GSTC,2008,Principles,Tourism criteria,Not stated,Principles,Multi-stakeholder,Voluntary,Accredited third party,Site,Hospitality,Multi-issue,ESG,Management,Active,UNEP; UNWTO; Rainforest Alliance
-tns,The Natural Step,Natural Step,1989,Principles,Thresholds and systems,Not stated,Principles,NGO,Voluntary,None,Organization,Cross-sector,Multi-issue,ESG,Management,Active,The Natural Step
+tns,The Natural Step,Natural Step,1989,Principles,Thresholds and systems,Threshold-based,Principles,NGO,Voluntary,None,Organization,Cross-sector,Multi-issue,ESG,Management,Active,The Natural Step
 natcap,Natural Capitalism,Natural Capitalism,1999,Principles,Thresholds and systems,Not stated,Principles,Academic,Voluntary,None,Organization,Cross-sector,Multi-issue,E,Management,Active,Rocky Mountain Institute
 pb,Planetary Boundaries,Planetary Boundaries,2009,Principles,Thresholds and systems,Threshold-based,Principles,Academic,Voluntary,None,Territory,Cross-sector,Multi-issue,E,Stakeholders,Active,Stockholm Resilience Centre
 dough,Doughnut Economics,Doughnut,2012,Principles,Thresholds and systems,Threshold-based,Principles,NGO,Voluntary,None,Organization,Cross-sector,Multi-issue,ESG,Stakeholders,Active,Oxfam; DEAL; CET Amsterdam
 pbb,Planetary Boundaries for Business,PB for Business,2019,Principles,Thresholds and systems,Threshold-based,Guidance,Company,Voluntary,None,Organization,Cross-sector,Multi-issue,E,Management,Active,Kering; CISL
 sdpi,SDPI (UNRISD),SDPI,2022,Principles,Thresholds and systems,Threshold-based,Guidance,Intergovernmental,Voluntary,None,Organization,Cross-sector,Multi-issue,ESG,Stakeholders,Active,UNRISD
-circ,Circular Economy,Circular Economy,2012,Principles,Circularity,Not stated,Principles,NGO,Voluntary,None,Organization,Cross-sector,Single-issue,E,Management,Active,Ellen MacArthur Foundation; B&Q; BT; Cisco; National Grid; Renault
+circ,Circular Economy (Ellen MacArthur Foundation),Circular Economy (EMF),2012,Principles,Circularity,Not stated,Principles,NGO,Voluntary,None,Organization,Cross-sector,Single-issue,E,Management,Active,Ellen MacArthur Foundation; B&Q; BT; Cisco; National Grid; Renault
 bs8001,BS 8001,BS 8001,2017,Principles,Circularity,Not stated,Guidance,Independent standard setter,Voluntary,None,Organization,Cross-sector,Single-issue,E,Management,Active,BSI
 i59000,ISO 59000 series,ISO 59000,2024,Principles,Circularity,Not stated,Guidance,Independent standard setter,Voluntary,None,Organization,Cross-sector,Single-issue,E,Management,Active,ISO
 re100,RE100,RE100,2014,Principles,Climate commitments,Not stated,Commitment,NGO,Voluntary,Self-declaration,Organization,Cross-sector,Single-issue,E,Stakeholders,Active,Climate Group; CDP
