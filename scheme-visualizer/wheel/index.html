@@ -9,7 +9,7 @@
    COLOUR white ground, ink tree, teal lead; leaves in materiality hues; links ink, blue and magenta by type
    TYPE Libre Caslon Text for crest and roundels, Inter for labels
    LAYOUT title and controls across the top, poster left, reading panel right on wide screens and below on phones */
-:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0d1416);--ink:light-dark(#14161a,#e6ecee);--mut:light-dark(#5a6068,#9aa5aa);--rule:light-dark(#c9cfd3,#2c3c42);--tint:light-dark(#f2f6f6,#13201f);--acc:light-dark(#0b5d63,#5fbcc2);--F:light-dark(#0b5d63,#5fbcc2);--I:light-dark(#b5651d,#e3a566);--D:light-dark(#6b4fa0,#ad94dc);--T:light-dark(#3f7d2a,#82c466);--N:light-dark(#7a808a,#8a929b);--Llin:light-dark(#14161a,#e6ecee);--Lorg:light-dark(#1f5fbf,#78a8f0);--Lcit:light-dark(#b0306a,#ec7fae)}
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0d1416);--ink:light-dark(#14161a,#e6ecee);--mut:light-dark(#5a6068,#9aa5aa);--rule:light-dark(#c9cfd3,#2c3c42);--tint:light-dark(#f2f6f6,#13201f);--acc:light-dark(#0b5d63,#5fbcc2);--F:light-dark(#0b5d63,#5fbcc2);--I:light-dark(#b5651d,#e3a566);--D:light-dark(#6b4fa0,#ad94dc);--T:light-dark(#3f7d2a,#82c466);--N:light-dark(#7a808a,#8a929b);--X:light-dark(#c6ccd2,#4a555c);--Llin:light-dark(#14161a,#e6ecee);--Lorg:light-dark(#1f5fbf,#78a8f0);--Lcit:light-dark(#b0306a,#ec7fae)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Inter,system-ui,sans-serif;overflow-x:clip}
@@ -32,11 +32,11 @@ h1{font:400 clamp(30px,4.6vw,46px)/1.06 "Libre Caslon Text",Georgia,serif;letter
 <h1>The magnificent multitude of schemes</h1>
 <p class="lead">Four super-families branch into scheme families, then into individual schemes and versions at the rim. Curves crossing the middle show how schemes in different families are tied. Hover over a scheme, family or super-family to preview its ties, or tap it to pin it and list them.</p>
 <div class="tg" id="tg">
-<button type="button" data-t="lin" aria-pressed="true" style="color:var(--Llin)"><i></i><span style="color:var(--ink)">Lineage and alignment</span></button>
+<button type="button" data-t="lin" aria-pressed="true" style="color:var(--Llin)"><i></i><span style="color:var(--ink)">Lineage</span></button>
 <button type="button" data-t="org" aria-pressed="true" style="color:var(--Lorg)"><i></i><span style="color:var(--ink)">Shared founding body</span></button>
-<button type="button" data-t="cit" aria-pressed="true" style="color:var(--Lcit)"><i></i><span style="color:var(--ink)">Cites</span></button>
+<button type="button" data-t="cit" aria-pressed="true" style="color:var(--Lcit)"><i></i><span style="color:var(--ink)">Relies on or aligned with</span></button>
 </div>
-<div class="mk"><span><b style="background:var(--F)"></b>F financial</span><span><b style="background:var(--I)"></b>I impact</span><span><b style="background:var(--D)"></b>D double</span><span><b style="background:var(--T)"></b>T threshold-based</span><span><b style="background:var(--N)"></b>N none stated</span><span><b style="border:2px solid var(--ink)"></b>Absorbed, superseded or ended</span></div>
+<div class="mk"><span><b style="background:var(--F)"></b>F financial</span><span><b style="background:var(--I)"></b>I impact</span><span><b style="background:var(--D)"></b>D double</span><span><b style="background:var(--T)"></b>T threshold-based</span><span><b style="background:var(--N)"></b>N not stated</span><span><b style="background:var(--X)"></b>X not applicable</span><span><b style="border:2px solid var(--ink)"></b>Absorbed, superseded or ended</span></div>
 </div></header>
 
 <style>
@@ -58,7 +58,7 @@ h1{font:400 clamp(30px,4.6vw,46px)/1.06 "Libre Caslon Text",Georgia,serif;letter
 <div class="scroll"><div class="fig" id="fig"><div class="tip" id="tip" role="tooltip"></div><svg id="svg" role="img" aria-label="Radial family tree of sustainability schemes with cross-family links"></svg></div></div>
 <aside class="side" id="side" aria-live="polite"></aside>
 </div>
-<p class="note">Prototype. Schemes, versions, years and materiality codes are provisional, from desk knowledge, and need checking; links are hand-entered from known founding bodies, alignment statements and cross-references, not mined from the documents. Sustainability stages are not used. Layout method: radial hierarchy with edge bundling (Holten, 2006).</p>
+<p class="note">Prototype. Schemes, versions, years and materiality codes are provisional, from desk knowledge, and need checking; lineage and reliance ties each have a published source, listed on the <a href="../genealogy/#links" style="color:var(--acc)">genealogy timeline</a>. Shared founding bodies are still hand-entered. Sustainability stages are not used. Layout method: radial hierarchy with edge bundling (Holten, 2006).</p>
 </div></section>
 
 <script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.8.5/d3.min.js"></script>
@@ -73,15 +73,15 @@ const TREE={name:'Sustainability schemes',children:[
   {name:'Investor and nature',children:[L('cdp','CDP',2000,'F'),L('tnfd','TNFD',2023,'D')]},
   {name:'Ratings',children:[L('csa','S&P Global CSA',1999,'F'),L('ecov','EcoVadis',2007,'N'),L('sust','Sustainalytics',2008,'F'),L('msci','MSCI ESG Ratings',2010,'F')]}]},
  {name:'Measurement',children:[
-  {name:'Carbon accounting',children:[L('ghgp','GHG Protocol',2001,'N'),L('i14064','ISO 14064',2006,'N'),L('pas2050','PAS 2050',2008,'N'),L('pas2060','PAS 2060',2010,'N'),L('i14067','ISO 14067',2013,'N'),L('pcaf','PCAF',2015,'N'),L('i14068','ISO 14068-1',2023,'N')]},
-  {name:'Impact accounting',children:[L('lca','ISO 14040 and 14044',1997,'N'),L('ncp','Natural Capital Protocol',2016,'D')]},
-  {name:'Assurance',children:[L('aa1000','AA1000',1999,'N'),L('isae3000','ISAE 3000',2003,'N'),L('isae3410','ISAE 3410',2012,'N'),L('issa5000','ISSA 5000',2024,'N')]}]},
+  {name:'Carbon accounting',children:[L('ghgp','GHG Protocol',2001,'X'),L('i14064','ISO 14064',2006,'X'),L('pas2050','PAS 2050',2008,'X'),L('pas2060','PAS 2060',2010,'X',1),L('i14067','ISO 14067',2013,'X'),L('pcaf','PCAF',2015,'X'),L('i14068','ISO 14068-1',2023,'X')]},
+  {name:'Impact accounting',children:[L('lca','ISO 14040 and 14044',1997,'X'),L('ncp','Natural Capital Protocol',2016,'D')]},
+  {name:'Assurance',children:[L('aa1000','AA1000',1999,'X'),L('isae3000','ISAE 3000',2003,'X'),L('isae3410','ISAE 3410',2012,'X',1),L('issa5000','ISSA 5000',2024,'X')]}]},
  {name:'Conformity',children:[
-  {name:'Management systems',children:[L('bs','BS 7750',1992,'N',1),L('emas','EMAS',1993,'N'),L('i96','ISO 14001:1996',1996,'N',1),L('i04','ISO 14001:2004',2004,'N',1),L('i50001','ISO 50001',2011,'N'),L('i20121','ISO 20121',2012,'N'),L('i15','ISO 14001:2015',2015,'N',1),L('i45001','ISO 45001',2018,'N'),L('i26','ISO 14001:2026',2026,'N')]},
-  {name:'Ecolabels',children:[L('angel','Blue Angel',1978,'N'),L('swan','Nordic Swan',1989,'N'),L('euel','EU Ecolabel',1992,'N'),L('gk','Green Key',1994,'N'),L('i14020','ISO 14020 series',1998,'N'),L('c2c','Cradle to Cradle',2005,'N')]},
-  {name:'Commodity certification',children:[L('fair','Fairtrade',1988,'N'),L('ra','Rainforest Alliance',1992,'N'),L('fsc','FSC',1993,'N'),L('msc','MSC',1997,'N'),L('pefc','PEFC',1999,'N')]},
-  {name:'Buildings',children:[L('breeam','BREEAM',1990,'N'),L('leed','LEED',1998,'N'),L('well','WELL',2014,'N')]},
-  {name:'Company certification',children:[L('bc','B Corp',2007,'N')]},
+  {name:'Management systems',children:[L('bs','BS 7750',1992,'X',1),L('emas','EMAS',1993,'X'),L('i96','ISO 14001:1996',1996,'X',1),L('i04','ISO 14001:2004',2004,'X',1),L('i50001','ISO 50001',2011,'X'),L('i20121','ISO 20121',2012,'X'),L('i15','ISO 14001:2015',2015,'X',1),L('i45001','ISO 45001',2018,'X'),L('i26','ISO 14001:2026',2026,'X')]},
+  {name:'Ecolabels',children:[L('angel','Blue Angel',1978,'X'),L('swan','Nordic Swan',1989,'X'),L('euel','EU Ecolabel',1992,'X'),L('gk','Green Key',1994,'X'),L('i14020','ISO 14020 series',1998,'N'),L('c2c','Cradle to Cradle',2005,'X')]},
+  {name:'Commodity certification',children:[L('fair','Fairtrade',1988,'X'),L('ra','Rainforest Alliance',1992,'X'),L('fsc','FSC',1993,'X'),L('msc','MSC',1997,'X'),L('pefc','PEFC',1999,'X')]},
+  {name:'Buildings',children:[L('breeam','BREEAM',1990,'X'),L('leed','LEED',1998,'X'),L('well','WELL',2014,'X')]},
+  {name:'Company certification',children:[L('bc','B Corp',2007,'X')]},
   {name:'Targets',children:[L('sbti','SBTi',2015,'T'),L('sbtn','SBTN',2023,'T')]}]},
  {name:'Principles',children:[
   {name:'UN agenda',children:[L('ungc','UN Global Compact',2000,'N'),L('sdgs','SDGs',2015,'N'),L('sdgc','SDG Compass',2015,'N')]},
@@ -90,23 +90,90 @@ const TREE={name:'Sustainability schemes',children:[
   {name:'Tourism criteria',children:[L('gstc','GSTC Criteria',2008,'N')]},
   {name:'Thresholds and systems',children:[L('tns','The Natural Step',1989,'N'),L('natcap','Natural Capitalism',1999,'N'),L('pb','Planetary Boundaries',2009,'T'),L('dough','Doughnut Economics',2012,'T'),L('pbb','PB for Business',2019,'T'),L('sdpi','SDPI (UNRISD)',2022,'T')]},
   {name:'Circularity',children:[L('circ','Circular Economy',2012,'N'),L('bs8001','BS 8001',2017,'N'),L('i59000','ISO 59000 series',2024,'N')]},
-  {name:'Climate commitments',children:[L('re100','RE100',2014,'N'),L('gfanz','GFANZ',2021,'N'),L('iwa42','IWA 42 net zero',2022,'N'),L('vcmi','VCMI Claims Code',2023,'N')]}]}]};
+  {name:'Climate commitments',children:[L('re100','RE100',2014,'N'),L('gfanz','GFANZ',2021,'N'),L('iwa42','IWA 42 net zero',2022,'N'),L('vcmi','VCMI Claims Code',2023,'X')]}]}]};
 const LINKS=[
- ['tcfd','tnfd','lin','TNFD is modeled on TCFD'],['tcfd','issb','lin','IFRS S2 builds on TCFD; ISSB took over its monitoring'],['sasb','issb','lin','SASB absorbed into the IFRS Foundation'],['iirc','issb','lin','IIRC absorbed into the IFRS Foundation'],['cdsb','issb','lin','CDSB absorbed into the IFRS Foundation'],['tpt','issb','lin','TPT materials moved to the IFRS Foundation'],
- ['nfrd','csrd','lin','CSRD replaces NFRD'],['csrd','esrs','lin','ESRS are the CSRD reporting standards'],['esrs','g21','lin','ESRS and GRI interoperability'],['esrs','issb','lin','ESRS and ISSB interoperability'],
- ['bs','i96','lin','ISO 14001 grew from BS 7750'],['emas','i15','lin','EMAS includes ISO 14001 requirements'],['pas2050','i14067','lin','ISO 14067 drew on PAS 2050'],['pas2060','i14068','lin','ISO 14068-1 follows PAS 2060 on carbon neutrality'],['bs8001','i59000','lin','ISO 59000 follows BS 8001 on circular economy'],['circ','bs8001','lin','BS 8001 builds on circular economy thinking'],
- ['gk','gstc','lin','Green Key is GSTC-recognized'],['pb','dough','lin','The doughnut ceiling uses planetary boundaries'],['pb','pbb','lin','Translates planetary boundaries for companies'],
- ['oecd','ungps','lin','2011 OECD update aligned with the UNGPs'],['ungps','csddd','lin','CSDDD builds on UNGP due diligence'],['oecd','csddd','lin','CSDDD builds on OECD due diligence'],['sdgs','sdgc','lin','SDG Compass guides business on the SDGs'],
- ['isae3000','issa5000','lin','ISSA 5000 succeeds ISAE 3000 for sustainability assurance'],['sbti','sbtn','lin','SBTN extends the SBTi model to nature'],['sbtn','tnfd','lin','TNFD and SBTN aligned guidance'],['fsc','pefc','lin','PEFC formed as an alternative to FSC'],['i26000','g21','lin','GRI and ISO 26000 linkage guidance'],
- ['g21','tnfd','org','UNEP behind both'],['g21','gstc','org','UNEP behind both'],['tnfd','gstc','org','UNEP behind both'],['tnfd','sbti','org','WWF behind both'],['fsc','msc','org','WWF co-founded both'],['msc','sbti','org','WWF behind both'],['fsc','tnfd','org','WWF behind both'],['sbti','ghgp','org','WRI behind both'],
- ['esrs','emas','org','European Commission behind both'],['euel','emas','org','European Commission behind both'],['csddd','csrd','org','European Commission behind both'],
- ['tcfd','sasb','org','Michael Bloomberg chaired both'],['gfanz','tcfd','org','Michael Bloomberg co-chaired GFANZ and chaired TCFD'],['cdp','sbti','org','CDP co-founded SBTi'],['ungc','sbti','org','UN Global Compact co-founded SBTi'],['cdp','re100','org','CDP partners on RE100'],
- ['ra','gstc','org','Rainforest Alliance behind both'],['g21','sdgc','org','GRI co-developed SDG Compass'],['ungc','sdgc','org','UN Global Compact co-developed SDG Compass'],['ghgp','sdgc','org','WBCSD behind both'],['ungc','sdgs','org','United Nations behind both'],
- ['i26','i26000','org','ISO behind both'],['i26','i14064','org','ISO behind both'],['i26','i59000','org','ISO behind both'],['i26','i14020','org','ISO behind both'],['bs','bs8900','org','BSI behind both'],['bs8900','bs8001','org','BSI behind both'],['pas2050','bs','org','BSI behind both'],
- ['issb','ghgp','cit','IFRS S2 requires GHG Protocol'],['esrs','ghgp','cit','ESRS E1 uses GHG Protocol'],['g21','ghgp','cit','GRI 305 uses GHG Protocol'],['sbti','ghgp','cit','SBTi uses GHG Protocol'],['tcfd','ghgp','cit','TCFD metrics use GHG Protocol'],['i14064','ghgp','cit','ISO 14064 is consistent with GHG Protocol'],['pcaf','ghgp','cit','PCAF builds on GHG Protocol Scope 3'],
- ['cdp','tcfd','cit','CDP aligned with TCFD'],['cdp','issb','cit','CDP aligned with IFRS S2'],['tnfd','issb','cit','TNFD aligns with ISSB'],['esrs','tcfd','cit','ESRS E1 draws on TCFD'],['tnfd','ncp','cit','TNFD draws on the Natural Capital Protocol'],
- ['sfdr','tax','cit','SFDR uses the EU Taxonomy'],['csrd','tax','cit','CSRD requires Taxonomy disclosures'],['vcmi','sbti','cit','VCMI claims require science-based targets'],['sdpi','pb','cit','SDPI sets thresholds with planetary boundaries']];
-const TYPES={lin:'Lineage and alignment',org:'Shared founding body',cit:'Cites'};
+ ["cdsb", "issb", "lin", "Consolidated from CDP into the IFRS Foundation in January 2022. CDSB then closed."],
+ ["sasb", "issb", "lin", "The IFRS Foundation calls the SASB Standards a key starting point for its own standards."],
+ ["iirc", "issb", "lin", "The Integrated Reporting Framework is now maintained by the IFRS Foundation. It was not replaced by IFRS S1 and S2."],
+ ["tcfd", "issb", "lin", "IFRS S1 and S2 fully incorporate the TCFD recommendations. TCFD disbanded in October 2023. The IFRS Foundation took over its monitoring role from 2024."],
+ ["tpt", "issb", "lin", "The IFRS Foundation took responsibility for the TPT disclosure materials in June 2024."],
+ ["gfanz", "tpt", "lin", "The TPT framework draws on transition plan components identified by GFANZ."],
+ ["tcfd", "tnfd", "lin", "TNFD uses the four TCFD pillars."],
+ ["ncp", "tnfd", "lin", "A legal summary says TNFD calls one stage of its LEAP approach consistent with the Protocol."],
+ ["nfrd", "csrd", "lin", "The CSRD was adopted because the 2014 NFRD rules were no longer seen as adequate."],
+ ["csrd", "esrs", "lin", "The Commission adopted the ESRS on 31 July 2023 for companies subject to the CSRD."],
+ ["g21", "esrs", "lin", "GRI supported the ESRS from 2021 through a co-creation agreement with EFRAG. GRI remains active."],
+ ["oecd", "csddd", "lin", "The directive's recitals refer to the Guidelines as developing the due diligence concept."],
+ ["ungps", "csddd", "lin", "The directive's recitals cite the Guiding Principles on human rights due diligence."],
+ ["ghgp", "pcaf", "lin", "The PCAF Standard carries the Built on GHG Protocol mark after review by WRI."],
+ ["sbti", "sbtn", "lin", "SBTN says it builds on the momentum of SBTi. It was founded in 2019 and released its first targets in 2023. The two are separate organizations."],
+ ["pas2050", "i14067", "lin", "An ISO committee presentation lists PAS 2050 as the first document in the background to ISO 14067. It does not state direct descent."],
+ ["pas2060", "i14068", "lin", "ISO 14068-1 supersedes PAS 2060, with withdrawal set for 31 December 2025."],
+ ["i14064", "i14068", "lin", "A certification body says ISO 14068-1 builds on ISO 14064-1 and 14064-3."],
+ ["i14067", "i14068", "lin", "The same source names ISO 14067."],
+ ["bs", "i96", "lin", "ISO 14001 superseded BS 7750, the first environmental management system standard."],
+ ["bs", "emas", "lin", "A university overview says BS 7750 served as the basis for EMAS. No official source found."],
+ ["isae3000", "issa5000", "lin", "Partial. ISSA 5000 replaces it for sustainability assurance from 15 December 2026. ISAE 3000 continues for other engagements."],
+ ["isae3410", "issa5000", "lin", "Subsumed into ISSA 5000. Its withdrawal takes effect with ISSA 5000, 15 December 2026."],
+ ["circ", "bs8001", "lin", "BS 8001 applies circular economy principles. Its debt to the Ellen MacArthur Foundation in particular is not confirmed."],
+ ["bs8001", "i59000", "lin", "BSI says the ISO series builds on BS 8001, and that ISO 59004 complements BS 8001 without replacing it."],
+ ["sdgs", "sdgc", "lin", "GRI, the UN Global Compact and WBCSD launched the Compass in September 2015 to guide companies on the SDGs."],
+ ["pb", "dough", "lin", "Raworth's environmental ceiling is the set of boundaries from Rockström et al. (2009)."],
+ ["pb", "pbb", "lin", "Kering and CISL applied the framework to companies in a January 2019 white paper."],
+ ["pb", "sdpi", "lin", "SDPI measures against sustainability thresholds, and a UNRISD note refers to planetary boundaries. Direct use is not confirmed."],
+ ["tnfd", "issb", "cit", "TNFD reports a high level of consistency with the ISSB Standards."],
+ ["esrs", "tcfd", "cit", "EFRAG's mapping showed the draft ESRS covering all the TCFD content."],
+ ["csrd", "tax", "cit", "Companies under the CSRD must report how far their activities align with the Taxonomy (Article 8)."],
+ ["sfdr", "tax", "cit", "The Taxonomy Regulation sets disclosures for financial products covered by the SFDR."],
+ ["issb", "ghgp", "cit", "IFRS S2 requires the 2004 Corporate Standard unless a jurisdiction or exchange requires another method."],
+ ["esrs", "ghgp", "cit", "ESRS E1 refers directly to the GHG Protocol."],
+ ["i14064", "ghgp", "cit", "ISO and GHG Protocol announced a partnership in September 2025 to develop joint standards. ISO described the 2006 standard as consistent and compatible with the GHG Protocol when the bodies agreed to promote both."],
+ ["cdp", "ghgp", "cit", "CDP's emissions reporting requirements are aligned with GHG Protocol standards. Start year not found."],
+ ["g21", "ghgp", "cit", "GRI 305 bases its greenhouse gas requirements on the Corporate Standard and the Scope 3 Standard. G4 did so earlier."],
+ ["sbti", "ghgp", "cit", "SBTi criteria define emissions scopes by the Corporate Standard. 2019 is the date of the version checked."],
+ ["tcfd", "ghgp", "cit", "TCFD guidance says emissions should be calculated in line with the GHG Protocol. The year is that of the updated guidance."],
+ ["cdp", "tcfd", "cit", "CDP aligned its questionnaire with TCFD in 2018."],
+ ["cdp", "issb", "cit", "CDP aligned its corporate questionnaire with IFRS S2 in 2024."],
+ ["cdp", "g21", "cit", "CDP and GRI jointly mapped GRI 102 and 103 to the 2026 questionnaire."],
+ ["cdp", "sbti", "cit", "The CDP questionnaire asks about targets approved by SBTi. 2019 is the earliest version checked."],
+ ["vcmi", "sbti", "cit", "The Claims Code requires a near-term target that follows SBTi criteria or an equivalent."],
+ ["emas", "i15", "cit", "ISO 14001 became the management system part of EMAS in the 2001 revision, and still is."],
+ ["gk", "gstc", "cit", "GSTC recognized the Green Key standard in March 2016. A secondary source reports that the status lapsed on 1 January 2025."],
+ ["esrs", "issb", "cit", "The IFRS Foundation and EFRAG published joint interoperability guidance on 2 May 2024."],
+ ["oecd", "ungps", "cit", "The 2011 edition added a human rights chapter consistent with the Guiding Principles."],
+ ["tnfd", "sbtn", "cit", "The two bodies wrote joint target-setting guidance as part of the TNFD beta releases."],
+ ["g21", "i26000", "cit", "ISO and GRI published a guide on using G4 and ISO 26000 together. An earlier guide covered G3."],
+ ["esrs", "tnfd", "cit", "A draft EFRAG table maps the two and says each informed the other from 2021 to 2023."],
+ ["ghgp", "pas2050", "cit", "The GHG Protocol Product Standard built on the first PAS 2050. This concerns that standard only, not the 2001 Corporate Standard."],
+ ['g21','tnfd','org','UNEP behind both'],
+ ['g21','gstc','org','UNEP behind both'],
+ ['tnfd','gstc','org','UNEP behind both'],
+ ['tnfd','sbti','org','WWF behind both'],
+ ['fsc','msc','org','WWF co-founded both'],
+ ['msc','sbti','org','WWF behind both'],
+ ['fsc','tnfd','org','WWF behind both'],
+ ['sbti','ghgp','org','WRI behind both'],
+ ['esrs','emas','org','European Commission behind both'],
+ ['euel','emas','org','European Commission behind both'],
+ ['csddd','csrd','org','European Commission behind both'],
+ ['tcfd','sasb','org','Michael Bloomberg chaired both'],
+ ['gfanz','tcfd','org','Michael Bloomberg co-chaired GFANZ and chaired TCFD'],
+ ['cdp','sbti','org','CDP co-founded SBTi'],
+ ['ungc','sbti','org','UN Global Compact co-founded SBTi'],
+ ['cdp','re100','org','CDP partners on RE100'],
+ ['ra','gstc','org','Rainforest Alliance behind both'],
+ ['g21','sdgc','org','GRI co-developed SDG Compass'],
+ ['ungc','sdgc','org','UN Global Compact co-developed SDG Compass'],
+ ['ghgp','sdgc','org','WBCSD behind both'],
+ ['ungc','sdgs','org','United Nations behind both'],
+ ['i26','i26000','org','ISO behind both'],
+ ['i26','i14064','org','ISO behind both'],
+ ['i26','i59000','org','ISO behind both'],
+ ['i26','i14020','org','ISO behind both'],
+ ['bs','bs8900','org','BSI behind both'],
+ ['bs8900','bs8001','org','BSI behind both'],
+ ['pas2050','bs','org','BSI behind both']];
+const TYPES={lin:'Lineage',org:'Shared founding body',cit:'Relies on or aligned with'};
 const on={lin:true,org:true,cit:true};let sel=null,hov=null;
 const esc=v=>String(v).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const root=d3.hierarchy(TREE);
@@ -115,7 +182,7 @@ const leaves=root.leaves(),byId={};leaves.forEach(l=>byId[l.data.id]=l);
 const GR={};root.descendants().filter(n=>n.depth===1||n.depth===2).forEach((n,i)=>{n.data.gid='grp'+i;GR[n.data.gid]=n});
 const node=id=>byId[id]||GR[id],members=id=>node(id).leaves().map(l=>l.data.id);
 const deg={};LINKS.forEach(([a,b])=>{deg[a]=(deg[a]||0)+1;deg[b]=(deg[b]||0)+1});
-const MN={F:'Financial',I:'Impact',D:'Double',T:'Threshold-based',N:'None stated'};
+const MN={F:'Financial',I:'Impact',D:'Double',T:'Threshold-based',N:'Not stated',X:'Not applicable'};
 const svg=d3.select('#svg');
 function draw(){
  const box=document.getElementById('fig'),W=box.clientWidth,H=box.clientHeight,R=Math.min(W,H)/2-158,cx=W/2,cy=H/2;
@@ -145,7 +212,7 @@ function side(){
  const el=document.getElementById('side');
  if(!sel){const top=Object.entries(deg).sort((a,b)=>b[1]-a[1]).slice(0,3).map(([id,n])=>`${byId[id].data.name} (${n})`).join(', ');
   const fams={};LINKS.forEach(([a,b])=>{const fa=byId[a].parent.parent.data.name,fb=byId[b].parent.parent.data.name;if(fa!==fb){const k=[fa,fb].sort().join(' and ');fams[k]=(fams[k]||0)+1}});
-  el.innerHTML=`<h2>Reading the poster</h2><p>The rim holds every scheme and version, oldest first within each family. Hollow dots are absorbed, superseded or ended.</p><h3>In this sample</h3><ul><li>${LINKS.length} cross-ties among ${leaves.length} members.</li><li>Most tied: ${esc(top)}.</li><li>Ties between super-families: ${Object.entries(fams).map(([k,v])=>esc(k)+' '+v).join('; ')}.</li><li>Current schemes with no cross-ties yet: ${esc(leaves.filter(l=>!deg[l.data.id]&&!l.data.ended).map(l=>l.data.name).join(', '))}.</li></ul><h3>Next step</h3><p>Add the sector schemes from the industry scheme list as extra families, and replace hand-entered ties with coded founders and mined citations.</p>`;return}
+  el.innerHTML=`<h2>Reading the poster</h2><p>The rim holds every scheme and version, oldest first within each family. Hollow dots are absorbed, superseded or ended.</p><h3>In this sample</h3><ul><li>${LINKS.length} cross-ties among ${leaves.length} members.</li><li>Most tied: ${esc(top)}.</li><li>Ties between super-families: ${Object.entries(fams).map(([k,v])=>esc(k)+' '+v).join('; ')}.</li><li>Current schemes with no cross-ties yet: ${esc(leaves.filter(l=>!deg[l.data.id]&&!l.data.ended).map(l=>l.data.name).join(', '))}.</li></ul><h3>Next step</h3><p>Add the sector schemes from the industry scheme list as extra families.</p>`;return}
  const btn=`<p style="margin-top:12px"><button type="button" id="clr" style="font:14px Inter,sans-serif;min-height:40px;padding:0 14px;border:1px solid var(--acc);color:var(--acc);background:var(--bg);border-radius:6px;cursor:pointer">Show all ties</button></p>`;
  if(GR[sel]){const s=sumGroup(sel);
   el.innerHTML=`<h2>${esc(s.n.data.name)}</h2><p class="m">${s.n.depth===1?'Super-family':'Family in '+esc(s.n.parent.data.name)} · ${s.ms.length} members · ${Math.min(...s.ys)} to ${Math.max(...s.ys)}</p><p>${s.inner} ties inside and ${s.out} to other ${s.n.depth===1?'super-families':'families'}.${s.part.length?' Most tied to '+s.part.slice(0,3).map(([f,c])=>esc(f)+' ('+c+')').join(', ')+'.':' It has no outside ties in this sample.'}</p><h3>Members</h3><p>${s.ms.slice().sort((a,b)=>a.year-b.year).map(m=>esc(m.name)+' <span class="m">'+m.year+'</span>').join(', ')}</p>${s.outs.length?`<h3>Ties to other ${s.n.depth===1?'super-families':'families'}</h3><ul>${s.outs.map(([a,b,t,why])=>{const ia=s.set.has(a),me=byId[ia?a:b].data.name,o=byId[ia?b:a].data.name;return`<li><b>${esc(me)}</b> and <b>${esc(o)}</b>: ${esc(why)} <span class="m">(${TYPES[t].toLowerCase()})</span></li>`}).join('')}</ul>`:''}`+btn;
@@ -160,9 +227,9 @@ const sumGroup=id=>{const n=GR[id],ms=n.leaves().map(l=>l.data),set=new Set(ms.m
  let inner=0,out=0;const part={},outs=[];LINKS.forEach(l=>{if(!on[l[2]])return;const ia=set.has(l[0]),ib=set.has(l[1]);if(ia&&ib)inner++;else if(ia||ib){out++;const o=byId[ia?l[1]:l[0]],f=o.ancestors().find(x=>x.depth===n.depth).data.name;part[f]=(part[f]||0)+1;outs.push(l)}});
  return{n,ms,ys,mc,inner,out,part:Object.entries(part).sort((a,b)=>b[1]-a[1]),outs,set}};
 const showTip=(id,ev)=>{if(GR[id]){const s=sumGroup(id);
-  tip.innerHTML=`<b>${esc(s.n.data.name)}</b><span class="m">${s.n.depth===1?'Super-family':'Family in '+esc(s.n.parent.data.name)} · ${s.ms.length} members · ${Math.min(...s.ys)} to ${Math.max(...s.ys)}</span><div>Materiality: ${['F','I','D','T','N'].filter(k=>s.mc[k]).map(k=>k+' '+s.mc[k]).join(', ')}</div><div>${s.inner} ties inside, ${s.out} to other ${s.n.depth===1?'super-families':'families'}</div>${s.part.length?`<div class="m">Most tied to: ${s.part.slice(0,3).map(([f,c])=>esc(f)+' ('+c+')').join(', ')}</div>`:''}<div class="m" id="tipn" style="margin-top:4px">${tipNote(id)}</div>`;}
+  tip.innerHTML=`<b>${esc(s.n.data.name)}</b><span class="m">${s.n.depth===1?'Super-family':'Family in '+esc(s.n.parent.data.name)} · ${s.ms.length} members · ${Math.min(...s.ys)} to ${Math.max(...s.ys)}</span><div>Materiality: ${['F','I','D','T','N','X'].filter(k=>s.mc[k]).map(k=>k+' '+s.mc[k]).join(', ')}</div><div>${s.inner} ties inside, ${s.out} to other ${s.n.depth===1?'super-families':'families'}</div>${s.part.length?`<div class="m">Most tied to: ${s.part.slice(0,3).map(([f,c])=>esc(f)+' ('+c+')').join(', ')}</div>`:''}<div class="m" id="tipn" style="margin-top:4px">${tipNote(id)}</div>`;}
  else{const n=byId[id],d=n.data,c={lin:0,org:0,cit:0};LINKS.forEach(([a,b,t])=>{if(a===id||b===id)c[t]++});
- tip.innerHTML=`<b>${esc(d.name)}</b><span class="m">${d.year} · ${esc(n.parent.data.name)} · ${esc(n.parent.parent.data.name)}</span><div>Materiality: ${MN[d.m]}${d.ended?' · no longer current':''}</div><div class="c"><span style="color:var(--Llin)">${c.lin} lineage</span><span style="color:var(--Lorg)">${c.org} shared body</span><span style="color:var(--Lcit)">${c.cit} citation</span></div><div class="m" id="tipn" style="margin-top:4px">${tipNote(id)}</div>`;}
+ tip.innerHTML=`<b>${esc(d.name)}</b><span class="m">${d.year} · ${esc(n.parent.data.name)} · ${esc(n.parent.parent.data.name)}</span><div>Materiality: ${MN[d.m]}${d.ended?' · no longer current':''}</div><div class="c"><span style="color:var(--Llin)">${c.lin} lineage</span><span style="color:var(--Lorg)">${c.org} shared body</span><span style="color:var(--Lcit)">${c.cit} reliance</span></div><div class="m" id="tipn" style="margin-top:4px">${tipNote(id)}</div>`;}
  const r=fig.getBoundingClientRect();let x=ev.clientX-r.left+14,y=ev.clientY-r.top+14;if(x+240>fig.clientWidth)x=ev.clientX-r.left-244;if(y+150>fig.clientHeight)y=ev.clientY-r.top-154;tip.style.left=x+'px';tip.style.top=y+'px';tip.classList.add('on')};
 const svgEl=document.getElementById('svg');
 svgEl.addEventListener('pointermove',e=>{if(e.pointerType==='touch')return;const g=e.target.closest('.leaf, .grp'),id=g?g.dataset.id:null;if(id!==hov){hov=id;draw()}if(id)showTip(id,e);else tip.classList.remove('on')});

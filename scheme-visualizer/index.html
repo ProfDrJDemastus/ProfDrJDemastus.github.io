@@ -13,7 +13,7 @@
    COLOUR white ground, ink, deep teal lead, materiality hues as small accents
    TYPE Libre Caslon Text titles, Inter text
    LAYOUT title and intro left with the featured wheel right; below, grouped card grids; stacks on phones */
-:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0d1416);--ink:light-dark(#14161a,#e6ecee);--mut:light-dark(#5a6068,#9aa5aa);--rule:light-dark(#d9dde0,#26343a);--tint:light-dark(#f2f6f6,#13201f);--acc:light-dark(#0b5d63,#5fbcc2);--F:light-dark(#0b5d63,#5fbcc2);--I:light-dark(#b5651d,#e3a566);--D:light-dark(#6b4fa0,#ad94dc);--T:light-dark(#3f7d2a,#82c466);--N:light-dark(#8a8f98,#8a929b)}
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0d1416);--ink:light-dark(#14161a,#e6ecee);--mut:light-dark(#5a6068,#9aa5aa);--rule:light-dark(#d9dde0,#26343a);--tint:light-dark(#f2f6f6,#13201f);--acc:light-dark(#0b5d63,#5fbcc2);--F:light-dark(#0b5d63,#5fbcc2);--I:light-dark(#b5651d,#e3a566);--D:light-dark(#6b4fa0,#ad94dc);--T:light-dark(#3f7d2a,#82c466);--N:light-dark(#8a8f98,#8a929b);--X:light-dark(#c6ccd2,#4a555c);--X:light-dark(#c6ccd2,#4a555c)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
@@ -53,7 +53,7 @@ a{color:var(--acc)}
 <h1>Sustainability Scheme Visualizer</h1>
 <p class="lead">Sixteen ways to see how sustainability schemes, standards and frameworks relate to one another: who descends from whom, who backs whom, how alike they are, and where the gaps are. Every view is interactive. Hover any scheme or group to see its details and connections.</p>
 <div class="stats" id="stats"><div><b>77</b><span>schemes</span></div><div><b>86</b><span>schemes and versions</span></div><div><b>21</b><span>families</span></div><div><b>16</b><span>views</span></div></div>
-<div class="legend"><span><i style="background:var(--F)"></i>Financial</span><span><i style="background:var(--I)"></i>Impact</span><span><i style="background:var(--D)"></i>Double</span><span><i style="background:var(--T)"></i>Threshold-based</span><span><i style="background:var(--N)"></i>None stated</span></div>
+<div class="legend"><span><i style="background:var(--F)"></i>Financial</span><span><i style="background:var(--I)"></i>Impact</span><span><i style="background:var(--D)"></i>Double</span><span><i style="background:var(--T)"></i>Threshold-based</span><span><i style="background:var(--N)"></i>Not stated</span><span><i style="background:var(--X)"></i>Not applicable</span></div>
 </div>
 <a class="feature" href="wheel/"><img src="img/wheel.jpg" alt="Radial family tree of sustainability schemes" width="640" height="400"><div><b>Start with the wheel</b><span>All 86 schemes and versions in one family poster</span></div></a>
 </div></header>
@@ -61,32 +61,32 @@ a{color:var(--acc)}
 <main id="views"></main>
 
 <footer class="foot band"><div class="wrap cols">
-<div><h3>About the data</h3><p>Each scheme is coded on ten traits (function, materiality basis, issuer, legal force, assurance, unit of analysis, sector, issue breadth, ESG pillars and audience), plus founding bodies, lineage and citation links. The coding is provisional and is being checked against official documents.</p></div>
-<div><h3>Download</h3><p><a href="data/schemes.csv">schemes.csv</a>: one row per scheme with every coded trait and its backing bodies.</p><p><a href="data/scheme-data.json">scheme-data.json</a>: the full dataset behind every view, including versions, lineage and citations.</p></div>
+<div><h3>About the data</h3><p>Each scheme is coded on ten traits (function, materiality basis, issuer, legal force, assurance, unit of analysis, sector, issue breadth, ESG pillars and audience), plus founding bodies. The coding is provisional and is being checked against official documents. The 59 links between schemes each have a published source: 51 are confirmed and 8 partly confirmed.</p></div>
+<div><h3>Download</h3><p><a href="data/schemes.csv">schemes.csv</a>: one row per scheme with every coded trait and its backing bodies.</p><p><a href="data/links.csv">links.csv</a>: one row per link between schemes, with type, year, note and source.</p><p><a href="data/links.csv">links.csv</a>: one row per link between schemes, with type, year, note and source.</p><p><a href="data/scheme-data.json">scheme-data.json</a>: the full dataset behind every view, including versions and links.</p></div>
 <div><h3>Author</h3><p>Dr. James Demastus, University of Deusto. Part of ongoing research on sustainability schemes and strong sustainability.</p></div>
 </div></footer>
 
 <script>
 {
 const GROUPS=[
- {h:'Lineage: who descends from whom',q:'Fossil layers, pedigrees and inherited traits, showing how schemes grow from, merge into and replace one another. The wheel above is the overview.',v:[
+ {h:'Lineage: who descends from whom',q:'Lifelines, fossil layers, pedigrees and inherited traits, showing how schemes grow from, merge into and replace one another. The wheel above is the overview.',v:[
+  ['genealogy/','genealogy','Genealogy timeline','Family record','Lifelines from 1976 to today that merge, end and hand over, such as SASB and TCFD into ISSB. Every link has a source.'],
   ['prototypes/#strata','strata','Strata','Geological column','Every scheme and version as a rock layer by year, with fossils and the 2021 to 2024 consolidation layer.'],
   ['prototypes/#gedcom','gedcom','GEDCOM pedigree','Genealogy software','Every lineage as a family-history file, with a pedigree chart for any scheme that has predecessors.'],
-  ['prototypes/#inherit','inheritance','Inheritance','Mendelian genetics chart','Which coded traits each successor kept from each predecessor.'],
-  ['prototypes/#dna','textual-dna','Textual DNA','Genome synteny plot','Where a predecessor’s text reappears in its successor. Layout preview; text comparison to come.']]},
+  ['prototypes/#inherit','inheritance','Inheritance','Mendelian genetics chart','Which coded traits each successor kept from each predecessor.']]},
  {h:'Resemblance: who is like whom',q:'Views built from the ten coded traits, regardless of history.',v:[
   ['family-trials/#cladogram','cladogram','Cladogram','Biological classification','Schemes clustered by shared traits. Hover a branch to see what its members have in common.'],
   ['prototypes/#niche','niche-space','Niche space','Community ecology','A trait map where crowded niches suggest competition and merger.'],
   ['prototypes/#key','key','Dichotomous key','Field guide','Identify any scheme by answering yes-or-no questions about its traits.']]},
  {h:'Classification: where the gaps are',q:'Grids and counts that show which kinds of scheme exist, and which do not.',v:[
   ['periodic-table/','periodic-table','Periodic table','Chemistry wall chart','One fixed cell per scheme, grouped by family. Recolor by trait, then use the gap finder to see what is missing.'],
-  ['prototypes/#seats','hemicycle','Hemicycle','Parliament seating chart','Seats by materiality basis, from financial to threshold-based.'],
+  ['prototypes/#seats','hemicycle','Hemicycle','Parliament seating chart','Seats by materiality basis, from financial to not applicable.'],
   ['family-trials/#alluvial','alluvial','Alluvial','Flow chart','Active schemes by decade and materiality basis.']]},
- {h:'Networks: who is tied to whom',q:'Founders, hosts, partners and citations that connect schemes across families.',v:[
+ {h:'Networks: who is tied to whom',q:'Founders, hosts, partners and documented ties that connect schemes across families.',v:[
   ['family-trials/#interlocks','interlocks','Interlocks','Board interlock network','Schemes linked through the organizations that founded, host or back them.'],
-  ['family-trials/#citations','citations','Citations','Citation network','Which schemes rely on which, with GHG Protocol at the center.'],
+  ['family-trials/#citations','citations','Citations','Reliance network','Which schemes rely on which, with GHG Protocol at the center.'],
   ['prototypes/#web','food-web','Food web','Ecological trophic levels','Producers at the bottom, schemes that build on others above.'],
-  ['prototypes/#orrery','orrery','Orrery','Clockwork solar system','Orbits set by citation distance, speed by how often a scheme revises.']]},
+  ['prototypes/#orrery','orrery','Orrery','Clockwork solar system','Orbits set by link distance, speed by how often a scheme revises.']]},
  {h:'Play',q:'For teaching and outreach.',v:[
   ['prototypes/#cards','cards','Top Trumps','Card game','A card for every scheme. Pick a stat and deal two.']]}];
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
