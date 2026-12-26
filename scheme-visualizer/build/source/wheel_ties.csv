@@ -1,0 +1,29 @@
+from,to,why
+g21,tnfd,UNEP behind both
+g21,gstc,UNEP behind both
+tnfd,gstc,UNEP behind both
+tnfd,sbti,WWF behind both
+fsc,msc,WWF co-founded both
+msc,sbti,WWF behind both
+fsc,tnfd,WWF behind both
+sbti,ghgp,WRI behind both
+esrs,emas,European Commission behind both
+euel,emas,European Commission behind both
+csddd,csrd,European Commission behind both
+tcfd,sasb,Michael Bloomberg chaired both
+gfanz,tcfd,Michael Bloomberg co-chaired GFANZ and chaired TCFD
+cdp,sbti,CDP co-founded SBTi
+ungc,sbti,UN Global Compact co-founded SBTi
+cdp,re100,CDP partners on RE100
+ra,gstc,Rainforest Alliance behind both
+g21,sdgc,GRI co-developed SDG Compass
+ungc,sdgc,UN Global Compact co-developed SDG Compass
+ghgp,sdgc,WBCSD behind both
+ungc,sdgs,United Nations behind both
+i26,i26000,ISO behind both
+i26,i14064,ISO behind both
+i26,i59000,ISO behind both
+i26,i14020,ISO behind both
+bs,bs8900,BSI behind both
+bs8900,bs8001,BSI behind both
+pas2050,bs,BSI behind both

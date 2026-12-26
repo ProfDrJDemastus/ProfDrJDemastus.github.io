@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Scheme family trials</title>
+<meta name="description" content="Three charts of how __N_SCHEMES__ sustainability schemes relate: a trait cladogram, an organizational interlock network and an alluvial chart of materiality basis by decade. White bulletin layout, colored by materiality basis. Also called a scheme family tree or standards genealogy.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Libre+Caslon+Text:wght@400;700&display=swap">
+<style>
+/* VOICE work, a research bulletin for a sustainability academic
+   IDEA a central bank style bulletin plate set: four figures, each headed by its finding
+   PICTURE four large figures (dendrogram, two networks, alluvial) colored by materiality basis
+   COLOUR white ground, ink, deep teal lead, materiality hues F I D T N
+   TYPE Libre Caslon Text for titles, Inter for text and labels
+   LAYOUT title and legend across the top, then one full-width band per figure with notes beside it */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0d1416);--ink:light-dark(#14161a,#e6ecee);--mut:light-dark(#5a6068,#9aa5aa);--rule:light-dark(#d9dde0,#26343a);--tint:light-dark(#f2f6f6,#13201f);--acc:light-dark(#0b5d63,#5fbcc2);__PALETTE__}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2{font-family:"Libre Caslon Text",Georgia,serif;font-weight:400;line-height:1.08;letter-spacing:-.02em;text-wrap:balance;margin:0}
+h1{font-size:clamp(32px,5vw,48px)}h2{font-size:clamp(24px,3.2vw,32px)}
+.band{padding:clamp(24px,4vw,52px) max(5vw,16px);border-top:1px solid var(--rule)}.wrap{max-width:1240px;margin:0 auto}
+.fig{position:relative}.fig svg{display:block;width:100%;height:100%}
+svg text{font:12px Inter,system-ui,sans-serif;fill:var(--ink);paint-order:stroke;stroke:var(--bg);stroke-width:4px;stroke-linejoin:round}
+.scroll{overflow-x:auto}
+.lf,.jn{cursor:pointer}.lf:focus-visible text{text-decoration:underline}
+.tip{position:absolute;z-index:2;pointer-events:none;width:300px;background:var(--bg);border:1px solid var(--ink);border-radius:8px;padding:12px 14px;font-size:13px;line-height:1.4;box-shadow:0 6px 20px rgba(0,0,0,.14);opacity:0;transition:opacity .12s}.tip.on{opacity:1}
+.tip>b{display:block;font:400 18px/1.2 'Libre Caslon Text',Georgia,serif}.tip li b{font-weight:600}.tip .m{color:var(--mut);display:block;margin:2px 0 6px}.tip dl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:2px 10px;margin:6px 0}.tip dt{color:var(--mut)}.tip dd{margin:0}.tip h4{font:600 12px Inter,sans-serif;margin:8px 0 2px}.tip ul{margin:0;padding-left:16px}.tip p{margin:0}
+.fig svg.cl{display:block;width:100%;height:100%}
+#f1{height:var(--h1,1300px)}#f2{height:1150px;min-width:820px}#f4{height:560px;min-width:620px}
+.grid{display:grid;grid-template-columns:minmax(0,2.3fr) minmax(0,1fr);gap:24px 40px;margin-top:22px;align-items:start}
+.side{font-size:15px}.side h3{font:600 14px Inter,sans-serif;margin:0 0 4px}.side p{margin:0 0 16px}
+@media(max-width:860px){.grid{grid-template-columns:minmax(0,1fr)}}
+.grid.wide{grid-template-columns:minmax(0,1fr)}.side.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:0 32px}
+#f2{height:1050px}
+.top{padding:clamp(28px,5vw,60px) max(5vw,16px) 24px}.top p{max-width:70ch;margin:14px 0 0;color:var(--mut)}
+.legend{display:flex;flex-wrap:wrap;gap:10px 20px;margin-top:20px;font-size:14px}.legend span{display:inline-flex;align-items:center;gap:8px;white-space:nowrap}
+.sw{width:14px;height:14px;border-radius:50%;display:inline-block}
+.nav{display:flex;flex-wrap:wrap;gap:6px 18px;margin-top:22px;font-size:15px}.nav a{color:var(--acc);text-decoration:none;border-bottom:1px solid currentColor;padding:6px 0}
+.note{font-size:13px;color:var(--mut);margin-top:12px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+<header class="top"><div class="wrap">
+<h1>Scheme family trials</h1>
+<p>Three ways to draw how the __N_SCHEMES__ schemes on the wheel poster relate. GRI, ISO 14001 and CDP count once each here, with the coding of their current version. The alluvial chart also uses CDP's earlier coding. Sustainability stages are left out. Every chart is colored by materiality basis, the axis of the periodic table.</p>
+<div class="legend"><span><i class="sw" style="background:var(--F)"></i>F financial</span><span><i class="sw" style="background:var(--I)"></i>I impact</span><span><i class="sw" style="background:var(--D)"></i>D double</span><span><i class="sw" style="background:var(--T)"></i>T threshold-based</span><span><i class="sw" style="background:var(--N)"></i>N not stated</span><span><i class="sw" style="background:var(--X)"></i>X not applicable</span></div>
+<nav class="nav"><a href="#cladogram">1 Cladogram</a><a href="#interlocks">2 Interlocks</a><a href="#alluvial">3 Alluvial</a></nav>
+<p class="note">Coding is provisional. Links between schemes come from a sourced table, listed in full on the <a href="../genealogy/#links" style="color:var(--acc)">genealogy timeline</a>. Organization links are still hand-entered.</p>
+</div></header>
+
+<section class="band" id="cladogram"><div class="wrap">
+<h2>Certifications split off first; the rest divide into reporting, accounting and principles</h2>
+<div class="grid"><div class="fig" id="f1"><div class="tip" id="tip1" role="tooltip"></div></div>
+<div class="side"><h3>What it shows</h3><p>Schemes joined by how alike they are on ten coded traits. The further right two branches join, the less they share.</p>
+<h3>Hover</h3><p>Hover a scheme for its traits and nearest relatives; its wheel family lights up wherever it landed. Hover a junction dot for what that whole branch shares. Tap to pin.</p>
+<h3>Reading this sample</h3><p id="r1"></p>
+<h3>Method</h3><p>Each trait value coded as present or absent, then Ward clustering. Stage percentages can be added later as extra traits.</p>
+<h3>Twins</h3><p id="tw1"></p></div></div>
+</div></section>
+
+<section class="band" id="interlocks"><div class="wrap" data-hov="f2">
+<h2>ISO, the European Commission and the IFRS Foundation stand behind the most schemes</h2>
+<div class="grid wide"><div class="scroll"><div class="fig" id="f2"></div></div>
+<div class="side cols"><div><h3>What it shows</h3><p>Schemes (circles) linked to the organizations that founded, host or partner with them (squares). Dark squares back two or more schemes: those are the interlocks. Only those are labeled. Hover any circle or square to light up what it is tied to; tap to pin. Dashed lines join a scheme to another scheme it founded or backs.</p></div><div><h3>Reading this sample</h3><p id="r2"></p></div><div><h3>Next step</h3><p>Add committee members and drafting firms from each document's acknowledgments to get person-level interlocks.</p></div></div></div>
+</div></section>
+
+<section class="band" id="alluvial"><div class="wrap" data-hov="f4">
+<h2>From the 1980s on, the largest block is schemes where materiality does not apply</h2>
+<div class="grid"><div class="scroll"><div class="fig" id="f4"></div></div>
+<div class="side"><h3>What it shows</h3><p>Each column counts the schemes active in that decade, stacked by materiality basis. Ribbons carry schemes forward; the pale top of each block is schemes that first appeared in that decade. Hover a block, ribbon or decade to list its schemes.</p>
+<h3>Reading this sample</h3><p id="r4"></p>
+<h3>Method</h3><p>A scheme is active from its first version until it was absorbed, superseded or disbanded. Bases are coded per scheme, so ribbons do not switch basis yet; version-level coding would show shifts such as GRI's.</p></div></div>
+</div></section>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.8.5/d3.min.js"></script>
+<script>
+{
+__HOVER__
+const C=__DATA__;HOV.init(C.schemes,C.parents);['f2','f4'].forEach(k=>{HOV.XG[k]={};HOV.LBL[k]={}});
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const SC={};C.schemes.forEach(s=>SC[s.id]=s);const n=C.schemes.length;
+const col=b=>`var(--${b})`;const obs=[];
+const watch=(id,fn)=>{const el=document.getElementById(id);const ro=new ResizeObserver(()=>fn(el,el.clientWidth,el.clientHeight));ro.observe(el);obs.push(ro)};
+const svg=(el,W,H,g,a)=>el.innerHTML=`<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc(a)}">${g}</svg>`;
+const count=arr=>{const m={};arr.forEach(v=>m[v]=(m[v]||0)+1);return Object.entries(m).sort((a,b)=>b[1]-a[1])};
+
+const mem=k=>k<n?[k]:mem(C.Z[k-n][0]).concat(mem(C.Z[k-n][1]));
+const root=C.Z[C.Z.length-1],kids=[root[0],root[1]].map(k=>mem(k).map(i=>C.schemes[i]));
+document.getElementById('r1').textContent=kids.map(m=>`${m.length} schemes, mostly ${count(m.map(s=>s.function)).slice(0,2).map(([f,c])=>f.toLowerCase()+' ('+c+')').join(' and ')}`).join(' versus ')+'. The smaller branch is almost all certifications checked by an outside body.';
+const twins=[];C.key.forEach(c=>[c.da,c.db].forEach(d=>{if(d.same)twins.push(d.same.map(i=>SC[i].short).join(' and '))}));
+document.getElementById('tw1').textContent=`${twins.length} groups share every coded trait and so join at zero distance: ${twins.join('; ')}. Most are a scheme and its successor, which is expected; the rest show where the codebook needs a finer trait.`;
+document.getElementById('f1').style.setProperty('--h1',(n*16+70)+'px');
+const TR=C.traits,TL={function:'Function',materiality:'Materiality',issuer:'Issuer',legal:'Legal force',assurance:'Checked by',unit:'Applies to',sector:'Sector',breadth:'Breadth',pillars:'Pillars',audience:'Audience'};
+const MN={F:'F financial',I:'I impact',D:'D double',T:'T threshold-based',N:'N not stated',X:'X not applicable'};
+const diff=(a,b)=>TR.filter(t=>a[t]!==b[t]);
+const nodeMem={};C.Z.forEach((z,k)=>nodeMem[n+k]=mem(n+k));
+const parentOf={};C.Z.forEach((z,k)=>{parentOf[z[0]]=n+k;parentOf[z[1]]=n+k});
+const ancestors=i=>{const a=[];let p=parentOf[i];while(p!=null){a.push(p);p=parentOf[p]}return a};
+let hl=null;const f1=document.getElementById('f1'),tip1=document.getElementById('tip1');
+const famSize=f=>C.schemes.filter(s=>s.family===f).length;
+function card(){if(!hl){tip1.classList.remove('on');return}
+ if(hl.t==='leaf'){const s=C.schemes[hl.i],nb=C.schemes.map((o,j)=>[j,diff(s,o)]).filter(([j])=>j!==hl.i).sort((a,b)=>a[1].length-b[1].length).slice(0,3);
+  tip1.innerHTML=`<b>${esc(s.name)}</b><span class="m">${s.year} · ${esc(s.family)} · ${esc(s.superfamily)}${s.alive==='Active'?'':' · '+esc(s.status)}</span>
+  <dl>${TR.map(t=>`<dt>${TL[t]}</dt><dd>${esc(t==='materiality'?MN[s[t]]+(s.recode?` since ${s.recode.year}, ${MN[s.recode.from]} before`:''):s[t])}</dd>`).join('')}</dl>
+  <h4>Nearest relatives</h4><ul>${nb.map(([j,d])=>`<li><b>${esc(C.schemes[j].short)}</b> shares ${TR.length-d.length} of ${TR.length}${d.length?`; differs on ${d.map(t=>TL[t].toLowerCase()).join(', ')}`:''}</li>`).join('')}</ul>
+  <p class="m">Outlined: the other ${famSize(s.family)-1} member${famSize(s.family)===2?'':'s'} of the ${esc(s.family)} family on the wheel.</p>`}
+ else{const ms=nodeMem[hl.k].map(i=>C.schemes[i]),shared=TR.filter(t=>ms.every(s=>s[t]===ms[0][t])),top=t=>count(ms.map(s=>s[t]))[0];
+  const fams=count(ms.map(s=>s.family));
+  tip1.innerHTML=`<b>Branch of ${ms.length} schemes</b><span class="m">${ms.slice(0,4).map(s=>esc(s.short)).join(', ')}${ms.length>4?' and '+(ms.length-4)+' more':''}</span>
+  ${shared.length?`<h4>All members share</h4><p>${shared.map(t=>`${TL[t].toLowerCase()}: ${esc(t==='materiality'?MN[ms[0][t]]:ms[0][t])}`).join('; ')}</p>`:''}
+  ${(()=>{const most=TR.filter(t=>!shared.includes(t)).map(t=>{const [v,c]=top(t);return[t,v,c/ms.length]}).filter(x=>x[2]>=.75).sort((a,b)=>b[2]-a[2]);return most.length?`<h4>${shared.length?'Most also share':'Most members share'}</h4><p>${most.map(([t,v,f])=>`${TL[t].toLowerCase()}: ${esc(t==='materiality'?MN[v]:v)} (${Math.round(f*100)}%)`).join('; ')}</p>`:''})()}
+  ${(()=>{const all=C.schemes,lift=[];TR.forEach(t=>{const vals=new Set(ms.map(s=>s[t]));vals.forEach(v=>{const fb=ms.filter(s=>s[t]===v).length/ms.length,fa=all.filter(s=>s[t]===v).length/all.length;if(fb>=.4&&fb<1&&fb/fa>=1.4)lift.push([t,v,fb,fb/fa])})});lift.sort((a,b)=>b[3]-a[3]);return ms.length<all.length&&lift.length?`<h4>Sets it apart from the rest</h4><p>${lift.slice(0,3).map(([t,v,fb,l])=>`${TL[t].toLowerCase()}: ${esc(t==='materiality'?MN[v]:v)} (${Math.round(fb*100)}% here, ${l.toFixed(1)} times the overall rate)`).join('; ')}</p>`:''})()}
+  <h4>Most common</h4><p>${['function','materiality','assurance'].map(t=>{const [v,c]=top(t);return`${TL[t].toLowerCase()}: ${esc(t==='materiality'?MN[v]:v)} (${c})`}).join('; ')}</p>
+  <h4>Wheel families inside</h4><p>${fams.slice(0,4).map(([f,c])=>`${esc(f)} ${c} of ${famSize(f)}`).join('; ')}${fams.length>4?'; and '+(fams.length-4)+' more':''}</p>`}
+ tip1.classList.add('on')}
+function place(ev){const r=f1.getBoundingClientRect(),w=tip1.offsetWidth,h=tip1.offsetHeight;let x=ev.clientX-r.left+16,y=ev.clientY-r.top+12;if(x+w>f1.clientWidth)x=Math.max(0,ev.clientX-r.left-w-16);if(y+h>f1.clientHeight)y=Math.max(0,f1.clientHeight-h);tip1.style.left=x+'px';tip1.style.top=y+'px'}
+function drawClad(){const el=f1,W=el.clientWidth,H=el.clientHeight,narrow=W<560,L=narrow?120:170,R=narrow?20:40,T=14,B=40,maxH=root[2];
+ const X=h=>L+Math.sqrt(h/maxH)*(W-L-R),step=(H-T-B)/(n-1),pos={};C.order.forEach((i,k)=>pos[i]={x:L,y:T+k*step});
+ const hs=hl?(hl.t==='leaf'?new Set([hl.i,...ancestors(hl.i)]):new Set([hl.k,...nodeMem[hl.k],...C.Z.map((z,k)=>n+k).filter(k=>nodeMem[k].every(i=>nodeMem[hl.k].includes(i)))])):null;
+ const fam=hl&&hl.t==='leaf'?C.schemes[hl.i].family:null,inSet=i=>hl&&hl.t==='node'?nodeMem[hl.k].includes(i):false;
+ let g='';C.Z.forEach((z,k)=>{const a=pos[z[0]],b=pos[z[1]],x=X(z[2]);pos[n+k]={x,y:(a.y+b.y)/2};const on=hs&&hs.has(n+k);
+  g+=`<path d="M${a.x},${a.y}H${x}V${b.y}H${b.x}" fill="none" stroke="${on?'var(--acc)':'var(--ink)'}" stroke-width="${on?2.4:1.1}" opacity="${hs&&!on?.35:1}"/>`});
+ C.Z.forEach((z,k)=>{const p=pos[n+k];g+=`<circle class="jn" data-k="${n+k}" cx="${p.x}" cy="${p.y}" r="${hl&&hl.k===n+k?6:4}" fill="${hl&&hl.k===n+k?'var(--acc)':'var(--bg)'}" stroke="var(--ink)" stroke-width="1"/>`});
+ C.order.forEach(i=>{const p=pos[i],s=C.schemes[i],isF=fam&&s.family===fam,me=hl&&hl.t==='leaf'&&hl.i===i,dim=hl&&!(isF||me||inSet(i));
+  g+=`<g class="lf" data-i="${i}" tabindex="0" role="button" aria-label="${esc(s.name)}" opacity="${dim?.3:1}"><rect x="0" y="${p.y-step/2}" width="${L}" height="${step}" fill="transparent"/>`+(isF&&!me?`<rect x="${L-24-Math.min(L-30,s.short.length*7+12)}" y="${p.y-8}" width="${Math.min(L-30,s.short.length*7+12)+20}" height="16" rx="8" fill="none" stroke="var(--acc)" stroke-width="1.5"/>`:'')+
+  `<circle cx="${L-9}" cy="${p.y}" r="${me?7:5}" fill="${s.alive==='Active'?col(s.materiality):'var(--bg)'}" stroke="${col(s.materiality)}" stroke-width="1.5"/><text x="${L-20}" y="${p.y}" dy=".35em" text-anchor="end" style="${me||isF?'font-weight:600':''}">${esc(s.short)}</text></g>`});
+ [0,.25,.5,.75,1].forEach(f=>{const x=X(f*f*maxH);g+=`<line x1="${x}" x2="${x}" y1="${H-B+6}" y2="${H-B+12}" stroke="var(--mut)"/>`});
+ g+=`<line x1="${L}" x2="${X(maxH)}" y1="${H-B+6}" y2="${H-B+6}" stroke="var(--rule)"/><text x="${L}" y="${H-B+28}" fill="var(--mut)">Joins at: more alike</text><text x="${X(maxH)}" y="${H-B+28}" text-anchor="end" fill="var(--mut)">less alike</text>`;
+ const sv=f1.querySelector('svg.cl');const html=`<svg class="cl" viewBox="0 0 ${W} ${H}" role="img" aria-label="Dendrogram of __N_SCHEMES__ schemes by coded traits">${g}</svg>`;
+ if(sv)sv.outerHTML=html;else f1.insertAdjacentHTML('afterbegin',html)}
+const ro1=new ResizeObserver(drawClad);ro1.observe(f1);obs.push(ro1);
+const target=e=>{const l=e.target.closest('.lf'),j=e.target.closest('.jn');return l?{t:'leaf',i:+l.dataset.i}:j?{t:'node',k:+j.dataset.k}:null};
+const same=(a,b)=>(!a&&!b)||(a&&b&&a.t===b.t&&a.i===b.i&&a.k===b.k);
+f1.addEventListener('pointermove',e=>{if(e.pointerType==='touch')return;const t=target(e);if(!same(t,hl)){hl=t;drawClad();card()}if(hl)place(e)});
+f1.addEventListener('pointerleave',()=>{hl=null;drawClad();card()});
+f1.addEventListener('click',e=>{const t=target(e);hl=same(t,hl)?null:t;drawClad();card();if(hl)place(e)});
+f1.addEventListener('keydown',e=>{if(e.key!=='Enter'&&e.key!==' ')return;const t=target(e);if(!t)return;e.preventDefault();hl=same(t,hl)?null:t;drawClad();card();const b=e.target.getBoundingClientRect();place({clientX:b.right,clientY:b.top})});
+
+function net(el,nodes,links,opt){
+ const W=el.clientWidth,H=el.clientHeight;let seed=7;const rnd=()=>(seed=seed*16807%2147483647)/2147483647;
+ const run=()=>{const ns=nodes.map(d=>({...d,x:W*(.1+.8*rnd()),y:H*(.1+.8*rnd())})),ls=links.map(d=>({...d}));
+  ns.forEach(d=>d.hw=Math.max(d.r,(d.label||'').length*3.5)+4);
+  const sim=d3.forceSimulation(ns).force('link',d3.forceLink(ls).id(d=>d.id).distance(d=>d.dash?opt.dist*.7:opt.dist).strength(d=>d.dash?1:.6)).force('charge',d3.forceManyBody().strength(opt.charge)).force('x',d3.forceX(W/2).strength(.04)).force('y',d3.forceY(H/2).strength(.05)).force('col',d3.forceCollide(d=>Math.max(d.r+8,d.hw*.9)).strength(1).iterations(2)).stop();
+  const clamp=()=>ns.forEach(d=>{d.x=Math.max(d.hw,Math.min(W-d.hw,d.x));d.y=Math.max(d.r+6,Math.min(H-d.r-18,d.y))});
+  for(let i=0;i<350;i++){sim.tick();clamp()}
+  let bad=0;ls.forEach(l=>{const a=l.source,b=l.target,dx=b.x-a.x,dy=b.y-a.y,L2=dx*dx+dy*dy||1;ns.forEach(m=>{if(m===a||m===b)return;const u=Math.max(0,Math.min(1,((m.x-a.x)*dx+(m.y-a.y)*dy)/L2)),px=a.x+u*dx-m.x,py=a.y+u*dy-m.y;if(px*px+py*py<(m.r+8)**2)bad++})});
+  return{ns,ls,bad}};
+ let best=null;for(let k=0;k<(opt.tries||3);k++){const r=run();if(!best||r.bad<best.bad)best=r}
+ const {ns,ls}=best;
+ let g=`<defs><marker id="ah${opt.k}" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M1 1L9 5L1 9" fill="none" stroke="var(--mut)" stroke-width="1.5"/></marker></defs>`;
+ const kk=d=>d.org?d.id:'s:'+d.id;ls.forEach(l=>{const a=l.source,b=l.target,dx=b.x-a.x,dy=b.y-a.y,d=Math.hypot(dx,dy)||1;g+=`<line data-e="${kk(a)} ${kk(b)}" x1="${a.x+dx/d*a.r}" y1="${a.y+dy/d*a.r}" x2="${b.x-dx/d*(b.r+3)}" y2="${b.y-dy/d*(b.r+3)}" stroke="var(--mut)" stroke-opacity=".7" stroke-width="${l.dash?1:1.1}" ${l.dash?'stroke-dasharray="4 3"':''} ${opt.arrows?`marker-end="url(#ah${opt.k})"`:''}/>`});
+ ns.forEach(d=>{g+=`<g data-k="${kk(d)}">`;g+=d.org?`<rect x="${d.x-d.r}" y="${d.y-d.r}" width="${2*d.r}" height="${2*d.r}" rx="2" fill="${d.hot?'var(--ink)':'var(--bg)'}" stroke="var(--ink)"><title>${esc(d.full)}</title></rect>`:`<circle cx="${d.x}" cy="${d.y}" r="${d.r}" fill="${SC[d.id].alive==='Active'?col(SC[d.id].materiality):'var(--bg)'}" stroke="${col(SC[d.id].materiality)}" stroke-width="1.5"><title>${esc(SC[d.id].name)}</title></circle>`;
+  if(d.label)g+=`<text x="${d.x}" y="${d.y+d.r+12}" text-anchor="middle" ${d.org?'style="font-weight:600"':''} fill="${d.org?'var(--ink)':'var(--ink)'}">${esc(d.label)}</text>`;g+='</g>'});
+ el.innerHTML=`<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc(opt.aria)}">${g}</svg>`;
+}
+const ASS={'CDP':'cdp','GRI':'g21','UN Global Compact':'ungc','Rainforest Alliance':'ra'};
+const OE=C.org.filter(([o])=>!ASS[o]),SS=C.org.filter(([o,s])=>ASS[o]&&ASS[o]!==s).map(([o,s])=>[ASS[o],s]);
+const deg={};OE.forEach(([o])=>deg[o]=(deg[o]||0)+1);
+const hot=Object.keys(deg).filter(o=>deg[o]>1).sort((a,b)=>deg[b]-deg[a]);
+OE.forEach(([o,s])=>{(HOV.XG.f2['o:'+o]=HOV.XG.f2['o:'+o]||[]).push(s)});Object.keys(HOV.XG.f2).forEach(k=>HOV.LBL.f2[k]=`${k.slice(2)}, backs ${HOV.XG.f2[k].length}`);
+const ssP=id=>SS.filter(e=>e.includes(id)).map(e=>e[0]===id?e[1]:e[0]);
+HOV.REL.f2=id=>ssP(id).map(x=>'s:'+x);
+HOV.EXTRA.f2=id=>{const bk=OE.filter(e=>e[1]===id).map(e=>e[0]),co=[...new Set(OE.filter(e=>bk.includes(e[0])&&e[1]!==id).map(e=>e[1]))];return`<h4>Backed by</h4><p>${HOV.esc(bk.join(', ')||'No organization coded')}</p>`+(ssP(id).length?`<h4>Linked scheme to scheme</h4><p>${HOV.list(HOV.names(ssP(id)))}</p>`:'')+`<h4>Shares a backer with</h4><p>${co.length?HOV.list(HOV.names(co)):'No other scheme'}</p>`};
+const lone=C.schemes.filter(s=>OE.filter(e=>e[1]===s.id).every(e=>deg[e[0]]<2)&&!SS.some(e=>e.includes(s.id)));
+document.getElementById('r2').textContent=`${hot.length} organizations each back two or more schemes: `+hot.map(o=>`${o} (${deg[o]})`).join(', ')+`. Four schemes also founded or back other schemes directly (dashed lines): ${[...new Set(SS.map(e=>SC[e[0]].short))].join(', ')}. ${lone.length} schemes share no backer at all, including ${lone.slice(0,6).map(s=>s.short).join(', ')} and others.`;
+watch('f2',el=>{
+ const orgs=Object.keys(deg).map(o=>({id:'o:'+o,full:o,label:deg[o]>1?o:'',org:true,hot:deg[o]>1,r:deg[o]>1?6+Math.min(deg[o],8)*.5:4}));
+ const sch=C.schemes.map(s=>({id:s.id,label:s.short,r:7}));
+ net(el,sch.concat(orgs),OE.map(([o,s])=>({source:'o:'+o,target:s})).concat(SS.map(([a,b])=>({source:a,target:b,dash:1}))),{k:2,dist:52,charge:-95,tries:3,aria:'Network of schemes and the organizations behind them'})});
+
+const DEC=[1970,1980,1990,2000,2010,2020],ORD=['F','I','D','T','N','X'];
+const act=d=>C.schemes.filter(s=>s.year<=d+9&&(s.ended||9999)>=d);
+HOV.REL.f4=Object.assign(()=>[],{group:key=>{const m=new Set(HOV.XG.f4[key]||[]);return Object.keys(HOV.XG.f4).filter(k=>(k.startsWith('x:r=')||k.startsWith('x:a='))&&HOV.XG.f4[k].some(i=>m.has(i)))}});
+const NM={F:'financial',I:'impact',D:'double',T:'threshold-based',N:'not stated',X:'not applicable'},matAt=(s,d)=>s.recode&&d+9<s.recode.year?s.recode.from:s.materiality;
+const last=act(2020),lc={};last.forEach(s=>lc[s.materiality]=(lc[s.materiality]||0)+1);
+document.getElementById('r4').textContent=`Active schemes grow from ${act(1970).length} in the 1970s to ${last.length} in the 2020s. In the 2020s, materiality does not apply to ${lc.X}, ${lc.N} state no basis, ${lc.F} are financial, ${lc.T} threshold-based, ${lc.D} double and ${lc.I} impact. Most financial and double schemes date from 2010 onward. ${C.schemes.filter(s=>s.recode).map(s=>`${s.short} moves from ${NM[s.recode.from]} to ${NM[s.materiality]} with its ${s.recode.year} version`).join('. ')}.`;
+watch('f4',(el,W,H)=>{const T=30,B=10,gap=6,bw=Math.min(84,Math.max(56,W/9)),xs=DEC.map((d,i)=>i*(W-bw)/(DEC.length-1));
+ const maxN=Math.max(...DEC.map(d=>act(d).length)),u=(H-T-B-gap*4)/maxN;let g='';const P=[];
+ DEC.forEach((d,ci)=>{let y=H-B;const blocks={};ORD.slice().reverse().forEach(b=>{const m=act(d).filter(s=>matAt(s,d)===b);if(!m.length)return;const h=m.length*u;y-=h;blocks[b]={y,h,m,newc:m.filter(s=>s.year>=d).length};y-=gap});P.push(blocks)});
+ for(let ci=0;ci<DEC.length-1;ci++){const x1=xs[ci]+bw,x2=xs[ci+1],mx=(x1+x2)/2,rib=(y1,y2,h)=>`M${x1},${y1}C${mx},${y1} ${mx},${y2} ${x2},${y2}L${x2},${y2+h}C${mx},${y2+h} ${mx},${y1+h} ${x1},${y1+h}Z`,
+  mv=act(DEC[ci]).filter(s=>P[ci+1][matAt(s,DEC[ci+1])]?.m.includes(s)&&matAt(s,DEC[ci])!==matAt(s,DEC[ci+1])),inTo=b=>mv.filter(s=>matAt(s,DEC[ci+1])===b);
+  ORD.forEach(b=>{const a=P[ci][b],c=P[ci+1][b];if(!a||!c)return;const kept=a.m.filter(s=>c.m.includes(s)),k=kept.length;if(!k)return;
+   const rk=`x:r=${ci}|${b}`;HOV.XG.f4[rk]=kept.map(s=>s.id);HOV.LBL.f4[rk]=`${DEC[ci]}s to ${DEC[ci+1]}s, ${b}`;
+   g+=`<path data-k="${rk}" d="${rib(a.y,c.y+(c.newc+inTo(b).length)*u,k*u)}" fill="${col(b)}" opacity=".25"/>`});
+  mv.forEach((s,q)=>{const b=matAt(s,DEC[ci]),b2=matAt(s,DEC[ci+1]),a=P[ci][b],c=P[ci+1][b2],kept=a.m.filter(x=>P[ci+1][b]?.m.includes(x)).length,o=mv.slice(0,q),y1=a.y+(kept+o.filter(x=>matAt(x,DEC[ci])===b).length)*u,y2=c.y+(c.newc+o.filter(x=>matAt(x,DEC[ci+1])===b2).length)*u,id=`mv${ci}_${q}`;
+   g+=`<linearGradient id="${id}"><stop offset="0" stop-color="${col(b)}"/><stop offset="1" stop-color="${col(b2)}"/></linearGradient><path data-k="s:${s.id}" d="${rib(y1,y2,u)}" fill="url(#${id})" opacity=".85"/>`})}
+ P.forEach((blocks,ci)=>Object.entries(blocks).forEach(([b,p])=>{const bk=`x:a=${ci}|${b}`;HOV.XG.f4[bk]=p.m.map(s=>s.id);HOV.LBL.f4[bk]=`${DEC[ci]}s, ${({F:'F financial',I:'I impact',D:'D double',T:'T threshold-based',N:'N not stated',X:'X not applicable'})[b]}`;g+=`<g data-k="${bk}"><rect x="${xs[ci]}" y="${p.y}" width="${bw}" height="${p.h}" fill="${col(b)}"/>`;if(p.newc)g+=`<rect x="${xs[ci]}" y="${p.y}" width="${bw}" height="${p.newc*u}" fill="var(--bg)" opacity=".45"/>`;
+  const hn=p.newc*u,hs=p.h-hn,lab=(y,c)=>`<text x="${xs[ci]+bw/2}" y="${y}" dy=".35em" text-anchor="middle" style="fill:${c};stroke:none;font-weight:600">${b} ${p.m.length}</text>`;
+  if(hs>=12)g+=lab(p.y+hn+hs/2,`var(--o${b})`);else if(hn>=12)g+=lab(p.y+hn/2,'var(--ink)');g+='</g>'}));
+ DEC.forEach((d,i)=>{const dk=`x:d=${i}`;HOV.XG.f4[dk]=act(d).map(s=>s.id);HOV.LBL.f4[dk]=`Active in the ${d}s`;g+=`<text data-k="${dk}" x="${xs[i]+bw/2}" y="16" text-anchor="middle" style="font-weight:600">${d}s</text>`});
+ svg(el,W,H,g,'Alluvial chart of active schemes by decade and materiality basis')});
+}
+</script>
+</body></html>

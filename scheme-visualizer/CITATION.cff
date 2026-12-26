@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: If you use this dataset or its charts, please cite it as below.
+type: dataset
+title: Sustainability Scheme Visualizer
+abstract: "77 sustainability schemes, standards and frameworks coded on ten traits, with 59 sourced links between them, 23 sourced adoption figures, the bodies behind each scheme and 18 interactive charts."
+authors:
+  - family-names: Demastus
+    given-names: James
+    orcid: "https://orcid.org/0000-0001-6899-4601"
+    affiliation: University of Deusto
+version: "1.0"
+date-released: "2026-12-26"
+url: "https://profdrjdemastus.github.io/scheme-visualizer/"
+keywords:
+  - sustainability schemes
+  - sustainability standards
+  - materiality
+  - sustainability reporting
+  - voluntary sustainability standards
+  - data visualization

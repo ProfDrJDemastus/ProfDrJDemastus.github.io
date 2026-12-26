@@ -4,16 +4,23 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Sustainability Scheme Visualizer</title>
-<meta name="description" content="Sixteen interactive ways to explore how 77 sustainability schemes, standards and frameworks relate: family trees, networks, a periodic table and more.">
+<meta name="description" content="Eighteen interactive ways to explore how 77 sustainability schemes, standards and frameworks relate: family trees, networks, a periodic table, a map and more.">
+<meta name="citation_title" content="Sustainability Scheme Visualizer">
+<meta name="citation_author" content="Demastus, James">
+<meta name="citation_author_institution" content="University of Deusto">
+<meta name="citation_author_orcid" content="https://orcid.org/0000-0001-6899-4601">
+<meta name="citation_publication_date" content="2026/12/26">
+<meta name="citation_public_url" content="https://profdrjdemastus.github.io/scheme-visualizer/">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Dataset","name":"Sustainability Scheme Visualizer","description":"77 sustainability schemes, standards and frameworks coded on ten traits, with 59 sourced links between them, 23 sourced adoption figures, the bodies behind each scheme and 18 interactive charts.","url":"https://profdrjdemastus.github.io/scheme-visualizer/","version":"1.0","datePublished":"2026-12-26","isAccessibleForFree":true,"inLanguage":"en","keywords":["sustainability schemes","sustainability standards","materiality","sustainability reporting","voluntary sustainability standards","data visualization"],"creator":{"@type":"Person","givenName":"James","familyName":"Demastus","name":"James Demastus","identifier":"https://orcid.org/0000-0001-6899-4601","affiliation":{"@type":"Organization","name":"University of Deusto"}},"distribution":[{"@type":"DataDownload","name":"schemes.csv","description":"One row per scheme with every coded trait","encodingFormat":"text/csv","contentUrl":"https://profdrjdemastus.github.io/scheme-visualizer/data/schemes.csv"},{"@type":"DataDownload","name":"links.csv","description":"One row per link between schemes, with source","encodingFormat":"text/csv","contentUrl":"https://profdrjdemastus.github.io/scheme-visualizer/data/links.csv"},{"@type":"DataDownload","name":"makers.csv","description":"Issuer, location and kinds of body behind each scheme","encodingFormat":"text/csv","contentUrl":"https://profdrjdemastus.github.io/scheme-visualizer/data/makers.csv"},{"@type":"DataDownload","name":"adoption.csv","description":"Published user counts, with date and source","encodingFormat":"text/csv","contentUrl":"https://profdrjdemastus.github.io/scheme-visualizer/data/adoption.csv"},{"@type":"DataDownload","name":"scheme-data.json","description":"The full dataset behind the charts","encodingFormat":"application/json","contentUrl":"https://profdrjdemastus.github.io/scheme-visualizer/data/scheme-data.json"}]}</script>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Libre+Caslon+Text:wght@400;700&display=swap">
 <style>
 /* VOICE work, a research bulletin front page
    IDEA a museum gallery index: one large featured plate, then a wall of small plates grouped by the question each answers
-   PICTURE the wheel poster as the featured plate, then sixteen thumbnails
+   PICTURE the wheel poster as the featured plate, then a thumbnail for each view
    COLOUR white ground, ink, deep teal lead, materiality hues as small accents
    TYPE Libre Caslon Text titles, Inter text
    LAYOUT title and intro left with the featured wheel right; below, grouped card grids; stacks on phones */
-:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0d1416);--ink:light-dark(#14161a,#e6ecee);--mut:light-dark(#5a6068,#9aa5aa);--rule:light-dark(#d9dde0,#26343a);--tint:light-dark(#f2f6f6,#13201f);--acc:light-dark(#0b5d63,#5fbcc2);--F:light-dark(#0b5d63,#5fbcc2);--I:light-dark(#b5651d,#e3a566);--D:light-dark(#6b4fa0,#ad94dc);--T:light-dark(#3f7d2a,#82c466);--N:light-dark(#8a8f98,#8a929b);--X:light-dark(#c6ccd2,#4a555c)}
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0d1416);--ink:light-dark(#14161a,#e6ecee);--mut:light-dark(#5a6068,#9aa5aa);--rule:light-dark(#d9dde0,#26343a);--tint:light-dark(#f2f6f6,#13201f);--acc:light-dark(#0b5d63,#5fbcc2);--F:light-dark(#0b5d63,#5fbcc2);--oF:light-dark(#ffffff,#0d1416);--I:light-dark(#d1831a,#da8e34);--oI:light-dark(#14161a,#0d1416);--D:light-dark(#6b4fa0,#a18bf5);--oD:light-dark(#ffffff,#0d1416);--T:light-dark(#3f7d2a,#8de57f);--oT:light-dark(#ffffff,#0d1416);--N:light-dark(#7a808a,#788187);--oN:light-dark(#14161a,#0d1416);--X:light-dark(#c6ccd2,#4a555c);--oX:light-dark(#14161a,#e6ecee);}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
@@ -42,6 +49,9 @@ a{color:var(--acc)}
 .card .form{font-size:13px;color:var(--acc);font-weight:500}
 .card p{margin:0;font-size:15px;color:var(--ink)}
 .card .go{margin-top:auto;padding-top:8px;font-size:14px;color:var(--acc);font-weight:500}
+.cite{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,400px),1fr));gap:26px 48px;align-items:start}.cite h3{font:600 15px Inter,sans-serif;margin:0 0 8px;letter-spacing:0}
+.cite p{margin:0 0 14px;max-width:62ch;overflow-wrap:anywhere}.cite pre{margin:0 0 14px;padding:12px 14px;background:var(--tint);border-radius:6px;font:13px/1.5 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;white-space:pre-wrap;overflow-wrap:anywhere}
+.cite button{font:15px Inter,sans-serif;min-height:44px;padding:0 16px;border:1px solid var(--acc);background:var(--bg);color:var(--acc);border-radius:6px;cursor:pointer}.cite button:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
 .foot{border-top:1px solid var(--rule);background:var(--tint)}
 .foot .cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:24px 40px}
 .foot h3{font:600 15px Inter,sans-serif;margin:0 0 6px;letter-spacing:0}.foot p{margin:0 0 8px;font-size:15px}
@@ -51,8 +61,8 @@ a{color:var(--acc)}
 <header class="band"><div class="wrap hero">
 <div>
 <h1>Sustainability Scheme Visualizer</h1>
-<p class="lead">Sixteen ways to see how sustainability schemes, standards and frameworks relate to one another: who descends from whom, who backs whom, how alike they are, and where the gaps are. Every view is interactive. Hover any scheme or group to see its details and connections.</p>
-<div class="stats" id="stats"><div><b>77</b><span>schemes</span></div><div><b>87</b><span>schemes and versions</span></div><div><b>21</b><span>families</span></div><div><b>16</b><span>views</span></div></div>
+<p class="lead">Eighteen ways to see how sustainability schemes, standards and frameworks relate to one another: who descends from whom, who backs whom, how alike they are, who uses them, and where the gaps are. Every view is interactive. Hover any scheme or group to see its details and connections.</p>
+<div class="stats" id="stats"><div><b>77</b><span>schemes</span></div><div><b>87</b><span>schemes and versions</span></div><div><b>21</b><span>families</span></div><div><b>18</b><span>views</span></div></div>
 <div class="legend"><span><i style="background:var(--F)"></i>Financial</span><span><i style="background:var(--I)"></i>Impact</span><span><i style="background:var(--D)"></i>Double</span><span><i style="background:var(--T)"></i>Threshold-based</span><span><i style="background:var(--N)"></i>Not stated</span><span><i style="background:var(--X)"></i>Not applicable</span></div>
 </div>
 <a class="feature" href="wheel/"><img src="img/wheel.jpg" alt="Radial family tree of sustainability schemes" width="640" height="400"><div><b>Start with the wheel</b><span>All 87 schemes and versions in one family poster</span></div></a>
@@ -60,10 +70,24 @@ a{color:var(--acc)}
 
 <main id="views"></main>
 
+<section class="band group" id="cite"><div class="wrap">
+<h2>Cite this</h2><p class="q">Use this when you take data, charts or screenshots from the site. Add the date you visited, because the coding is still being checked.</p>
+<div class="cite">
+<div><h3>APA</h3><p id="apa">Demastus, J. (2026). <i>Sustainability Scheme Visualizer</i> (Version 1.0) [Data set]. https://profdrjdemastus.github.io/scheme-visualizer/</p><button type="button" data-copy="apa">Copy APA citation</button></div>
+<div><h3>BibTeX</h3><pre id="bib">@misc{demastus2026scheme,
+  author  = {Demastus, James},
+  title   = {Sustainability Scheme Visualizer},
+  year    = {2026},
+  version = {1.0},
+  note    = {Data set},
+  url     = {https://profdrjdemastus.github.io/scheme-visualizer/}
+}</pre><button type="button" data-copy="bib">Copy BibTeX</button></div>
+</div></div></section>
+
 <footer class="foot band"><div class="wrap cols">
-<div><h3>About the data</h3><p>Each scheme is coded on ten traits (function, materiality basis, issuer, legal force, assurance, unit of analysis, sector, issue breadth, ESG pillars and audience), plus founding bodies. The coding is provisional and is being checked against official documents. The 59 links between schemes each have a published source: 51 are confirmed and 8 partly confirmed.</p></div>
-<div><h3>Download</h3><p><a href="data/schemes.csv">schemes.csv</a>: one row per scheme with every coded trait and its backing bodies.</p><p><a href="data/links.csv">links.csv</a>: one row per link between schemes, with type, year, note and source.</p><p><a href="data/scheme-data.json">scheme-data.json</a>: the full dataset behind every view, including versions and links.</p></div>
-<div><h3>Author</h3><p>Dr. James Demastus, University of Deusto. Part of ongoing research on sustainability schemes and strong sustainability.</p></div>
+<div><h3>About the data</h3><p>Each scheme is coded on ten traits (function, materiality basis, issuer, legal force, assurance, unit of analysis, sector, issue breadth, ESG pillars and audience), plus founding bodies. The coding is provisional and is being checked against official documents. The 59 links between schemes each have a published source: 51 are confirmed and 8 partly confirmed. The 23 adoption figures have a source each. The bodies behind each scheme and the issuer locations are still to be sourced.</p></div>
+<div><h3>Download</h3><p><a href="data/schemes.csv">schemes.csv</a>: one row per scheme with every coded trait and its backing bodies.</p><p><a href="data/links.csv">links.csv</a>: one row per link between schemes, with type, year, note and source.</p><p><a href="data/makers.csv">makers.csv</a>: the issuer, its location and the kinds of body behind each scheme.</p><p><a href="data/adoption.csv">adoption.csv</a>: published user counts, with date and source.</p><p><a href="data/scheme-data.json">scheme-data.json</a>: the full dataset behind every view, including versions and links.</p></div>
+<div><h3>Author</h3><p>Dr. James Demastus, University of Deusto. Part of ongoing research on sustainability schemes and strong sustainability.</p><p><a href="https://orcid.org/0000-0001-6899-4601">ORCID 0000-0001-6899-4601</a></p><p><a href="https://github.com/ProfDrJDemastus/ProfDrJDemastus.github.io/tree/main/scheme-visualizer/build">Source tables and build code</a></p></div>
 </div></footer>
 
 <script>
@@ -84,13 +108,19 @@ const GROUPS=[
   ['family-trials/#alluvial','alluvial','Alluvial','Flow chart','Active schemes by decade and materiality basis.']]},
  {h:'Networks: who is tied to whom',q:'Founders, hosts, partners and documented ties that connect schemes across families.',v:[
   ['family-trials/#interlocks','interlocks','Interlocks','Board interlock network','Schemes linked through the organizations that founded, host or back them.'],
-  ['family-trials/#citations','citations','Citations','Reliance network','Which schemes rely on which, with GHG Protocol at the center.'],
-  ['prototypes/#web','food-web','Food web','Ecological trophic levels','Producers at the bottom, schemes that build on others above.'],
-  ['prototypes/#orrery','orrery','Orrery','Clockwork solar system','Orbits set by link distance, speed by how often a scheme revises.']]},
+  ['prototypes/#web','food-web','Food web','Ecological trophic levels','Producers at the bottom, schemes that build on others above. GHG Protocol feeds the most.']]},
+ {h:'Power and reach: who makes them and who uses them',q:'Legal force, the bodies behind each scheme, published adoption figures and where the issuers sit.',v:[
+  ['makers-and-users/#law','voluntary-to-law','Voluntary to law','Staircase','Which voluntary schemes feed into law, and where they enter. Every link has a source.'],
+  ['makers-and-users/#triangle','governance-triangle','Governance triangle','Political science','State, business and civil society behind each scheme, year by year. One zone is empty.'],
+  ['makers-and-users/#adoption','adoption','Adoption','Dot plot','Published user counts for 23 schemes, from 174 certificates to over 850,000.'],
+  ['makers-and-users/#map','issuer-map','Map of issuers','World map','Where the issuers sit. All are in eight European countries and the United States.']]},
  {h:'Play',q:'For teaching and outreach.',v:[
   ['prototypes/#cards','cards','Top Trumps','Card game','A card for every scheme. Pick a stat and deal two.']]}];
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 document.getElementById('views').innerHTML=GROUPS.map(g=>`<section class="band group"><div class="wrap"><h2>${esc(g.h)}</h2><p class="q">${esc(g.q)}</p><div class="cards">${g.v.map(([href,img,t,form,d])=>`<a class="card" href="${href}"><img src="img/${img}.jpg" alt="${esc(t)} preview" width="640" height="400" loading="lazy"><div class="t"><span class="form">${esc(form)}</span><h3>${esc(t)}</h3><p>${esc(d)}</p><span class="go">Open view &rarr;</span></div></a>`).join('')}</div></div></section>`).join('');
+document.querySelectorAll('[data-copy]').forEach(b=>{const label=b.textContent;b.addEventListener('click',async()=>{const el=document.getElementById(b.dataset.copy);let ok=true;
+ try{await navigator.clipboard.writeText(el.textContent.trim())}catch(e){const r=document.createRange();r.selectNodeContents(el);const s=getSelection();s.removeAllRanges();s.addRange(r);ok=document.execCommand&&document.execCommand('copy')}
+ b.textContent=ok?'Copied':'Selected. Press Ctrl or Cmd and C';setTimeout(()=>b.textContent=label,2200)})});
 }
 </script>
 </body>

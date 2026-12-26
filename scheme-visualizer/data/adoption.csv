@@ -1,0 +1,24 @@
+id,name,number,qualifier,unit,kind,as_of,source,url,note
+breeam,BREEAM,850000,over,certificates issued since 1990,running total,2025,BRE,https://bregroup.com/news/breeam-usa-s-2025-year-in-review,A running total. It includes certificates that have since expired.
+i26,ISO 14001,739390,,certificates,current,31 December 2025,"ISO Survey 2025, reported by DQS",https://www.dqsglobal.com/es/acerca-de/sala-de-prensa/iso-survey-2025-las-certificaciones-iso-crecen-un-11-en-el-mundo-y-un-28-en-espana,
+i45001,ISO 45001,599532,,certificates,current,31 December 2025,"ISO Survey 2025, reported by DQS",https://www.dqsglobal.com/es/acerca-de/sala-de-prensa/iso-survey-2025-las-certificaciones-iso-crecen-un-11-en-el-mundo-y-un-28-en-espana,
+leed,LEED,195000,over,projects since 1998,running total,2024,"USGBC impact report, reported by Building Enclosure",https://www.buildingenclosureonline.com/articles/93119-new-report-from-usgbc-details-data-on-three-decades-of-impact,A running total since the rating system began.
+fsc,FSC,68037,,chain of custody certificates,current,2025,"FSC annual report 2025, reported by Wood and Panel",https://www.woodandpanel.com/woodnews/article/fsc-declares-their-annual-report-of-2025/,Forest management certificates are counted separately and not included.
+i50001,ISO 50001,47394,,certificates,current,31 December 2025,"ISO Survey 2025, reported by DQS",https://www.dqsglobal.com/es/acerca-de/sala-de-prensa/iso-survey-2025-las-certificaciones-iso-crecen-un-11-en-el-mundo-y-un-28-en-espana,
+pefc,PEFC,13977,,chain of custody certificates,current,December 2025,PEFC Global Statistics,https://cdn.pefc.org/pefc.org/media/2026-02/7e0d5bbb-922e-4a5f-bc9b-6796b9504b1d/eb326a73-d85a-532e-bb77-0280717ff4eb.pdf,Sum of the six regions in the report.
+gk,Green Key,9000,over,hotels and other sites,current,August 2026,Green Key,https://greenkey.global/,
+i20121,ISO 20121,174,,certificates,current,31 December 2025,"ISO Survey 2025, reported by DQS",https://www.dqsglobal.com/es/acerca-de/sala-de-prensa/iso-survey-2025-las-certificaciones-iso-crecen-un-11-en-el-mundo-y-un-28-en-espana,
+ecov,EcoVadis,175000,over,rated companies,current,2026,EcoVadis,https://ecovadis.com/academy/ratings/,
+cdp,CDP,22100,over,companies that disclosed,current,2025,CDP,https://cdp.net/en/insights/keeping-pace-disclosure-data-factsheet-2025,
+ungc,UN Global Compact,20000,over,participating companies,current,2026,UN Global Compact annual letter,https://unglobalcompact.org/about/governance/2026-annual-letter,"Its strategy page says over 23,000."
+bc,B Corp,10800,over,certified companies,current,June 2026,B Lab,https://bcorporation.net/en-us/news/press/companies-achieve-b-corp-certification-under-new-global-standards/,
+sbti,SBTi,10000,over,companies with validated targets,current,January 2026,SBTi,https://sciencebasedtargets.org/news/sbti-celebrates-10000-company-validations,"Carbon Pulse reported 12,000 in October 2026."
+g21,GRI Standards,6000,about,large listed companies,estimate,2026,GRI,https://globalreporting.org/news/news-center/gri-is-top-choice-for-sustainability-reporting-worldwide/,"Worked out from GRI's study, in which 40% of almost 15,000 large listed companies used GRI. Smaller and unlisted users are not counted."
+emas,EMAS,4114,,registered organizations,current,April 2025,European Commission,https://green-forum.ec.europa.eu/green-business/emas/about-emas/emas-statistics-and-graphs_en,
+fair,Fairtrade,1824,,producer organizations,current,2024,"Fairtrade monitoring report, 17th edition",https://www.fairtrade.net/en/get-involved/library/monitoring-report-overview-17th-ed.html,They represent 1.87 million farmers and workers.
+tnfd,TNFD,802,,organizations committed to report,current,September 2026,"TNFD status report 2026, reported by IPE",https://www.ipe.com/news/nature-disclosures-double-but-struggle-to-influence-portfolio-decisions/10138570.article,"The report also found 1,154 organizations already publishing some aligned disclosure."
+pcaf,PCAF Standard,719,,financial institutions,current,2025,PCAF annual impact report,https://carbonaccountingfinancials.com/en/newsitem/pcaf-annual-impact-report,
+re100,RE100,400,over,member companies,current,2026,Climate Group,https://www.theclimategroup.org/re100/members,
+euel,EU Ecolabel,121083,,products and services,current,September 2026,European Circular Economy Stakeholder Platform,https://circulareconomy.europa.eu/node/10381,"Held under 3,665 licenses."
+ra,Rainforest Alliance,66000,,products with the seal,current,2025,Rainforest Alliance,https://www.rainforest-alliance.org/press-releases/2025-annual-report-and-impact-data/,
+msc,MSC,22118,,labeled products,current,2026,MSC annual report 2025-26,https://www.msc.org/about-the-msc/reports-and-brochures/annual-report-2026-summary,

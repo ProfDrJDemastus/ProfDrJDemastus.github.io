@@ -1,0 +1,78 @@
+id,name,issuer,city,country,location_to_be_checked,state,business,civil_society,who_stands_behind_it
+g21,GRI Standards,Global Reporting Initiative,Amsterdam,Netherlands,,yes,yes,yes,UNEP; companies on its board; CERES and Tellus Institute
+cdsb,CDSB Framework,CDSB (hosted by CDP),London,United Kingdom,,,yes,yes,World Economic Forum; CDP
+iirc,Integrated Reporting Framework,International Integrated Reporting Council,London,United Kingdom,,,yes,yes,"Companies, investors and accountants on its council; A4S and GRI"
+tcfd,TCFD,Financial Stability Board,Basel,Switzerland,,yes,yes,,Financial Stability Board; Bloomberg and member companies
+sasb,SASB Standards,SASB Foundation,San Francisco,United States,,,yes,yes,Non-profit foundation; Bloomberg on the business side
+issb,IFRS S1 and S2,IFRS Foundation,London,United Kingdom,,yes,yes,,IFRS Foundation
+tpt,TPT Framework,Transition Plan Taskforce,London,United Kingdom,,yes,,,UK Government
+nfrd,NFRD,European Commission,Brussels,Belgium,,yes,,,European Commission
+sfdr,SFDR,European Commission,Brussels,Belgium,,yes,,,European Commission
+tax,EU Taxonomy,European Commission,Brussels,Belgium,,yes,,,European Commission
+csrd,CSRD,European Commission,Brussels,Belgium,,yes,,,European Commission
+esrs,ESRS,EFRAG,Brussels,Belgium,,yes,yes,,"European Commission; EFRAG, whose members come from business and accounting"
+cdp,CDP,CDP,London,United Kingdom,,,,yes,CDP
+tnfd,TNFD,TNFD secretariat,London,United Kingdom,yes,yes,yes,yes,UNEP and UNDP; member companies; WWF and Global Canopy
+csa,S&P Global CSA,S&P Global,New York,United States,,,yes,,S&P Global
+ecov,EcoVadis,EcoVadis,Paris,France,,,yes,,EcoVadis
+sust,Sustainalytics ESG Risk Ratings,Morningstar Sustainalytics,Amsterdam,Netherlands,yes,,yes,,Morningstar
+msci,MSCI ESG Ratings,MSCI,New York,United States,,,yes,,MSCI
+ghgp,GHG Protocol,World Resources Institute,Washington DC,United States,,,yes,yes,WBCSD; WRI
+i14064,ISO 14064,ISO,Geneva,Switzerland,,yes,yes,,ISO
+pas2050,PAS 2050,BSI,London,United Kingdom,,yes,yes,,BSI; Carbon Trust
+pas2060,PAS 2060,BSI,London,United Kingdom,,yes,yes,,BSI
+i14067,ISO 14067,ISO,Geneva,Switzerland,,yes,yes,,ISO
+pcaf,PCAF Standard,PCAF secretariat,Utrecht,Netherlands,yes,,yes,,ASN Bank
+i14068,ISO 14068-1,ISO,Geneva,Switzerland,,yes,yes,,ISO
+lca,ISO 14040 and 14044,ISO,Geneva,Switzerland,,yes,yes,,ISO
+ncp,Natural Capital Protocol,Capitals Coalition,The Hague,Netherlands,yes,,yes,yes,"Capitals Coalition, whose members include both"
+aa1000,AA1000,AccountAbility,London,United Kingdom,yes,,,yes,AccountAbility
+isae3000,ISAE 3000,IAASB,New York,United States,,yes,yes,,IAASB
+isae3410,ISAE 3410,IAASB,New York,United States,,yes,yes,,IAASB
+issa5000,ISSA 5000,IAASB,New York,United States,,yes,yes,,IAASB
+bs,BS 7750,BSI,London,United Kingdom,,yes,yes,,BSI
+emas,EMAS,European Commission,Brussels,Belgium,,yes,,,European Commission
+i26,ISO 14001,ISO,Geneva,Switzerland,,yes,yes,,ISO
+i50001,ISO 50001,ISO,Geneva,Switzerland,,yes,yes,,ISO
+i20121,ISO 20121,ISO,Geneva,Switzerland,,yes,yes,,ISO
+i45001,ISO 45001,ISO,Geneva,Switzerland,,yes,yes,,ISO
+angel,Blue Angel,RAL for the German government,Bonn,Germany,,yes,,,German government
+swan,Nordic Swan,Nordic Council of Ministers,Copenhagen,Denmark,,yes,,,Nordic Council of Ministers
+euel,EU Ecolabel,European Commission,Brussels,Belgium,,yes,,,European Commission
+gk,Green Key,Foundation for Environmental Education,Copenhagen,Denmark,,,,yes,FEE
+i14020,ISO 14020 series,ISO,Geneva,Switzerland,,yes,yes,,ISO
+c2c,Cradle to Cradle Certified,Cradle to Cradle Products Innovation Institute,San Francisco,United States,yes,,,yes,C2C Products Innovation Institute
+fair,Fairtrade,Fairtrade International,Bonn,Germany,,,,yes,Fairtrade International
+ra,Rainforest Alliance,Rainforest Alliance,New York,United States,,,,yes,Rainforest Alliance
+fsc,FSC,FSC International,Bonn,Germany,,,yes,yes,"Economic, social and environmental chambers; WWF among the founders"
+msc,MSC,Marine Stewardship Council,London,United Kingdom,,,yes,yes,Unilever; WWF
+pefc,PEFC,PEFC Council,Geneva,Switzerland,,,yes,,PEFC Council
+breeam,BREEAM,BRE,Watford,United Kingdom,,,yes,,BRE
+leed,LEED,US Green Building Council,Washington DC,United States,,,yes,yes,"USGBC, a non-profit with company members"
+well,WELL,International WELL Building Institute,New York,United States,,,yes,,IWBI
+bc,B Corp,B Lab,Philadelphia,United States,yes,,,yes,B Lab
+sbti,SBTi,Science Based Targets initiative,London,United Kingdom,,yes,yes,yes,"UN Global Compact and its company members; CDP, WRI and WWF"
+sbtn,SBTN,Science Based Targets Network,New York,United States,yes,,yes,yes,"Global Commons Alliance, with companies in its pilot groups"
+ungc,UN Global Compact,UN Global Compact,New York,United States,,yes,yes,,United Nations; member companies
+sdgs,SDGs,United Nations,New York,United States,,yes,,,United Nations
+sdgc,SDG Compass,"GRI, UN Global Compact and WBCSD",New York,United States,yes,yes,yes,yes,UN Global Compact; WBCSD; GRI
+oecd,OECD MNE Guidelines,OECD,Paris,France,,yes,,,OECD
+ungps,UN Guiding Principles,UN Human Rights Office,Geneva,Switzerland,,yes,,,United Nations
+csddd,CSDDD,European Commission,Brussels,Belgium,,yes,,,European Commission
+bs8900,BS 8900,BSI,London,United Kingdom,,yes,yes,,BSI
+i26000,ISO 26000,ISO,Geneva,Switzerland,,yes,yes,yes,ISO; written by six stakeholder groups that included labor and NGOs
+i20400,ISO 20400,ISO,Geneva,Switzerland,,yes,yes,,ISO
+gstc,GSTC Criteria,Global Sustainable Tourism Council,Washington DC,United States,yes,yes,yes,yes,UNEP and UNWTO; member companies; Rainforest Alliance
+tns,The Natural Step,The Natural Step,Stockholm,Sweden,,,,yes,The Natural Step
+natcap,Natural Capitalism,Rocky Mountain Institute,Basalt,United States,,,,yes,Rocky Mountain Institute
+pb,Planetary Boundaries,Stockholm Resilience Centre,Stockholm,Sweden,,,,yes,Stockholm Resilience Centre
+dough,Doughnut Economics,Doughnut Economics Action Lab,Oxford,United Kingdom,yes,,,yes,"Oxfam, DEAL, CET Amsterdam"
+pbb,Planetary Boundaries for Business,Kering,Paris,France,,,yes,yes,Kering; CISL
+sdpi,SDPI (UNRISD),UNRISD,Geneva,Switzerland,,yes,,,UNRISD
+circ,Circular Economy (Ellen MacArthur Foundation),Ellen MacArthur Foundation,Cowes,United Kingdom,,,yes,yes,"B&Q, BT, Cisco, National Grid and Renault; Ellen MacArthur Foundation"
+bs8001,BS 8001,BSI,London,United Kingdom,,yes,yes,,BSI
+i59000,ISO 59000 series,ISO,Geneva,Switzerland,,yes,yes,,ISO
+re100,RE100,Climate Group,London,United Kingdom,,,,yes,"Climate Group, CDP"
+gfanz,GFANZ,GFANZ secretariat,New York,United States,yes,yes,yes,,UNFCCC Race to Zero; Bloomberg and member banks
+iwa42,IWA 42 net zero guidelines,ISO,Geneva,Switzerland,,yes,yes,,ISO
+vcmi,VCMI Claims Code,VCMI,London,United Kingdom,yes,,yes,yes,Multi-stakeholder initiative of companies and civil society groups

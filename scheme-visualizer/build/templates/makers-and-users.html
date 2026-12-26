@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Scheme makers and users</title>
+<meta name="description" content="Four interactive views of who stands behind __N_SCHEMES__ sustainability schemes and who uses them: a staircase from voluntary to law, a governance triangle of state, business and civil society, a dot plot of adoption figures, and a map of issuers. White research bulletin layout, colored by materiality basis.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Libre+Caslon+Text:wght@400;700&display=swap">
+<style>
+/* VOICE work, a research bulletin of four plates on power and use
+   IDEA four plain figures that each carry one finding: a staircase, a triangle, a ruler and a map
+   PICTURE schemes as named dots, colored by materiality basis, on steps, in zones, on a scale and on real geography
+   COLOUR white ground, ink, deep teal lead, materiality hues F I D T N X
+   TYPE Libre Caslon Text titles, Inter text and labels
+   LAYOUT title, legend and plate index across the top, then one full-width band per plate: finding, two notes, figure */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0d1416);--ink:light-dark(#14161a,#e6ecee);--mut:light-dark(#5a6068,#9aa5aa);--rule:light-dark(#d9dde0,#26343a);--tint:light-dark(#f2f6f6,#13201f);--land:light-dark(#e3e9ea,#1c2a2e);--here:light-dark(#cfdcdd,#294046);--acc:light-dark(#0b5d63,#5fbcc2);__PALETTE__}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2{font-family:"Libre Caslon Text",Georgia,serif;font-weight:400;line-height:1.08;letter-spacing:-.02em;text-wrap:balance;margin:0}
+h1{font-size:clamp(32px,5vw,48px)}h2{font-size:clamp(24px,3.2vw,32px)}a{color:var(--acc)}
+.band{padding:clamp(24px,4vw,52px) max(5vw,16px);border-top:1px solid var(--rule);scroll-margin-top:0}.wrap{max-width:1240px;margin:0 auto}
+.top{padding:clamp(28px,5vw,60px) max(5vw,16px) 24px}.top p{max-width:72ch;margin:14px 0 0;color:var(--mut)}
+.legend{display:flex;flex-wrap:wrap;gap:10px 20px;margin-top:18px;font-size:14px}.legend span{display:inline-flex;align-items:center;gap:8px;white-space:nowrap}
+.sw{width:14px;height:14px;border-radius:50%;display:inline-block;flex:none}
+.nav{display:flex;flex-wrap:wrap;gap:4px 16px;margin-top:20px;font-size:15px}.nav a{text-decoration:none;border-bottom:1px solid currentColor;padding:6px 0}
+.say{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,380px),1fr));gap:12px 48px;margin:16px 0 26px;font-size:15px}.say h3{font:600 14px Inter,sans-serif;margin:0 0 4px}.say p{margin:0;max-width:66ch}
+.fig{position:relative}.fig svg{display:block;width:100%;height:auto;overflow:visible}
+svg text{font:12px Inter,system-ui,sans-serif;fill:var(--ink)}svg .halo{paint-order:stroke;stroke:var(--bg);stroke-width:4px;stroke-linejoin:round}
+svg .big{font:400 20px "Libre Caslon Text",Georgia,serif}svg .b{font-weight:600}svg .mut{fill:var(--mut)}
+.tag{display:inline-block;font-size:13px;color:var(--mut);border:1px solid var(--rule);border-radius:4px;padding:1px 8px;margin-top:18px}
+.lk{fill:none;stroke:var(--mut);stroke-width:1.5}.lk.dash{stroke-dasharray:5 4}.hit{fill:none;stroke:#000;stroke-width:14;stroke-opacity:0;pointer-events:stroke}
+.zone{fill:var(--bg);stroke:var(--mut);stroke-width:1;stroke-linejoin:round}.zone.none{fill:var(--tint);stroke-dasharray:5 4}[data-hov].hl .zone{opacity:1!important}[data-hov].hl .zone.on{fill:var(--tint);stroke:var(--acc);stroke-width:2}
+.land{fill:var(--land);stroke:var(--bg);stroke-width:1;stroke-linejoin:round}.here{fill:var(--here)}[data-hov].hl .here{opacity:1!important}[data-hov].hl .here.on{stroke:var(--acc);stroke-width:1.6}
+.ctl{display:flex;flex-wrap:wrap;align-items:center;gap:10px 22px;margin:0 0 20px;font-size:15px}.ctl label{display:inline-flex;align-items:center;gap:10px;min-height:44px;white-space:nowrap}.ctl input[type=range]{width:min(320px,44vw);accent-color:var(--acc)}.ctl input[type=checkbox]{width:20px;height:20px;accent-color:var(--acc);margin:0}.ctl output{font-weight:600;font-variant-numeric:tabular-nums;min-width:2.6em}
+button{font:15px Inter,sans-serif;cursor:pointer}.go{min-height:44px;padding:0 18px;border:1px solid var(--acc);background:var(--bg);color:var(--acc);border-radius:6px}button:focus-visible,input:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+.sets{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:18px 40px}.sets h3{font:600 14px Inter,sans-serif;margin:0 0 2px}.sets h3 span{color:var(--mut);font-weight:400}
+.chips{display:flex;flex-wrap:wrap;gap:0 14px;margin:0;padding:0}.chip{display:inline-flex;align-items:center;gap:6px;padding:4px 0;border:0;background:none;color:var(--ink);font-size:14px;line-height:1.35;text-align:left}.chip i{width:10px;height:10px;border-radius:50%;flex:none;border:1.5px solid}
+@media(pointer:coarse){.chip{padding:9px 0}}
+.two{display:grid;grid-template-columns:minmax(0,1.22fr) minmax(0,1fr);gap:28px 44px;align-items:start}.two .sets{margin-top:26px;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr))}#eurofig svg{overflow:hidden}
+@media(max-width:900px){.two{grid-template-columns:minmax(0,1fr)}}
+.src{font-size:14px;color:var(--mut);margin:18px 0 0;max-width:80ch}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+<header class="top"><div class="wrap">
+<h1>Who makes the schemes, and who uses them</h1>
+<p>Four views of power and reach across the __N_SCHEMES__ schemes. Legal force and the bodies behind each scheme are coded provisionally from desk knowledge. Adoption figures and the links between schemes each have a published source. Sustainability stages are left out.</p>
+<div class="legend"><span><i class="sw" style="background:var(--F)"></i>F financial</span><span><i class="sw" style="background:var(--I)"></i>I impact</span><span><i class="sw" style="background:var(--D)"></i>D double</span><span><i class="sw" style="background:var(--T)"></i>T threshold-based</span><span><i class="sw" style="background:var(--N)"></i>N not stated</span><span><i class="sw" style="background:var(--X)"></i>X not applicable</span><span><i class="sw" style="border:2px solid var(--ink)"></i>Absorbed or ended</span></div>
+<nav class="nav"><a href="#law">1 Voluntary to law</a><a href="#triangle">2 Governance triangle</a><a href="#adoption">3 Adoption</a><a href="#map">4 Map of issuers</a></nav>
+</div></header>
+
+<section class="band" id="law"><div class="wrap" data-hov="law">
+<h2>1. Voluntary to law: most of the climb runs through ISSB, ESRS and CSDDD</h2>
+<div class="say"><div><h3>How to read it</h3><p>Each step is a level of legal force. A line joins a scheme to one on a higher step that it fed into. Solid lines are mergers, handovers, replacements and direct use. Dashed lines are alignment only. Hover a line for its year, note and source. Tap it to keep the card open and follow the source.</p></div>
+<div><h3>Reading this sample</h3><p id="lawsay"></p></div></div>
+<div class="fig" id="lawfig"></div>
+<span class="tag">Sourced links, provisional legal codes</span>
+</div></section>
+
+<section class="band" id="triangle"><div class="wrap" data-hov="tri">
+<h2>2. Governance triangle: no scheme joins the state and civil society without business</h2>
+<div class="say"><div><h3>How to read it</h3><p>Each corner is one kind of body behind a scheme. A side joins two of them, and the center joins all three. The form comes from political science (Abbott and Snidal, 2009). Schemes from ISO, BSI, the IAASB and the IFRS Foundation sit between state and business by default, because industry drafts them and public bodies take part, oversee or endorse them. You can take them out.</p></div>
+<div><h3>Reading this sample</h3><p id="trisay"></p></div></div>
+<div class="ctl"><label>Issued up to <input type="range" id="yr" step="1"><output id="yrv"></output></label><button class="go" id="play" type="button">Play</button><label><input type="checkbox" id="ss">Show standard setters as their own group</label></div>
+<div class="fig" id="trifig"></div>
+<div class="sets" id="trisets"></div>
+<p class="src">Abbott, K. W., &amp; Snidal, D. (2009). The governance triangle. In W. Mattli &amp; N. Woods (Eds.), <i>The politics of global regulation</i>. Princeton University Press.</p>
+<span class="tag">Provisional coding</span>
+</div></section>
+
+<section class="band" id="adoption"><div class="wrap" data-hov="use">
+<h2>3. Adoption: ISO 14001 has 739,390 certificates, ISO 20121 has 174</h2>
+<div class="say"><div><h3>How to read it</h3><p>Each gridline is ten times the one before. Circles are current numbers. Diamonds are running totals since the scheme began, so they include certificates that have since lapsed. Units differ, so compare within a group and with care. Hover for the date and source.</p></div>
+<div><h3>Reading this sample</h3><p id="usesay"></p></div></div>
+<div class="fig" id="usefig"></div>
+<div style="margin-top:28px"><h3 style="font:600 14px Inter,sans-serif;margin:0 0 4px" id="noh"></h3><div class="chips" id="nouse"></div></div>
+<span class="tag">Published figures, 2024 to 2026</span>
+</div></section>
+
+<section class="band" id="map"><div class="wrap" data-hov="map">
+<h2>4. Map of issuers: all __N_SCHEMES__ come from eight European countries and the United States</h2>
+<div class="say"><div><h3>How to read it</h3><p>Each dot is a scheme, grouped by the country its issuer works from. Hover a dot for the issuer and its city, or a country for all of its schemes.</p></div>
+<div><h3>Reading this sample</h3><p id="mapsay"></p></div></div>
+<div class="two"><div><div class="fig" id="worldfig"></div><div class="sets" id="mapsets"></div></div><div><div class="fig" id="eurofig"></div><div class="sets" id="mapsets2"></div></div></div>
+<p class="src">Map shapes from Natural Earth. Dots sit in the middle of the country, not on the city, and move apart where they would overlap.</p>
+<span class="tag">Issuer locations still to be sourced</span>
+</div></section>
+<script>
+{
+__HOVER__
+const DATA=__DATA__,MU=__MAKERS__;HOV.init(DATA.schemes,DATA.parents);
+const S=DATA.schemes,SC={};S.forEach(s=>SC[s.id]=s);const esc=HOV.esc,$=id=>document.getElementById(id);
+['law','tri','use','map'].forEach(c=>{HOV.XG[c]={};HOV.LBL[c]={}});
+const col=m=>`var(--${m})`,live=s=>s.alive==='Active',MO='FIDTNX',byBasis=(a,b)=>MO.indexOf(a.materiality)-MO.indexOf(b.materiality)||a.year-b.year;
+const dot=(s,x,y,r)=>`<circle data-k="s:${s.id}" cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="${r}" fill="${live(s)?col(s.materiality):'var(--bg)'}" stroke="${col(s.materiality)}" stroke-width="${live(s)?1:2}"/>`;
+const chip=s=>`<button type="button" class="chip" data-k="s:${s.id}"><i style="border-color:${col(s.materiality)};background:${live(s)?col(s.materiality):'transparent'}"></i>${esc(s.short)}</button>`;
+const pen=document.createElement('canvas').getContext('2d'),wide=(t,f='12px')=>{pen.font=f+' Inter,system-ui,sans-serif';return pen.measureText(t).width};
+const fit=(id,fn)=>{const el=$(id);let w=0;const go=()=>{const n=el.clientWidth;if(n&&n!==w){w=n;fn(el,n)}};new ResizeObserver(go).observe(el);const again=()=>{w=0;go()};document.fonts&&document.fonts.ready.then(again);return again};
+const draw=(el,W,H,g,a)=>{el.innerHTML=`<svg viewBox="0 0 ${W} ${Math.round(H)}" width="${W}" height="${Math.round(H)}" role="img" aria-label="${esc(a)}">${g}</svg>`;HOV.reapply(el.closest('[data-hov]').dataset.hov)};
+const num=n=>n.toLocaleString('en-US'),and=a=>a.length<2?a.join(''):a.slice(0,-1).join(', ')+' and '+a[a.length-1];
+const WORD='no one two three four five six seven eight nine ten'.split(' '),word=n=>WORD[n]||String(n),Word=n=>{const w=word(n);return w[0].toUpperCase()+w.slice(1)};
+
+/* 1. voluntary to law */
+{const STEP=['Voluntary','Referenced in law','Mandatory'],rank=id=>STEP.indexOf(SC[id].legal);
+const L=DATA.links.filter(l=>SC[l.a]&&SC[l.b]),up=L.filter(l=>rank(l.b)>rank(l.a)),down=L.filter(l=>rank(l.b)<rank(l.a)).length,firm=up.filter(l=>l.t!=='Aligned with');
+const into={};firm.forEach(l=>into[l.b]=(into[l.b]||0)+1);const gates=['issb','esrs','csddd'],fed=[...new Set(up.map(l=>l.b).filter(i=>rank(i)===2))],man=S.filter(s=>s.legal==='Mandatory');
+$('lawsay').textContent=`Of the ${L.length} links between schemes, ${up.length} climb a step, ${down} go down and ${L.length-up.length-down} stay level. Of the ${firm.length} solid lines, ${gates.reduce((n,g)=>n+(into[g]||0),0)} end in ISSB, ESRS or CSDDD. All ${word(man.length)} mandatory schemes are EU law, and only ${and(fed.map(i=>SC[i].short))} draw on schemes from a lower step in the links recorded here.`;
+up.forEach((l,i)=>HOV.XG.law['e:'+i]=[l.a,l.b]);
+HOV.REL.law=id=>up.filter(l=>l.a===id||l.b===id).map(l=>'s:'+(l.a===id?l.b:l.a));
+HOV.CARD.law=k=>{if(!k.startsWith('e:'))return null;const l=up[+k.slice(2)];return`<b>${esc(SC[l.a].short)} to ${esc(SC[l.b].short)}</b><span class="m">${esc(l.t)}${l.y?' · '+l.y:''} · ${esc(l.c)}</span><p>${esc(l.w)}</p><p style="margin-top:6px">Source: <a href="${esc(l.u)}" target="_blank" rel="noopener">${esc(l.s)}</a></p>`};
+HOV.EXTRA.law=id=>{const o=up.filter(l=>l.a===id),i=up.filter(l=>l.b===id);return o.length||i.length?`<h4>Links that climb</h4><p>${[...o.map(l=>`${l.t.toLowerCase()} ${SC[l.b].short}${l.y?' '+l.y:''}`),...i.map(l=>`from ${SC[l.a].short}${l.y?' '+l.y:''}`)].map(esc).join('; ')}</p>`:''};
+const ORDER=[['oecd','g21','tnfd','tpt','sasb','iirc','cdsb','pas2050','isae3410'],['ungps','tcfd','issb','ghgp','issa5000'],['csddd','esrs']];
+const near=[0,1,2].map(r=>{const ids=S.filter(s=>rank(s.id)===r).map(s=>s.id),tied=new Set(up.flatMap(l=>[l.a,l.b])),first=ids.filter(i=>r||tied.has(i));return first.sort((a,b)=>{const f=i=>{const k=ORDER[r].indexOf(i);return k<0?99:k};return f(a)-f(b)||SC[a].year-SC[b].year})});
+const rest=S.filter(s=>rank(s.id)===0&&!near[0].includes(s.id)).sort(byBasis);
+fit('lawfig',(el,W)=>{const ph=W<760,F=ph?'12px':'14px',R=ph?[32,24,24]:[40,28,28],rise=ph?[78,168]:[92,236],r=ph?6:7,x1=ph?W*.22:W*.375,x2=ph?W*.43:W*.53,x3=ph?W*.77:W*.80;
+ const lab=i=>ph&&{oecd:'OECD',tax:'Taxonomy'}[i]||SC[i].short,H1=Math.max(near[0].length*R[0],near[1].length*R[1]+rise[0],near[2].length*R[2]+rise[1])+14,fl=[H1,H1-rise[0],H1-rise[1]],under=ph?56:64,H=H1+under;
+ const edge=[0,ph?W*.345:W*.46,ph?W*.715:W*.755,W],at={};
+ near.forEach((ids,c)=>ids.forEach((id,k)=>{const y=fl[c]-R[c]*(ids.length-k)+R[c]/2-2,x=[x1,x2,x3][c];at[id]={x,y,c,w:wide(lab(id),F)}}));
+ let g=`<path d="M0 ${fl[0]}H${edge[1]}V${fl[1]}H${edge[2]}V${fl[2]}H${W}V${H}H0Z" fill="var(--tint)"/><path d="M0 ${fl[0]}H${edge[1]}V${fl[1]}H${edge[2]}V${fl[2]}H${W}" fill="none" stroke="var(--ink)" stroke-width="1.5"/>`;
+ let hits='';up.forEach((l,i)=>{const a=at[l.a],b=at[l.b],sx=a.c===0?a.x+r+2:a.x+r+8+a.w+4,ex=b.x-r-2,m=(ex-sx)*.5,d=`M${sx.toFixed(1)} ${a.y.toFixed(1)}C${(sx+m).toFixed(1)} ${a.y.toFixed(1)} ${(ex-m).toFixed(1)} ${b.y.toFixed(1)} ${ex.toFixed(1)} ${b.y.toFixed(1)}`;g+=`<path class="lk${l.t==='Aligned with'?' dash':''}" data-e="s:${l.a} s:${l.b}" d="${d}"/>`;hits+=`<path class="hit" data-k="e:${i}" d="${d}"/>`});
+ g+=hits;Object.entries(at).forEach(([id,p])=>{const s=SC[id];g+=dot(s,p.x,p.y,r)+`<text class="halo" data-k="s:${id}" x="${p.c===0?p.x-r-7:p.x+r+7}" y="${p.y+4.5}" text-anchor="${p.c===0?'end':'start'}" style="font-size:${F}">${esc(lab(id))}</text>`});
+ STEP.forEach((t,c)=>{const n=S.filter(s=>s.legal===t).length,x=edge[c]+(ph?6:16),y=fl[c]+(ph?20:28);const two=ph&&c===1;g+=`<text class="b" data-k="g:legal=${t}" x="${x}" y="${y}" style="font-size:${ph?12:16}px">${two?`Referenced<tspan x="${x}" dy="15">in law</tspan>`:t}</text><text class="mut" data-k="g:legal=${t}" x="${x}" y="${y+(two?30:ph?15:20)}" style="font-size:${ph?12:13}px">${n} schemes</text>`});
+ const q=ph?17:23,per=ph?Math.floor(W/q):8,rows=Math.ceil(rest.length/per);let HH=H;
+ if(ph){HH=H+34+rows*q;g+=`<text class="mut" x="0" y="${H+22}">${rest.length} voluntary schemes with no link to a higher step</text>`;rest.forEach((s,i)=>g+=dot(s,q/2+(i%per)*q,H+36+q/2+Math.floor(i/per)*q,6))}
+ else{const y0=fl[0]-rows*q-6;g+=`<text class="mut" x="0" y="${y0-26}">${rest.length} more voluntary schemes</text><text class="mut" x="0" y="${y0-10}">with no link to a higher step</text>`;rest.forEach((s,i)=>g+=dot(s,q/2+(i%per)*q,y0+q/2+Math.floor(i/per)*q,7))}
+ draw(el,W,HH,g,`Three rising steps of legal force with ${up.length} links that climb from voluntary schemes to law`)})}
+
+/* 2. governance triangle */
+{const G=MU.gov,NAME={S:'State',B:'Business',C:'Civil society',SB:'State and business',SC:'State and civil society',BC:'Business and civil society',SBC:'All three'},ZS=Object.keys(NAME),yrs=S.map(s=>s.year),last=new Date(Math.max(...yrs),0).getFullYear();
+let Y=Math.max(...yrs),own=false;const box=$('ss'),rng=$('yr');rng.min=Math.min(...yrs);rng.max=Y;rng.value=Y;
+const zone=s=>own&&G[s.id].ss?'ISO':G[s.id].z,inZ=(z,all)=>S.filter(s=>zone(s)===z&&(all||s.year<=Y)).sort((a,b)=>a.year-b.year);
+const share=(a,b,t)=>{const g=S.filter(s=>s.year>=a&&s.year<=b&&(t||!G[s.id].ss));return[g.filter(s=>G[s.id].z.includes('S')).length,g.length]};
+{const a=share(2020,2099,1),b=share(1990,1999,1),c=share(2020,2099),d=share(1990,1999);
+$('trisay').textContent=`Whenever a state body and a civil society group back the same scheme, business backs it too. State bodies stand behind ${a[0]} of the ${a[1]} schemes issued since 2020, against ${b[0]} of ${b[1]} in the 1990s. The shift holds without the ${S.filter(s=>G[s.id].ss).length} standards from the four standard setters (${c[0]} of ${c[1]}, against ${d[0]} of ${d[1]}).`}
+HOV.EXTRA.tri=id=>`<h4>Who stands behind it</h4><p>${esc(G[id].who)}</p><p style="color:var(--mut)">Zone: ${esc(NAME[G[id].z].toLowerCase())}${G[id].ss?', placed there by default':''}</p>`;
+ZS.forEach(z=>HOV.LBL.tri['x:'+z]=NAME[z]+(z==='SC'?', without business':''));HOV.LBL.tri['x:ISO']='Standard setters: ISO, BSI, IAASB and IFRS Foundation';
+const groups=()=>[...ZS,'ISO'].forEach(z=>HOV.XG.tri['x:'+z]=inZ(z).map(s=>s.id));
+const flow=(P,title,items,lh,gap)=>{const ys=P.map(p=>p[1]),y0=Math.min(...ys),y1=Math.max(...ys),n=P.length;
+ const span=y=>{const xs=[];P.forEach((a,i)=>{const b=P[(i+1)%n];if((a[1]<=y)!==(b[1]<=y))xs.push(a[0]+(y-a[1])/(b[1]-a[1])*(b[0]-a[0]))});return xs.length?[Math.min(...xs),Math.max(...xs)]:[0,0]},row=y=>{const a=span(y),b=span(y+lh);return[Math.max(a[0],b[0])+9,Math.min(a[1],b[1])-9]};
+ let ar=0,cy=0;P.forEach((a,i)=>{const b=P[(i+1)%n],k=a[0]*b[1]-b[0]*a[1];ar+=k;cy+=(a[1]+b[1])*k});cy/=3*ar;let best=null;
+ for(let s=y0+6;s<y1-lh;s+=3){const out=[];let [a,b]=row(s);if(b-a<title.w)continue;out.push({t:1,x:(a+b)/2,y:s+lh*.74});let i=0,y=s+lh+2;while(i<items.length&&y+lh<y1-5){[a,b]=row(y);const line=[];let w=0;while(i<items.length&&w+items[i].w+(line.length?gap:0)<=b-a){w+=items[i].w+(line.length?gap:0);line.push(items[i++])}let x=(a+b-w)/2;line.forEach(o=>{out.push({o,x,y:y+lh*.74});x+=o.w+gap});y+=lh}
+  if(i<items.length)continue;const off=Math.abs((s+y)/2-cy);if(!best||off<best.off)best={off,out}}return best&&best.out};
+const paint=(el,W)=>{groups();const big=W>=960,T=.25,TW=big?Math.min(W-60,1130):W,x0=(W-TW)/2,HT=big?TW*.655:W*.8,top=big?34:26,V={S:[x0+TW/2,top],B:[x0,top+HT],C:[x0+TW,top+HT]};
+ const p=(s,b,c)=>[V.S[0]*s+V.B[0]*b+V.C[0]*c,V.S[1]*s+V.B[1]*b+V.C[1]*c],t=T,PZ={S:[p(1,0,0),p(1-t,0,t),p(1-2*t,t,t),p(1-t,t,0)],B:[p(0,1,0),p(t,1-t,0),p(t,1-2*t,t),p(0,1-t,t)],C:[p(0,0,1),p(0,t,1-t),p(t,t,1-2*t),p(t,0,1-t)],SB:[p(1-t,t,0),p(1-2*t,t,t),p(t,1-2*t,t),p(t,1-t,0)],SC:[p(1-t,0,t),p(1-2*t,t,t),p(t,t,1-2*t),p(t,0,1-t)],BC:[p(0,1-t,t),p(t,1-2*t,t),p(t,t,1-2*t),p(0,t,1-t)],SBC:[p(1-2*t,t,t),p(t,1-2*t,t),p(t,t,1-2*t)]};
+ let g='';ZS.forEach(z=>g+=`<path class="zone${inZ(z).length?'':' none'}" data-k="x:${z}" d="M${PZ[z].map(q=>q.map(v=>v.toFixed(1)).join(' ')).join('L')}Z"/>`);
+ const item=s=>({s,w:15+wide(s.short)}),put=(z,o)=>{const n=inZ(z).length;return o.t?`<text class="b" data-k="x:${z}" x="${o.x.toFixed(1)}" y="${o.y.toFixed(1)}" text-anchor="middle" style="font-size:13px">${z.length===1?n+(n===1?' scheme':' schemes'):`${NAME[z]}, ${n}`}</text>`:o.o.s.year>Y?'':dot(o.o.s,o.x+5,o.y-4,5)+`<text data-k="s:${o.o.s.id}" x="${(o.x+14).toFixed(1)}" y="${o.y.toFixed(1)}">${esc(o.o.s.short)}</text>`};
+ ZS.forEach(z=>{const P=PZ[z],cx=P.reduce((a,q)=>a+q[0],0)/P.length,cy=P.reduce((a,q)=>a+q[1],0)/P.length;
+  if(big){const it=inZ(z,1).map(item),ti={w:wide(NAME[z]+', 25','600 13px')};let f=null;for(const [lh,gp] of [[20,14],[18,12],[17,10],[16,8],[15,6]]){f=flow(P,ti,it,lh,gp);if(f)break}if(f)f.forEach(o=>g+=put(z,o))}
+  else{const n=inZ(z).length;g+=`<text class="big" data-k="x:${z}" x="${cx.toFixed(1)}" y="${(cy+7).toFixed(1)}" text-anchor="middle" style="font-size:${W<500?22:28}px">${n}</text>`}});
+ const c=(k,x,y,a)=>`<text class="big halo" data-k="x:${k}" x="${x}" y="${y}" text-anchor="${a}" style="font-size:${big?22:17}px">${NAME[k]}</text>`;
+ g+=c('S',V.S[0],top-10,'middle')+c('B',V.B[0],V.B[1]+(big?28:22),'start')+c('C',V.C[0],V.C[1]+(big?28:22),'end');
+ if(big&&own){const it=inZ('ISO',1),cw=118,bx=0,by=top;g+=`<rect class="zone" data-k="x:ISO" x="${bx+.5}" y="${by}" width="${2*cw+18}" height="${it.length/2*20+58}" rx="4"/><text class="b" data-k="x:ISO" x="${bx+14}" y="${by+24}" style="font-size:13px">Standard setters, ${inZ('ISO').length}</text>`;it.forEach((s,i)=>{if(s.year>Y)return;const h=Math.ceil(it.length/2),x=bx+14+(i>=h?cw:0),y=by+48+(i%h)*20;g+=dot(s,x+5,y-4,5)+`<text data-k="s:${s.id}" x="${x+14}" y="${y}">${esc(s.short)}</text>`})}
+ draw(el,W,top+HT+(big?40:30),g,'Governance triangle of state, business and civil society with '+S.length+' schemes in seven zones');
+ $('trisets').innerHTML=big?'':[...ZS,...(own?['ISO']:[])].map(z=>`<div><h3 data-k="x:${z}">${z==='ISO'?'Standard setters':NAME[z]} <span>${inZ(z).length||'none'}</span></h3><div class="chips">${inZ(z).map(chip).join('')}</div></div>`).join('');$('trisets').style.marginTop=big?0:'22px';$('yrv').textContent=Y};
+const redo=fit('trifig',paint);let clock=0;const halt=()=>{clearInterval(clock);clock=0;$('play').textContent='Play'};
+rng.addEventListener('input',()=>{halt();Y=+rng.value;redo()});box.addEventListener('change',()=>{own=box.checked;redo()});
+$('play').addEventListener('click',()=>{if(clock)return halt();if(Y>=+rng.max)Y=+rng.min-1;$('play').textContent='Pause';clock=setInterval(()=>{Y++;rng.value=Y;redo();if(Y>=+rng.max)halt()},220)})}
+
+/* 3. adoption */
+{const U=MU.use,BY={};U.forEach(u=>BY[u.id]=u);const GR=[...new Set(U.map(u=>u.g))].map(g=>[g,U.filter(u=>u.g===g).sort((a,b)=>b.n-a.n)]),none=S.filter(s=>!BY[s.id]).sort((a,b)=>a.short.localeCompare(b.short));
+const topn=U.filter(u=>u.n>=1e5),blank=topn.filter(u=>'NX'.includes(SC[u.id].materiality)).length;
+$('usesay').textContent=`ISO 14001 and ISO 20121 come from the same issuer, yet one count is over 4,000 times the other. ${Word(topn.length)} schemes pass 100,000, and ${blank===topn.length?'none of them states a':word(blank)+' of them state no'} materiality basis. No public count was found for the other ${none.length}, which are mostly guidance, laws and concepts that users do not register for.`;
+$('noh').textContent=`${none.length} schemes without a public count`;$('nouse').innerHTML=none.map(chip).join('');
+const say=u=>`${u.q?u.q+' ':''}${num(u.n)}`,KIND={current:'Current number',estimate:'Estimate','running total':'Running total'};
+HOV.EXTRA.use=id=>{const u=BY[id];return u?`<h4>${KIND[u.k]}</h4><p><b style="font-weight:600">${esc(say(u))}</b> ${esc(u.unit)} (${esc(u.at)})</p>${u.note?`<p>${esc(u.note)}</p>`:''}<p>Source: <a href="${esc(u.u)}" target="_blank" rel="noopener">${esc(u.s)}</a></p>`:'<h4>Adoption</h4><p>No public count was found.</p>'};
+GR.forEach(([g,us])=>{HOV.XG.use['x:'+g]=us.map(u=>u.id);HOV.LBL.use['x:'+g]=g});
+fit('usefig',(el,W)=>{const ph=W<760,L=ph?112:172,Rm=ph?14:40,R=ph?28:27,hd=ph?46:50,X=n=>L+(Math.log10(n)-2)/4*(W-L-Rm);let y=26,g='',body='';
+ const ticks=[[100,'100'],[1e3,'1,000'],[1e4,'10,000'],[1e5,'100,000'],[1e6,'1 million']];
+ GR.forEach(([h,us])=>{body+=`<text class="b halo" data-k="x:${h}" x="0" y="${y+26}" style="font-size:14px">${esc(h)}</text>`;y+=hd-8;us.forEach(u=>{const s=SC[u.id],c=y+R/2,x=X(u.n),r=ph?6:7,t=say(u),ut=ph?'':' '+u.unit,w=wide(t,'600 13px')+(ph?0:wide(ut,'13px')),left=x+r+8+w>W-Rm;
+  body+=`<rect data-k="s:${u.id}" x="0" y="${y}" width="${W}" height="${R}" fill="transparent"/><line x1="${L}" x2="${W-Rm}" y1="${c}" y2="${c}" stroke="var(--rule)"/><text data-k="s:${u.id}" x="0" y="${c+4.5}" style="font-size:${ph?13:14}px">${esc(s.short)}</text>`;
+  body+=u.k==='running total'?`<path data-k="s:${u.id}" d="M${x} ${c-r-1.5}L${x+r+1.5} ${c}L${x} ${c+r+1.5}L${x-r-1.5} ${c}Z" fill="${col(s.materiality)}" stroke="var(--ink)" stroke-width="1.2"/>`:`<circle data-k="s:${u.id}" cx="${x}" cy="${c}" r="${r}" fill="${col(s.materiality)}" stroke="var(--ink)" stroke-width="1.2"/>`;
+  body+=`<text class="halo" data-k="s:${u.id}" x="${left?x-r-8:x+r+8}" y="${c+4.5}" text-anchor="${left?'end':'start'}" style="font-size:13px"><tspan class="b">${esc(t)}</tspan>${ut?`<tspan class="mut">${esc(ut)}</tspan>`:''}</text>`;y+=R})});
+ ticks.forEach(([n,t],i)=>g+=`<line x1="${X(n)}" x2="${X(n)}" y1="22" y2="${y+4}" stroke="var(--rule)"/><text class="mut" x="${X(n)}" y="14" text-anchor="${i===4?'end':'middle'}">${ph?['100','1k','10k','100k','1m'][i]:t}</text>`);
+ draw(el,W,y+10,g+body,'Dot plot of adoption figures for '+U.length+' schemes on a scale where each gridline is ten times the last')})}
+
+/* 4. map of issuers */
+{const I=MU.iss,PL=MU.places,M=MU.map,cn=[...new Set(S.map(s=>I[s.id].k))].map(k=>[k,S.filter(s=>I[s.id].k===k)]).sort((a,b)=>b[1].length-a[1].length||a[0].localeCompare(b[0])),US='United States',eu=S.filter(s=>I[s.id].k!==US),city=c=>S.filter(s=>I[s.id].c===c).length,top3=cn.slice(0,3);
+$('mapsay').textContent=`${and(top3.map(c=>'the '+c[0]).map(t=>t.replace('the Switz','Switz')))} hold ${top3.reduce((n,c)=>n+c[1].length,0)} of the ${S.length}, and London and Geneva alone hold ${city('London')+city('Geneva')}. The list itself leans Western. It leaves out schemes such as India's BRSR, Japan's Eco Mark and the RSPO, which is run from Kuala Lumpur. The locations of ${S.filter(s=>I[s.id].check).length} issuers are still to be checked.`.replace(/^the/,'The');
+cn.forEach(([k,ss])=>{HOV.XG.map['x:'+k]=ss.map(s=>s.id);HOV.LBL.map['x:'+k]=k});HOV.XG.map['x:Europe']=eu.map(s=>s.id);HOV.LBL.map['x:Europe']='Eight European countries';
+HOV.REL.map=id=>S.filter(s=>I[s.id].i===I[id].i).map(s=>'s:'+s.id);
+HOV.EXTRA.map=id=>{const o=I[id],n=S.filter(s=>I[s.id].i===o.i).length;return`<h4>Issued from</h4><p>${esc(o.i)}, ${esc(o.c)}, ${esc(o.k)}${o.check?' (to be checked)':''}</p>${o.note?`<p>${esc(o.note)}</p>`:''}${n>1?`<p>${n} of the ${S.length} schemes come from this issuer.</p>`:''}`};
+[['mapsets',cn.slice(0,4)],['mapsets2',cn.slice(4)]].forEach(([at,part])=>$(at).innerHTML=part.map(([k,ss])=>`<div><h3 data-k="x:${k}">${k} <span>${ss.length}</span></h3><div class="chips">${ss.slice().sort(byBasis).map(chip).join('')}</div></div>`).join(''));
+const hex=(n,d)=>{const p=[];for(let j=-8;j<=8;j++)for(let i=-8;i<=8;i++)p.push([(i+(j&1)/2)*d,j*d*.866]);p.sort((a,b)=>Math.hypot(a[0]-.1,a[1]-.2)-Math.hypot(b[0]-.1,b[1]-.2));const q=p.slice(0,n),mx=q.reduce((a,v)=>a+v[0],0)/n,my=q.reduce((a,v)=>a+v[1],0)/n;return q.map(v=>[v[0]-mx,v[1]-my]).sort((a,b)=>a[0]-b[0]||a[1]-b[1])};
+const clump=(ss,x,y,r)=>{const h=hex(ss.length,2*r+2);return ss.slice().sort(byBasis).map((s,i)=>dot(s,x+h[i][0],y+h[i][1],r)).join('')},rad=(n,r)=>Math.max(...hex(n,2*r+2).map(v=>Math.hypot(...v)))+r;
+fit('worldfig',(el,W)=>{const m=M.world,k=W/m.w,r=W<500?3:4.2,us=cn.find(c=>c[0]===US)[1],[ux,uy]=m.usa.map(v=>v*k),[ex,ey]=[0,1].map(i=>eu.reduce((a,s)=>a+PL[I[s.id].c].w[i],0)/eu.length*k),ur=rad(us.length,r),er=rad(eu.length,r);
+ const lab=(key,x,y,n,t,a)=>`<text class="halo" data-k="x:${key}" x="${x}" y="${y}" text-anchor="${a}" style="font-size:${W<500?12:14}px"><tspan class="b">${n}</tspan> ${t}</text>`;
+ draw(el,W,m.h*k,`<path class="land" d="${m.land}" transform="scale(${k})"/>`+clump(us,ux,uy,r)+clump(eu,ex,ey,r)+lab(US,ux,uy-ur-8,us.length,W<500?'in the US':'in the United States','middle')+lab('Europe',ex+er+8,ey+4,eu.length,'in Europe','start'),'World map with '+us.length+' schemes issued from the United States and '+eu.length+' from Europe')});
+fit('eurofig',(el,W)=>{const m=M.europe,k=W/m.w,r=W<450?6:7.4,cl=cn.filter(c=>c[0]!==US).map(([n,ss])=>{const R=rad(ss.length,r)+3,x=m.at[n][0]*k,y=Math.max(m.at[n][1]*k,R+24);return{n,ss,x,y,ox:x,oy:y,r:R}});
+ for(let i=0;i<300;i++){cl.forEach(a=>{a.x+=(a.ox-a.x)*.03;a.y+=(a.oy-a.y)*.03});for(const a of cl)for(const b of cl){if(a===b)continue;const dx=b.x-a.x,dy=b.y-a.y,d=Math.hypot(dx,dy)||1,o=a.r+b.r+16-d;if(o>0){const f=o/d/2*.5;a.x-=dx*f;a.y-=dy*f;b.x+=dx*f;b.y+=dy*f}}}
+ let g=`<g transform="scale(${k})">`+Object.entries(m.countries).map(([n,d])=>{const h=cl.some(c=>c.n===n);return`<path class="land${h?' here':''}"${h?` data-k="x:${n}"`:''} d="${d}" style="stroke-width:${1/k}px"/>`}).join('')+'</g>';
+ cl.forEach(c=>{if(Math.hypot(c.x-c.ox,c.y-c.oy)>c.r)g+=`<line x1="${c.x}" y1="${c.y}" x2="${c.ox}" y2="${c.oy}" stroke="var(--mut)"/>`;g+=clump(c.ss,c.x,c.y,r)+`<text class="halo" data-k="x:${c.n}" x="${c.x.toFixed(1)}" y="${(c.y-c.r-5).toFixed(1)}" text-anchor="middle" style="font-size:${W<450?12:13}px">${c.n} <tspan class="b">${c.ss.length}</tspan></text>`});
+ draw(el,W,m.h*k,g,'Map of Europe with schemes grouped by the country of their issuer')})}
+}
+</script>
+</body></html>

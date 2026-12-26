@@ -1,0 +1,14 @@
+id,scheme,name,wheel_name,year,ended,materiality,note
+g1,g21,GRI G1,,2000,yes,,
+g2,g21,GRI G2,,2002,yes,,
+g3,g21,GRI G3,,2006,yes,,
+g31,g21,GRI G3.1,,2011,yes,,
+g4,g21,GRI G4,,2013,yes,,
+g16,g21,GRI Standards 2016,GRI Standards,2016,yes,,
+g21v,g21,GRI 2021,,2021,,,
+cdp0,cdp,CDP to 2023,,2000,yes,F,
+cdpv,cdp,CDP 2024,,2024,,,The 2024 questionnaire added environmental impacts and dependencies to risks and opportunities.
+i96,i26,ISO 14001:1996,,1996,yes,,
+i04,i26,ISO 14001:2004,,2004,yes,,
+i15,i26,ISO 14001:2015,,2015,yes,,
+i26v,i26,ISO 14001:2026,,2026,,,

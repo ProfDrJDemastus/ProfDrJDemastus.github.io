@@ -1,0 +1,78 @@
+id,name,short,wheel_name,symbol,year,ended,status,superfamily,family,function,materiality,issuer,legal,assurance,unit,sector,breadth,pillars,audience
+g21,GRI Standards,GRI,,Gr,2000,,Active,Disclosure,GRI line,Reporting standard,I,Independent standard setter,Voluntary,Self-declaration,Organization,Cross-sector,Multi-issue,ESG,Stakeholders
+cdsb,CDSB Framework,CDSB,,Cs,2010,2022,Absorbed into ISSB 2022,Disclosure,ISSB line,Reporting framework,F,Multi-stakeholder,Voluntary,Self-declaration,Organization,Cross-sector,Multi-issue,E,Investors
+iirc,Integrated Reporting Framework,IIRC,Integrated Reporting,Ir,2013,2022,Absorbed into ISSB 2022,Disclosure,ISSB line,Reporting framework,F,Multi-stakeholder,Voluntary,Self-declaration,Organization,Cross-sector,Multi-issue,ESG,Investors
+tcfd,TCFD,TCFD,,Tc,2017,2023,Disbanded 2023,Disclosure,ISSB line,Reporting framework,F,Intergovernmental,Referenced in law,Self-declaration,Organization,Cross-sector,Single-issue,E,Investors
+sasb,SASB Standards,SASB,,Sa,2018,2022,Absorbed into ISSB 2022,Disclosure,ISSB line,Reporting standard,F,Independent standard setter,Voluntary,Self-declaration,Organization,Cross-sector,Multi-issue,ESG,Investors
+issb,IFRS S1 and S2,ISSB,,Ib,2023,,Active,Disclosure,ISSB line,Reporting standard,F,Independent standard setter,Referenced in law,Self-declaration,Organization,Cross-sector,Multi-issue,ESG,Investors
+tpt,TPT Framework,TPT,,Tp,2023,2024,Moved to IFRS Foundation 2024,Disclosure,ISSB line,Reporting framework,F,Government,Voluntary,Self-declaration,Organization,Cross-sector,Single-issue,E,Investors
+nfrd,NFRD,NFRD,,Nf,2014,2022,Superseded by CSRD,Disclosure,EU line,Regulation,D,Regulator,Mandatory,Self-declaration,Organization,Cross-sector,Multi-issue,ESG,Stakeholders
+sfdr,SFDR,SFDR,,Sf,2019,,Active,Disclosure,EU line,Regulation,D,Regulator,Mandatory,Self-declaration,Portfolio,Finance,Multi-issue,ESG,Investors
+tax,EU Taxonomy,EU Taxonomy,,Eu,2020,,Active,Disclosure,EU line,Taxonomy,T,Regulator,Mandatory,Self-declaration,Organization,Cross-sector,Multi-issue,E,Investors
+csrd,CSRD,CSRD,,Cr,2022,,Active,Disclosure,EU line,Regulation,D,Regulator,Mandatory,Third party,Organization,Cross-sector,Multi-issue,ESG,Stakeholders
+esrs,ESRS,ESRS,,Es,2023,,Active,Disclosure,EU line,Reporting standard,D,Regulator,Mandatory,Third party,Organization,Cross-sector,Multi-issue,ESG,Stakeholders
+cdp,CDP,CDP,,Cp,2000,,Active,Disclosure,Investor and nature,Rating,D,NGO,Voluntary,Second party,Organization,Cross-sector,Multi-issue,E,Investors
+tnfd,TNFD,TNFD,,Tn,2023,,Active,Disclosure,Investor and nature,Reporting framework,D,Multi-stakeholder,Voluntary,Self-declaration,Organization,Cross-sector,Single-issue,E,Investors
+csa,S&P Global CSA,S&P CSA,,Sp,1999,,Active,Disclosure,Ratings,Rating,D,Company,Voluntary,Second party,Organization,Cross-sector,Multi-issue,ESG,Investors
+ecov,EcoVadis,EcoVadis,,Ec,2007,,Active,Disclosure,Ratings,Rating,N,Company,Voluntary,Second party,Organization,Cross-sector,Multi-issue,ESG,Buyers
+sust,Sustainalytics ESG Risk Ratings,Sustainalytics,Sustainalytics,Su,2008,,Active,Disclosure,Ratings,Rating,F,Company,Voluntary,Second party,Organization,Cross-sector,Multi-issue,ESG,Investors
+msci,MSCI ESG Ratings,MSCI ESG,,Ms,2010,,Active,Disclosure,Ratings,Rating,F,Company,Voluntary,Second party,Organization,Cross-sector,Multi-issue,ESG,Investors
+ghgp,GHG Protocol,GHG Protocol,,Gh,2001,,Active,Measurement,Carbon accounting,Accounting protocol,X,Multi-stakeholder,Referenced in law,Self-declaration,Organization,Cross-sector,Single-issue,E,Management
+i14064,ISO 14064,ISO 14064,,I1,2006,,Active,Measurement,Carbon accounting,Accounting protocol,X,Independent standard setter,Voluntary,Third party,Organization,Cross-sector,Single-issue,E,Management
+pas2050,PAS 2050,PAS 2050,,Pa,2008,,Active,Measurement,Carbon accounting,Accounting protocol,X,Independent standard setter,Voluntary,Self-declaration,Product,Cross-sector,Single-issue,E,Management
+pas2060,PAS 2060,PAS 2060,,Ps,2010,2025,Superseded by ISO 14068-1,Measurement,Carbon accounting,Claims standard,X,Independent standard setter,Voluntary,Third party,Organization,Cross-sector,Single-issue,E,Stakeholders
+i14067,ISO 14067,ISO 14067,,I4,2013,,Active,Measurement,Carbon accounting,Accounting protocol,X,Independent standard setter,Voluntary,Self-declaration,Product,Cross-sector,Single-issue,E,Management
+pcaf,PCAF Standard,PCAF,PCAF,Pf,2015,,Active,Measurement,Carbon accounting,Accounting protocol,X,Industry association,Voluntary,Self-declaration,Portfolio,Finance,Single-issue,E,Investors
+i14068,ISO 14068-1,ISO 14068-1,,I0,2023,,Active,Measurement,Carbon accounting,Claims standard,X,Independent standard setter,Voluntary,Third party,Organization,Cross-sector,Single-issue,E,Stakeholders
+lca,ISO 14040 and 14044,ISO 14040/44,,Is,1997,,Active,Measurement,Impact accounting,Accounting protocol,X,Independent standard setter,Voluntary,Self-declaration,Product,Cross-sector,Multi-issue,E,Management
+ncp,Natural Capital Protocol,Nat. Cap. Protocol,,Na,2016,,Active,Measurement,Impact accounting,Accounting protocol,D,Multi-stakeholder,Voluntary,Self-declaration,Organization,Cross-sector,Single-issue,E,Management
+aa1000,AA1000,AA1000,,Aa,1999,,Active,Measurement,Assurance,Assurance standard,X,NGO,Voluntary,Third party,Organization,Cross-sector,Multi-issue,ESG,Stakeholders
+isae3000,ISAE 3000,ISAE 3000,,Ia,2003,,Active,Measurement,Assurance,Assurance standard,X,Independent standard setter,Referenced in law,Third party,Organization,Cross-sector,Multi-issue,ESG,Investors
+isae3410,ISAE 3410,ISAE 3410,,Ie,2012,2026,Superseded by ISSA 5000,Measurement,Assurance,Assurance standard,X,Independent standard setter,Voluntary,Third party,Organization,Cross-sector,Single-issue,E,Investors
+issa5000,ISSA 5000,ISSA 5000,,I5,2024,,Active,Measurement,Assurance,Assurance standard,X,Independent standard setter,Referenced in law,Third party,Organization,Cross-sector,Multi-issue,ESG,Investors
+bs,BS 7750,BS 7750,,Bs,1992,1996,Superseded by ISO 14001,Conformity,Management systems,Management system,X,Independent standard setter,Voluntary,Accredited third party,Organization,Cross-sector,Multi-issue,E,Management
+emas,EMAS,EMAS,,Em,1993,,Active,Conformity,Management systems,Management system,X,Regulator,Voluntary,Accredited third party,Site,Cross-sector,Multi-issue,E,Stakeholders
+i26,ISO 14001,ISO 14001,,Io,1996,,Active,Conformity,Management systems,Management system,X,Independent standard setter,Voluntary,Accredited third party,Organization,Cross-sector,Multi-issue,E,Management
+i50001,ISO 50001,ISO 50001,,Ic,2011,,Active,Conformity,Management systems,Management system,X,Independent standard setter,Voluntary,Accredited third party,Organization,Cross-sector,Single-issue,E,Management
+i20121,ISO 20121,ISO 20121,,I2,2012,,Active,Conformity,Management systems,Management system,X,Independent standard setter,Voluntary,Accredited third party,Organization,Events,Multi-issue,ESG,Management
+i45001,ISO 45001,ISO 45001,,Id,2018,,Active,Conformity,Management systems,Management system,X,Independent standard setter,Voluntary,Accredited third party,Organization,Cross-sector,Single-issue,S,Management
+angel,Blue Angel,Blue Angel,,Bl,1978,,Active,Conformity,Ecolabels,Certification,X,Government,Voluntary,Third party,Product,Cross-sector,Multi-issue,E,Consumers
+swan,Nordic Swan,Nordic Swan,,No,1989,,Active,Conformity,Ecolabels,Certification,X,Intergovernmental,Voluntary,Third party,Product,Cross-sector,Multi-issue,E,Consumers
+euel,EU Ecolabel,EU Ecolabel,,Ee,1992,,Active,Conformity,Ecolabels,Certification,X,Regulator,Voluntary,Third party,Product,Cross-sector,Multi-issue,E,Consumers
+gk,Green Key,Green Key,,Gk,1994,,Active,Conformity,Ecolabels,Certification,X,NGO,Voluntary,Third party,Site,Hospitality,Multi-issue,E,Consumers
+i14020,ISO 14020 series,ISO 14020,,If,1998,,Active,Conformity,Ecolabels,Guidance,N,Independent standard setter,Voluntary,Self-declaration,Product,Cross-sector,Multi-issue,E,Consumers
+c2c,Cradle to Cradle Certified,Cradle to Cradle,Cradle to Cradle,Ca,2005,,Active,Conformity,Ecolabels,Certification,X,NGO,Voluntary,Third party,Product,Cross-sector,Multi-issue,ESG,Buyers
+fair,Fairtrade,Fairtrade,,Fa,1988,,Active,Conformity,Commodity certification,Certification,X,NGO,Voluntary,Third party,Product,Agriculture,Multi-issue,ESG,Consumers
+ra,Rainforest Alliance,Rainforest Alliance,,Ra,1992,,Active,Conformity,Commodity certification,Certification,X,NGO,Voluntary,Third party,Site,Agriculture,Multi-issue,ESG,Consumers
+fsc,FSC,FSC,,Fs,1993,,Active,Conformity,Commodity certification,Certification,X,Multi-stakeholder,Voluntary,Accredited third party,Site,Forestry,Multi-issue,ESG,Buyers
+msc,MSC,MSC,,Mc,1997,,Active,Conformity,Commodity certification,Certification,X,NGO,Voluntary,Accredited third party,Site,Fisheries,Multi-issue,E,Consumers
+pefc,PEFC,PEFC,,Pe,1999,,Active,Conformity,Commodity certification,Certification,X,Industry association,Voluntary,Accredited third party,Site,Forestry,Multi-issue,ESG,Buyers
+breeam,BREEAM,BREEAM,,Br,1990,,Active,Conformity,Buildings,Certification,X,Company,Voluntary,Third party,Site,Buildings,Multi-issue,ESG,Buyers
+leed,LEED,LEED,,Le,1998,,Active,Conformity,Buildings,Certification,X,NGO,Voluntary,Third party,Site,Buildings,Multi-issue,ESG,Buyers
+well,WELL,WELL,,We,2014,,Active,Conformity,Buildings,Certification,X,Company,Voluntary,Third party,Site,Buildings,Multi-issue,S,Buyers
+bc,B Corp,B Corp,,Bc,2007,,Active,Conformity,Company certification,Certification,X,NGO,Voluntary,Second party,Organization,Cross-sector,Multi-issue,ESG,Consumers
+sbti,SBTi,SBTi,,Sb,2015,,Active,Conformity,Targets,Target-setting,T,NGO,Voluntary,Second party,Organization,Cross-sector,Single-issue,E,Stakeholders
+sbtn,SBTN,SBTN,,St,2023,,Active,Conformity,Targets,Target-setting,T,Multi-stakeholder,Voluntary,Second party,Organization,Cross-sector,Multi-issue,E,Stakeholders
+ungc,UN Global Compact,UNGC,,Gc,2000,,Active,Principles,UN agenda,Principles,N,Intergovernmental,Voluntary,Self-declaration,Organization,Cross-sector,Multi-issue,ESG,Stakeholders
+sdgs,SDGs,SDGs,,Sd,2015,,Active,Principles,UN agenda,Principles,N,Intergovernmental,Voluntary,None,Territory,Cross-sector,Multi-issue,ESG,Stakeholders
+sdgc,SDG Compass,SDG Compass,,Sg,2015,,Active,Principles,UN agenda,Guidance,N,Multi-stakeholder,Voluntary,None,Organization,Cross-sector,Multi-issue,ESG,Management
+oecd,OECD MNE Guidelines,OECD Guidelines,,Oe,1976,,Active,Principles,Due diligence,Principles,I,Intergovernmental,Voluntary,None,Organization,Cross-sector,Multi-issue,ESG,Stakeholders
+ungps,UN Guiding Principles,UNGPs,,Un,2011,,Active,Principles,Due diligence,Principles,I,Intergovernmental,Referenced in law,None,Organization,Cross-sector,Multi-issue,S,Stakeholders
+csddd,CSDDD,CSDDD,,Cd,2024,,Active,Principles,Due diligence,Regulation,I,Regulator,Mandatory,None,Organization,Cross-sector,Multi-issue,ESG,Stakeholders
+bs8900,BS 8900,BS 8900,,B8,2006,,Active,Principles,Guidance standards,Guidance,N,Independent standard setter,Voluntary,None,Organization,Cross-sector,Multi-issue,ESG,Management
+i26000,ISO 26000,ISO 26000,,I6,2010,,Active,Principles,Guidance standards,Guidance,N,Independent standard setter,Voluntary,None,Organization,Cross-sector,Multi-issue,ESG,Management
+i20400,ISO 20400,ISO 20400,,Ig,2017,,Active,Principles,Guidance standards,Guidance,N,Independent standard setter,Voluntary,None,Organization,Cross-sector,Multi-issue,ESG,Management
+gstc,GSTC Criteria,GSTC,,Gs,2008,,Active,Principles,Tourism criteria,Principles,N,Multi-stakeholder,Voluntary,Accredited third party,Site,Hospitality,Multi-issue,ESG,Management
+tns,The Natural Step,Natural Step,,Nt,1989,,Active,Principles,Thresholds and systems,Principles,T,NGO,Voluntary,None,Organization,Cross-sector,Multi-issue,ESG,Management
+natcap,Natural Capitalism,Natural Capitalism,,Nu,1999,,Active,Principles,Thresholds and systems,Principles,N,Academic,Voluntary,None,Organization,Cross-sector,Multi-issue,E,Management
+pb,Planetary Boundaries,Planetary Boundaries,,Pb,2009,,Active,Principles,Thresholds and systems,Principles,T,Academic,Voluntary,None,Territory,Cross-sector,Multi-issue,E,Stakeholders
+dough,Doughnut Economics,Doughnut,,Do,2012,,Active,Principles,Thresholds and systems,Principles,T,NGO,Voluntary,None,Organization,Cross-sector,Multi-issue,ESG,Stakeholders
+pbb,Planetary Boundaries for Business,PB for Business,PB for Business,Pc,2019,,Active,Principles,Thresholds and systems,Guidance,T,Company,Voluntary,None,Organization,Cross-sector,Multi-issue,E,Management
+sdpi,SDPI (UNRISD),SDPI,,Si,2022,,Active,Principles,Thresholds and systems,Guidance,T,Intergovernmental,Voluntary,None,Organization,Cross-sector,Multi-issue,ESG,Stakeholders
+circ,Circular Economy (Ellen MacArthur Foundation),Circular Economy (EMF),Ellen MacArthur Circular Economy,Ce,2012,,Active,Principles,Circularity,Principles,N,NGO,Voluntary,None,Organization,Cross-sector,Single-issue,E,Management
+bs8001,BS 8001,BS 8001,,B0,2017,,Active,Principles,Circularity,Guidance,N,Independent standard setter,Voluntary,None,Organization,Cross-sector,Single-issue,E,Management
+i59000,ISO 59000 series,ISO 59000,,I9,2024,,Active,Principles,Circularity,Guidance,N,Independent standard setter,Voluntary,None,Organization,Cross-sector,Single-issue,E,Management
+re100,RE100,RE100,,Re,2014,,Active,Principles,Climate commitments,Commitment,N,NGO,Voluntary,Self-declaration,Organization,Cross-sector,Single-issue,E,Stakeholders
+gfanz,GFANZ,GFANZ,,Gf,2021,,Active,Principles,Climate commitments,Commitment,N,Industry association,Voluntary,Self-declaration,Portfolio,Finance,Single-issue,E,Investors
+iwa42,IWA 42 net zero guidelines,IWA 42,IWA 42 net zero,Iw,2022,,Active,Principles,Climate commitments,Guidance,N,Independent standard setter,Voluntary,None,Organization,Cross-sector,Single-issue,E,Management
+vcmi,VCMI Claims Code,VCMI,,Vc,2023,,Active,Principles,Climate commitments,Claims standard,X,Multi-stakeholder,Voluntary,Third party,Organization,Cross-sector,Single-issue,E,Stakeholders

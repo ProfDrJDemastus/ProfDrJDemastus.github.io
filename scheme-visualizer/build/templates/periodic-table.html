@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Periodic table of schemes</title>
+<meta name="description" content="A periodic table of __N_SCHEMES__ sustainability schemes such as GRI, ISSB, ESRS, TCFD, ISO 14001 and Planetary Boundaries. Each scheme has one fixed cell: columns are families, the oldest scheme is at the top, and four super-families form the blocks. Users recolor the tiles by materiality, checker, legal force, audience, issuer or decade. A gap finder below crosses two traits and marks which missing combinations are surprising.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Libre+Caslon+Text:wght@400;700&display=swap">
+<style>
+/* VOICE work, a research reference tool
+   IDEA the printed periodic table wall chart: every scheme has one fixed address, only the color changes
+   PICTURE four blocks of family columns, stepped like the chemical table; below it a cross-table that names its surprising gaps
+   COLOUR white ground, ink, deep teal lead; tile fills from the chosen trait
+   TYPE Libre Caslon Text titles and symbols, Inter for labels
+   LAYOUT title, color buttons, full-width chart; then the gap finder. Chart breaks into two rows on laptops, four on phones */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0d1416);--ink:light-dark(#14161a,#e6ecee);--mut:light-dark(#5a6068,#9aa5aa);--rule:light-dark(#d9dde0,#26343a);--tint:light-dark(#f2f6f6,#13201f);--acc:light-dark(#0b5d63,#5fbcc2)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Inter,system-ui,sans-serif;overflow-x:clip}
+h1{font:400 clamp(30px,4.6vw,44px)/1.06 "Libre Caslon Text",Georgia,serif;letter-spacing:-.02em;margin:0;text-wrap:balance}
+.band{padding:clamp(22px,3.5vw,44px) max(2vw,16px)}.wrap{max-width:1640px;margin:0 auto}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+
+h2{font:400 clamp(24px,3vw,32px)/1.12 "Libre Caslon Text",Georgia,serif;letter-spacing:-.015em;margin:0;text-wrap:balance}
+.lead{margin:10px 0 0;color:var(--mut);max-width:76ch}
+button,select{font:15px Inter,sans-serif;min-height:42px;border:1px solid var(--rule);border-radius:6px;background:var(--bg);color:var(--ink);padding:0 12px}
+.pills{display:flex;flex-wrap:wrap;gap:8px;align-items:center}.pills>span{font-size:14px;color:var(--mut);margin-right:2px}
+.pills button{border-color:var(--acc);color:var(--acc);cursor:pointer}.pills button[aria-pressed=true]{background:var(--acc);color:var(--bg)}
+button:focus-visible,select:focus-visible,[data-k]:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+.key{display:flex;flex-wrap:wrap;gap:8px 18px;margin:14px 0 4px;font-size:14px}.key span{display:inline-flex;gap:7px;align-items:center;white-space:nowrap;cursor:default}.key i{width:14px;height:14px;border-radius:3px;flex:none;border:2px solid transparent}
+.say{font-size:15px;margin:8px 0 0;max-width:90ch}
+.cq{container-type:inline-size;margin-top:18px}
+.wall{--g:4px;--t:calc((100cqw - 24.5px)/7);display:flex;flex-wrap:wrap;gap:26px 16px;align-items:flex-end}
+@container (min-width:780px){.wall{--t:calc((100cqw - 61px)/13)}}
+@container (min-width:1290px){.wall{--t:calc((100cqw - 117px)/21);flex-wrap:nowrap}}
+.blk .cols{display:flex;gap:var(--g);align-items:flex-end}
+.blk .nm{border-top:2px solid var(--ink);margin-top:8px;padding-top:6px;text-align:center;font:400 17px "Libre Caslon Text",Georgia,serif}
+.col{width:var(--t);display:flex;flex-direction:column;gap:var(--g)}
+.col .fh{font-weight:600;font-size:clamp(9px,calc(var(--t)*.152),13px);line-height:1.15;text-align:center;padding-bottom:3px;margin:0 -3px}
+.tile{width:var(--t);height:calc(var(--t)*1.1);border-radius:5px;border:2px solid;padding:0;position:relative;text-align:left;cursor:pointer;min-height:0;font-family:Inter,sans-serif;overflow:hidden}
+.tile .yr{position:absolute;top:5%;right:7%;font-size:clamp(9px,calc(var(--t)*.15),13px);font-variant-numeric:tabular-nums;line-height:1.1}
+.tile .sy{position:absolute;top:24%;left:8%;font:700 calc(var(--t)*.34)/1 "Libre Caslon Text",Georgia,serif}
+.tile .sn{position:absolute;bottom:5%;left:8%;right:2%;font-size:clamp(9px,calc(var(--t)*.148),12.5px);line-height:1.06}
+@container (max-width:440px){.tile .sn{display:none}.tile .sy{top:38%}.col .fh{font-size:9px;margin:0 -2px}}
+.gap{border-top:1px solid var(--rule)}
+.ax{display:flex;flex-wrap:wrap;gap:10px 16px;margin-top:14px;align-items:end}.ax label{display:block;font-size:13px;color:var(--mut);margin-bottom:4px}
+.scroll{overflow-x:auto;margin-top:16px}
+table{border-collapse:separate;border-spacing:5px;width:100%}
+th{font-size:14px;font-weight:600;text-align:left;vertical-align:bottom;padding:4px 6px}th small{display:block;font-weight:400;color:var(--mut);font-size:13px}
+tbody th{vertical-align:top;width:150px;min-width:104px;padding-top:9px}
+td{vertical-align:top;border-radius:6px;padding:7px;min-width:128px;font-size:13px}
+td.full{background:var(--tint)}
+td.sur{border:2px solid light-dark(#b3261e,#f28b82);color:light-dark(#b3261e,#f28b82)}td.sur b{display:block}
+td.few{border:1px dashed var(--rule)}
+td.no{color:var(--mut);background:repeating-linear-gradient(135deg,transparent 0 6px,var(--rule) 6px 7px)}td.no span{background:var(--bg);padding:1px 4px;border-radius:3px}
+.chips{display:flex;flex-wrap:wrap;gap:3px 10px}
+.chip{display:inline-flex;gap:5px;align-items:center;font-size:13px;line-height:1.5;white-space:nowrap;cursor:pointer}.chip i{width:9px;height:9px;border-radius:50%;border:2px solid;flex:none}
+.glist{margin:10px 0 0;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:6px 22px;font-size:15px}
+.note{font-size:14px;color:var(--mut);margin:16px 0 0;max-width:100ch}
+</style></head><body>
+<section class="band" style="padding-bottom:26px"><div class="wrap" data-hov="wall">
+<h1>Periodic table of sustainability schemes</h1>
+<p class="lead">Every scheme has one fixed cell. Columns are families, the oldest scheme is at the top, and the four blocks are super-families. Change the color to see which traits run in families. Hover or tap a tile, family or legend entry for details.</p>
+<div class="pills" id="cp" style="margin-top:18px"><span>Color by</span></div>
+<div class="key" id="key"></div>
+<p class="say" id="say" aria-live="polite"></p>
+<div class="cq"><div class="wall" id="wall"></div></div>
+</div></section>
+<section class="band gap"><div class="wrap" data-hov="gap">
+<h2>Gap finder: which combinations are missing</h2>
+<p class="lead">This crosses two traits and asks which empty cells mean something. A gap is marked as surprising when at least two schemes would be expected there if the two traits were unrelated.</p>
+<div class="pills" id="gp" style="margin-top:16px"></div>
+<div class="ax"><div><label for="ga">First trait</label><select id="ga"></select></div><div><label for="gb">Second trait</label><select id="gb"></select></div></div>
+<p class="say" id="gsay" aria-live="polite"></p><ul class="glist" id="glist"></ul>
+<div class="scroll"><table id="gt"></table></div>
+<p class="note">Small samples: an expected count of 2 still comes up empty by chance about one time in seven, so treat a surprising gap as a question to check, not a result. Pairings are offered only when they show at least one surprising gap. Sector, legal force, unit of analysis and issue breadth are not offered, because one value covers more than two thirds of the schemes.</p>
+<p class="note">Hollow tiles are schemes that were absorbed, superseded or disbanded. GRI, ISO 14001 and CDP are counted once each, with the coding of their current version. When decades are compared, CDP takes the financial basis it had until 2023. "Not applicable" is assigned by function: certifications, accounting protocols, management systems, assurance standards and claims standards that state no materiality basis. All coding is provisional and from desk knowledge.</p>
+</div></section>
+<script>
+{
+__HOVER__
+const DATA=__DATA__;
+const NA=new Set(['Certification','Accounting protocol','Management system','Assurance standard','Claims standard']);
+const GRP={'Government':'State','Intergovernmental':'State','Regulator':'State','Independent standard setter':'Standard setter','Multi-stakeholder':'Multi-stakeholder','NGO':'Civil society','Academic':'Civil society','Company':'Business','Industry association':'Business'};
+const S=DATA.schemes.map(x=>{const s=Object.assign({},x);s.issuerGroup=GRP[s.issuer];s.checker=/hird party/.test(s.assurance)?'Independent third party':s.assurance==='None'?'No one':s.assurance;if(s.materiality==='N'&&NA.has(s.function))s.materiality='X';return s});
+HOV.init(S,DATA.parents);
+const kin=id=>DATA.parents.filter(p=>p.includes(id)).map(p=>'s:'+(p[0]===id?p[1]:p[0]));
+HOV.REL.wall=id=>{const f=S.find(s=>s.id===id).family;return S.filter(s=>s.family===f).map(s=>'s:'+s.id).concat(kin(id))};HOV.REL.gap=kin;
+const P=Object.assign(__BASIS_JS__,{N:'#a2a8b1',X:'#dfe3e7'}); // paler grays, so the small print on a tile stays readable
+const F={
+ materiality:{l:'Materiality basis',o:['F','I','D','T','N','X'],n:{F:'Financial',I:'Impact',D:'Double',T:'Threshold-based',N:'Not stated',X:'Not applicable'},c:[P.F,P.I,P.D,P.T,P.N,P.X]},
+ checker:{l:'Who checks it',o:['No one','Self-declaration','Second party','Independent third party'],c:[P.X,P.N,P.I,P.F]},
+ legal:{l:'Legal force',o:['Voluntary','Referenced in law','Mandatory'],c:[P.X,P.I,P.F]},
+ audience:{l:'Audience',o:['Investors','Stakeholders','Management','Buyers','Consumers'],c:[P.F,P.D,P.N,P.I,P.T]},
+ issuerGroup:{l:'Issuer',o:['State','Standard setter','Multi-stakeholder','Civil society','Business'],c:['#6fa8dc',P.F,P.D,P.T,P.I]},
+ decade:{l:'Decade',o:['1970s','1980s','1990s','2000s','2010s','2020s'],c:['#dbe9ea','#b3d1d3','#7fb0b4','#46888d','#0b5d63','#06343a']},
+ function:{l:'Primary function',o:['Principles','Guidance','Commitment','Reporting framework','Reporting standard','Regulation','Taxonomy','Rating','Accounting protocol','Claims standard','Assurance standard','Target-setting','Management system','Certification']}};
+const CB=['materiality','checker','legal','audience','issuerGroup'],AX=['materiality','function','checker','audience','issuerGroup','decade'];
+const PRE=[['Who checks each basis','materiality','checker'],['Who each basis speaks to','materiality','audience'],['Who checks what','function','checker'],['Who makes what','function','issuerGroup'],['Who writes for whom','audience','issuerGroup'],['What stopped arriving','function','decade']];
+const $=i=>document.getElementById(i),esc=HOV.esc,nm=(f,v)=>F[f].n?F[f].n[v]:v,cnt=(A,f,v)=>A.filter(s=>s[f]===v).length;
+const col=(f,s)=>F[f].c[F[f].o.indexOf(s[f])];
+const lum=h=>{const c=[1,3,5].map(i=>parseInt(h.slice(i,i+2),16)/255).map(v=>v<=.03928?v/12.92:((v+.055)/1.055)**2.4);return .2126*c[0]+.7152*c[1]+.0722*c[2]};
+const on=h=>(lum(h)+.05)/.0583>1.05/(lum(h)+.05)?'#14161a':'#ffffff';
+const SHY={'Circular Economy (EMF)':'Ellen MacArthur','Sustainalytics':'Sustain\u00adalytics','ISO 14068-1':'ISO 14068\u20111'};const HY=f=>f.replace('commitments','commit\u00adments').replace('Management','Manage\u00adment').replace('ertification','ertifi\u00adcation');
+/* pairings: which cells are impossible by definition, and which empties are surprising */
+const ruled=(a,x,b,y)=>{const v={[a]:x,[b]:y};return ((v.function==='Certification'||v.function==='Assurance standard')&&(v.checker==='No one'||v.checker==='Self-declaration'))||(v.function==='Regulation'&&v.issuerGroup&&v.issuerGroup!=='State')};
+function cross(a,b){const M=a==='materiality'||b==='materiality',P=(M?S.filter(s=>s.materiality!=='X'):S).map(s=>s.recode&&(a==='decade'||b==='decade')?{...s,materiality:s.recode.from}:s),val=f=>F[f].o.filter(v=>cnt(P,f,v));
+ const A=val(a),B=val(b),cells={},sur=[];let filled=0;
+ A.forEach(x=>B.forEach(y=>{const m=P.filter(s=>s[a]===x&&s[b]===y).sort((p,q)=>p.year-q.year),e=cnt(P,a,x)*cnt(P,b,y)/P.length;let k=m.length?'full':ruled(a,x,b,y)?'no':e>=2?'sur':'few';if(m.length)filled++;const c={m,e,k,x,y};cells[x+'|'+y]=c;if(k==='sur')sur.push(c)}));
+ sur.sort((p,q)=>q.e-p.e);return{a,b,A,B,P,cells,sur,filled}}
+const OK={};AX.forEach(a=>{OK[a]=AX.filter(b=>b!==a&&cross(a,b).sur.length)});
+let st={c:'materiality',a:'materiality',b:'audience'};const SK='ptable-state-v3';
+try{const s=JSON.parse(localStorage.getItem(SK)||'null');if(s&&CB.includes(s.c)&&OK[s.a]&&OK[s.a].includes(s.b))st=s}catch(e){}
+const save=()=>{try{localStorage.setItem(SK,JSON.stringify(st))}catch(e){}};
+$('cp').insertAdjacentHTML('beforeend',CB.map(c=>`<button type="button" data-c="${c}">${esc(F[c].l)}</button>`).join(''));
+$('gp').innerHTML=PRE.map((p,i)=>`<button type="button" data-i="${i}">${esc(p[0])}</button>`).join('');
+$('ga').innerHTML=AX.filter(a=>OK[a].length).map(a=>`<option value="${a}">${esc(F[a].l)}</option>`).join('');
+const fams={};S.forEach(s=>(fams[s.family]=fams[s.family]||[]).push(s));Object.values(fams).forEach(f=>f.sort((a,b)=>a.year-b.year||a.name.localeCompare(b.name)));
+$('wall').innerHTML=['Principles','Conformity','Measurement','Disclosure'].map((b,i)=>{const fs=Object.keys(fams).filter(f=>fams[f][0].superfamily===b).sort((x,y)=>(i<2?1:-1)*(fams[y].length-fams[x].length)||x.localeCompare(y));
+ return`<div class="blk"><div class="cols">${fs.map(f=>`<div class="col"><div class="fh" tabindex="0" data-k="g:family=${esc(f)}">${esc(HY(f))}</div>${fams[f].map(s=>`<button type="button" class="tile" data-id="${s.id}" data-k="s:${s.id}" aria-label="${esc(s.name)}, ${s.year}"><span class="yr">${s.year}</span><span class="sy">${esc(s.sym)}</span><span class="sn">${esc(SHY[s.short]||s.short)}</span></button>`).join('')}</div>`).join('')}</div><div class="nm" tabindex="0" data-k="g:superfamily=${b}">${b}</div></div>`}).join('');
+function paint(){const f=st.c;
+ document.querySelectorAll('#cp button').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.c===f)));
+ $('wall').querySelectorAll('.tile').forEach(t=>{const s=S.find(x=>x.id===t.dataset.id),c=col(f,s),g=s.alive!=='Active';t.style.background=g?'var(--bg)':c;t.style.borderColor=c;t.style.color=g?'var(--ink)':on(c)});
+ $('key').innerHTML=F[f].o.map((v,i)=>`<span data-k="g:${f}=${v}"><i style="background:${F[f].c[i]}"></i>${esc(nm(f,v))} ${cnt(S,f,v)}</span>`).join('')+`<span data-k="g:alive=Absorbed or ended"><i style="border-color:var(--ink)"></i>Absorbed or ended ${S.filter(s=>s.alive!=='Active').length}</span>`;
+ const multi=Object.values(fams).filter(m=>m.length>1),one=multi.filter(m=>new Set(m.map(s=>s[f])).size===1).length;
+ $('say').textContent=`${F[f].l}: ${one} of the ${multi.length} families with more than one scheme are a single color.`;
+ save();HOV.reapply('wall')}
+function gaps(){
+ $('ga').value=st.a;$('gb').innerHTML=OK[st.a].map(b=>`<option value="${b}">${esc(F[b].l)}</option>`).join('');$('gb').value=st.b;
+ document.querySelectorAll('#gp button').forEach(x=>{const p=PRE[x.dataset.i];x.setAttribute('aria-pressed',String((p[1]===st.a&&p[2]===st.b)||(p[1]===st.b&&p[2]===st.a)))});
+ let R=cross(st.a,st.b);if(R.B.length>R.A.length)R=cross(st.b,st.a);
+ const M=R.P.length<S.length,n=R.sur.length;
+ $('gsay').textContent=`${R.filled} of ${R.A.length*R.B.length} combinations exist. ${n} of the empty ones ${n===1?'is':'are'} surprising:`;
+ $('glist').innerHTML=R.sur.map(c=>`<li><b>${esc(nm(R.a,c.x))} × ${esc(nm(R.b,c.y))}</b>, about ${Math.round(c.e)} expected</li>`).join('')+(M?`<li style="color:var(--mut)">Based on the ${R.P.length} schemes where materiality applies.</li>`:'');
+ const f=R.a==='materiality'||R.b==='materiality'?'superfamily':'materiality';
+ $('gt').innerHTML='<thead><tr><td></td>'+R.B.map(y=>`<th scope="col" tabindex="0" data-k="g:${R.b}=${y}">${esc(nm(R.b,y))}<small>${cnt(R.P,R.b,y)}</small></th>`).join('')+'</tr></thead><tbody>'+R.A.map(x=>`<tr><th scope="row" tabindex="0" data-k="g:${R.a}=${x}">${esc(nm(R.a,x))}<small>${cnt(R.P,R.a,x)}</small></th>`+R.B.map(y=>{const c=R.cells[x+'|'+y];
+  return`<td class="${c.k}">`+(c.k==='full'?`<div class="chips">${c.m.map(s=>{const k=col('materiality',s);return`<span class="chip" tabindex="0" data-k="s:${s.id}"><i style="border-color:${k};background:${s.alive==='Active'?k:'transparent'}"></i>${esc(s.short)}</span>`}).join('')}</div>`:c.k==='sur'?`<b>None</b>about ${Math.round(c.e)} expected`:c.k==='no'?'<span>Ruled out by definition</span>':'')+'</td>'}).join('')+'</tr>').join('')+'</tbody>';
+ save();HOV.reapply('gap')}
+$('cp').addEventListener('click',e=>{const b=e.target.closest('button');if(b){st.c=b.dataset.c;paint()}});
+$('gp').addEventListener('click',e=>{const b=e.target.closest('button');if(b){[,st.a,st.b]=PRE[b.dataset.i];gaps()}});
+$('ga').addEventListener('change',e=>{st.a=e.target.value;if(!OK[st.a].includes(st.b))st.b=OK[st.a][0];gaps()});
+$('gb').addEventListener('change',e=>{st.b=e.target.value;gaps()});
+paint();gaps();
+}
+</script>
+</body></html>
