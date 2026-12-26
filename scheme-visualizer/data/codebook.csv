@@ -1,0 +1,87 @@
+Group,Field,Tier,Definition,Values or coding,Data type,Used in views,Source,Notes
+Identity,scheme_id,Core,Unique ID for one version of a scheme. Links records across views.,"Lowercase slug, e.g. gri_2021, iso_14001_2026",ID,All,Assigned,"One row per version, so each version keeps its own text-mining results."
+Identity,family_id,Core,Groups successive versions of the same scheme.,"Slug, e.g. gri",ID,"Genealogy, filters",Assigned,GRI G1 to 2021 share one family_id.
+Identity,name,Core,Official full name of the scheme or version.,Free text,Text,All,Official document,
+Identity,symbol,Core,Short code shown on the periodic table tile.,"2 to 4 characters, unique, e.g. Gri, Sbt",Text,Periodic table,Assigned,Same symbol across versions. The tile shows the latest version.
+Identity,aliases,Optional,"Former names, acronyms and informal names.",Semicolon-separated,Multi text,Search,Desk research,
+Identity,version,Core,Version label of the coded document.,"e.g. G4, 2021, v2.1",Text,"Table, timeline",Official document,
+Identity,status,Core,Current standing of the version.,Active; Superseded; Merged; Withdrawn; Draft,Single choice,"Filters, genealogy",Desk research,
+Identity,url,Core,Link to the official documentation.,URL,Link,"Table, tiles",Official site,Link only. Do not host scheme documents in the repo.
+Identity,languages,Optional,Languages the official documentation is published in.,"ISO 639 codes, e.g. en; es",Multi choice,Filters,Official site,
+Organizations,issuer,Core,Organization that owns and maintains the scheme today.,Name,Text,"Table, network",Official site,
+Organizations,issuer_type,Core,Kind of organization that issues the scheme.,Intergovernmental; Government or regulator; Independent standard setter; Industry association; NGO; Multi-stakeholder initiative; Investor coalition; Company; Academic,Single choice,"Filters, alternative periodic table rows",Desk research,"Maps onto the state, firm and civil society corners of the governance triangle (Abbott & Snidal, 2009)."
+Organizations,founders,Core,Organizations that created the scheme.,"Names, semicolon-separated",Multi text,"Genealogy, interlock network",Desk research,e.g. GRI was founded by CERES and the Tellus Institute.
+Organizations,parent_body,Later,"Larger institution the issuer sits inside, if any.",Name,Text,"Genealogy, network",Official site,e.g. ISSB within the IFRS Foundation.
+Organizations,funders,Later,Main funders or sponsors of development.,"Names, semicolon-separated",Multi text,Interlock network,"Annual reports, acknowledgments",
+Organizations,funding_model,Optional,Main revenue source of the issuer.,Certification fees; Membership; Licensing or sales; Grants or donations; Public funding; Mixed,Multi choice,Filters,Annual reports,Fee dependence can create conflicts of interest for certifiers.
+Organizations,partners,Later,"Co-developers, endorsing bodies and accreditation bodies.","Names, semicolon-separated",Multi text,Interlock network,Official site,
+Organizations,governance_model,Later,Who sets and revises the rules.,Single actor; Industry-led; Multi-stakeholder; Public,Single choice,Filters,Desk research,See Fransen & Kolk (2007) on multi-stakeholder standards.
+Organizations,issuer_country,Optional,Country of the issuer's headquarters.,ISO 3166 code,Single choice,Filters,Desk research,
+Organizations,issuer_city,Optional,City the issuer works from.,Name,Text,Map of issuers,Desk research,Makers tab. 13 rows are marked as still to be checked.
+Organizations,state_involved,Optional,"Whether a government, regulator or intergovernmental body stands behind the scheme.",TRUE or FALSE,Boolean,Governance triangle,Desk research,"Makers tab. One corner of the governance triangle (Abbott & Snidal, 2009)."
+Organizations,business_involved,Optional,Whether companies or business associations stand behind the scheme.,TRUE or FALSE,Boolean,Governance triangle,Desk research,Makers tab. Second corner of the triangle.
+Organizations,civil_society_involved,Optional,"Whether NGOs, foundations, labor groups or research centers stand behind the scheme.",TRUE or FALSE,Boolean,Governance triangle,Desk research,Makers tab. Third corner of the triangle.
+Organizations,standard_setter,Optional,"Whether the scheme comes from ISO, BSI, the IAASB or the IFRS Foundation.",TRUE or FALSE,Boolean,Governance triangle,Assigned,"Coded state and business by default, because industry drafts these standards and public bodies take part, oversee or endorse them. ISO 26000 is not flagged, because NGOs and labor groups also wrote it."
+Authors,authors,Later,People named as authors of the document.,"Names, semicolon-separated, or Not disclosed",Multi text,Interlock network,Official document,Record Not disclosed rather than leaving the cell blank.
+Authors,committee,Later,"Name of the technical committee, working group or task force.",Name,Text,Interlock network,Official document,
+Authors,committee_members,Later,"Members of that body, with affiliations.","Name (affiliation), semicolon-separated",Multi text,Interlock network,Acknowledgments section,Basis for an interlock analysis across schemes.
+Authors,chair,Later,Chair or lead of the drafting body.,Name (affiliation),Text,Interlock network,Official document,
+Authors,drafting_firms,Later,Consultancies or firms that drafted or advised.,"Names, semicolon-separated",Multi text,Interlock network,Acknowledgments section,
+Dates,year_founded,Core,Year the issuing organization was formed.,YYYY,Year,Timeline,Desk research,
+Dates,year_first,Core,Year the first version of the scheme was published.,YYYY,Year,"Timeline, scatter",Desk research,
+Dates,date_version,Core,Publication date of the coded version.,"Day-month-year, or year only if unknown",Date,"Timeline, scatter",Official document,"Use the date stated in the document, not the file name."
+Dates,date_effective,Core,Date the version takes effect.,Day-month-year,Date,Timeline,Official document,e.g. GRI 102 and 103 (2025) take effect 1 January 2027.
+Dates,consultation_start,Optional,Start of the public consultation or exposure draft period.,Day-month-year,Date,Timeline,Official site,
+Dates,consultation_end,Optional,End of the public consultation period.,Day-month-year,Date,Timeline,Official site,
+Dates,date_ended,Later,"Date the version was superseded, merged or withdrawn.",Day-month-year,Date,"Timeline, genealogy",Desk research,
+Dates,revision_cycle_years,Later,Average years between versions in the family.,Number,Number,"Filters, table",Derived from family dates,
+Function,primary_function,Core,Main job the scheme does for an adopting organization.,"Principles or commitment; Reporting framework; Disclosure standard; Management system standard; Certification or label; Target-setting method; Measurement or accounting protocol; Rating, index or benchmark; Taxonomy; Guidance",Single choice,"Periodic table rows, filters",Desk research,"Extends the typology of principle-based, certification, reporting and process standards (Gilbert et al., 2011)."
+Function,secondary_functions,Later,Other functions the scheme performs.,Same list as primary_function,Multi choice,Filters,Desk research,
+Function,performance_or_process,Core,Whether the scheme sets outcome levels or prescribes procedures.,Performance; Process; Disclosure only; Mixed,Single choice,"Filters, alternative periodic table rows",Document coding,Process standards can be met without better outcomes.
+Function,output,Later,What the adopter receives or produces.,Report; Certificate; Label; Score or rating; Validated target; Membership or listing,Multi choice,Filters,Official site,
+Bindingness,legal_status,Core,Legal force of the scheme.,Voluntary; Voluntary but referenced in law; Comply or explain; Mandatory,Single choice,Filters,Desk research,
+Bindingness,mandatory_in,Later,Jurisdictions where use is required.,ISO codes or EU,Multi choice,Filters,Desk research,Blank if voluntary everywhere.
+Bindingness,assurance,Core,Who checks conformity or claims.,None; Self-declaration; Second party; Third party; Accredited third party,Single choice,Filters,Official document,
+Bindingness,sanctions,Later,Consequence of nonconformity.,None; Removal or delisting; Certificate withdrawal; Legal penalty,Multi choice,Filters,Official document,
+Bindingness,consumer_label,Optional,Whether the scheme gives a claim or label shown to consumers.,TRUE or FALSE,Boolean,Filters,Official site,
+Scope,unit_of_analysis,Core,What the scheme applies to.,Organization; Site or facility; Product or service; Project; Portfolio; Supply chain; Event; Territory,Multi choice,Filters,Official document,
+Scope,sector_scope,Core,Whether the scheme covers all sectors or specific ones.,Cross-sector; Sector-specific,Single choice,Filters,Official document,
+Scope,sectors,Core,Sectors covered if sector-specific.,"List aligned with industry_scheme_list.xlsx, e.g. Hospitality; Football; Agriculture; Finance",Multi choice,"Filters, sector views",Official document,
+Scope,org_size,Optional,Organization sizes targeted.,All; Large; SME; Micro,Multi choice,Filters,Official document,
+Scope,geographic_scope,Core,Where the scheme is meant to apply.,Global; Regional; National; Subnational,Single choice,Filters,Official document,
+Scope,value_chain_boundary,Later,Parts of the value chain covered.,Own operations; Upstream; Downstream; Full value chain,Multi choice,Filters,Document coding,
+Scope,primary_audience,Core,Main intended users of the output.,Investors; Regulators; Consumers; Business buyers; Employees; General stakeholders; Internal management,Multi choice,Filters,Document coding,Closely tied to materiality_basis.
+Themes,esg_pillars,Core,ESG pillars addressed.,E; S; G,Multi choice,Filters,Document coding,
+Themes,issue_breadth,Core,Whether the scheme covers one issue or many.,Single-issue; Multi-issue,Single choice,Filters,Document coding,
+Themes,env_topics,Later,Environmental topics covered.,Climate; Energy; Water; Biodiversity; Land; Materials or circularity; Waste; Pollution; Oceans,Multi choice,"Filters, heat map",Document coding,
+Themes,social_topics,Optional,Social topics covered.,Labor; Human rights; Health and safety; Community; Diversity; Consumers,Multi choice,Filters,Document coding,
+Orientation,materiality_basis,Core,Basis the scheme uses to decide what is reported or managed.,F (financial); I (impact); D (double); T (threshold-based); N (not stated); X (not applicable),Single choice,"Periodic table columns, scatter",A priori coding,"Order F, I, D, T, N, X. Decision rule: use X when the scheme states no basis and its primary function is certification, accounting protocol, management system, assurance standard or claims standard. Use N when it states no basis but could. A scheme with a stated basis keeps that code whatever its function, e.g. Natural Capital Protocol is D. T includes qualitative limits, e.g. The Natural Step, whose system conditions set no numbers. Code the current version: CDP is D because its questionnaire has covered impacts and dependencies as well as risks and opportunities since 2024; earlier versions fit F. S&P Global CSA is D by its own label, but its definition requires an issue to be significant for both society and the company, and its 2024 weights document centers on financial materiality. I and X are new relative to the F/D/T/N codes in Article8_materiality_coding.xlsx."
+Orientation,thresholds_referenced,Later,Whether the scheme references ecological limits such as planetary boundaries or carbon budgets.,TRUE or FALSE,Boolean,Filters,Document coding,
+Orientation,science_based_targets,Optional,Whether science-based targets are required.,Required; Encouraged; Not mentioned,Single choice,Filters,Document coding,
+Orientation,metric_type,Optional,Whether performance metrics are absolute or relative.,Absolute; Intensity; Both; None,Single choice,Filters,Document coding,Intensity metrics allow total impact to grow.
+Orientation,time_horizon,Optional,Furthest target or planning year named.,YYYY or None,Year,Filters,Document coding,
+Text mining,stage1_pct,Core,"Percent of keywords coded to Economic, Stage 1.",0 to 100,Number,"Cladogram, heat map",R pipeline,Cleaning and matching as in Demastus & Landrum (2023).
+Text mining,stage2_pct,Core,"Percent of keywords coded to Business, Stage 2.",0 to 100,Number,"Cladogram, heat map",R pipeline,
+Text mining,stage3_pct,Core,"Percent of keywords coded to Systemic, Stage 3.",0 to 100,Number,"Cladogram, heat map",R pipeline,
+Text mining,stage4_pct,Core,"Percent of keywords coded to Regenerative, Stage 4.",0 to 100,Number,"Cladogram, heat map",R pipeline,
+Text mining,stage5_pct,Core,"Percent of keywords coded to Coevolutionary, Stage 5.",0 to 100,Number,"Cladogram, heat map",R pipeline,
+Text mining,strong_share,Core,Share of keywords in Stages 4 and 5.,0 to 100,Number,"Tile color, scatter",Derived,Robust dictionary as the primary measure.
+Text mining,dominant_stage,Core,Stage with the highest percent.,1 to 5,Number,Filters,Derived,
+Text mining,weak_strong,Core,Overall classification.,Weak; Strong,Single choice,"Filters, tile color",Derived,Needs a stated decision rule.
+Text mining,keyword_total,Later,Total dictionary hits in the document.,Integer,Number,Reliability flag,R pipeline,Low totals make percentages unstable.
+Text mining,references_out,Later,"Other schemes named in the document, with counts.","scheme_id:count, semicolon-separated",Text,Citation network,R pipeline,
+Lineage,predecessors,Core,Schemes this one directly replaced or evolved from.,"scheme_ids, semicolon-separated",Multi ID,Genealogy,Desk research,e.g. ISO 14001 lists BS 7750.
+Lineage,merged_into,Later,Scheme or body this one was absorbed into.,scheme_id,ID,Genealogy,Desk research,"e.g. SASB and IIRC into the VRF, then the IFRS Foundation."
+Lineage,modeled_on,Later,Schemes used as an explicit template without succession.,"scheme_ids, semicolon-separated",Multi ID,Genealogy,Official document,e.g. TNFD on TCFD.
+Lineage,interoperable_with,Later,Schemes with formal alignment or interoperability guidance.,"scheme_ids, semicolon-separated",Multi ID,Network,Official document,e.g. ESRS and GRI.
+Access,doc_access,Core,Whether the official document is free to read.,Free; Registration; Paywalled,Single choice,Filters,Official site,Paywalled schemes may be absent from the corpus.
+Access,adoption_cost,Optional,"Cost to use, certify or join.",Free; Fee; Varies,Single choice,Filters,Official site,
+Access,adopters,Optional,Number of adopting organizations.,Integer,Number,Bubble size,Issuer or third-party report,Not comparable across schemes. Record source and year.
+Access,adopters_year,Optional,Year of the adopters figure.,YYYY,Year,Bubble size,Same as adopters,
+Access,adopters_unit,Optional,What the adopters figure counts.,e.g. certificates; companies; products,Text,Adoption,Same as adopters,Adoption tab. Compare only within the same unit.
+Access,adopters_kind,Optional,"Whether the figure is current, a running total or an estimate.",Current; Running total; Estimate,Single choice,Adoption,Same as adopters,Adoption tab. A running total includes certificates that have since lapsed.
+Access,adopters_source,Optional,Publication that the adopters figure comes from.,Title and URL,Link,Adoption,Same as adopters,Adoption tab.
+Access,doc_pages,Optional,Length of the coded document.,Integer,Number,Table,Official document,
+Research audit,studies,Core,Studies that include the scheme.,Article 8; Article 12; Article 13; Standards tool,Multi choice,Filters,Own records,
+Research audit,corpus_file,Core,File name of the document in the corpus.,File name,Text,Audit trail,Own records,
+Research audit,coding_notes,Core,"Exclusions, substitutions and coding decisions.",Free text,Text,Audit trail,Own records,e.g. web-only criteria saved as page text.

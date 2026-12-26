@@ -384,10 +384,11 @@ def citation(about, counts):
            f"  year    = {{{year}}},\n  version = {{{a['version']}}},\n  note    = {{Data set}},\n  url     = {{{a['url']}}}\n}}")
     about_it = (f"{counts['SCHEMES']} sustainability schemes, standards and frameworks coded on ten traits, with {counts['LINKS']} sourced links "
                 f"between them, {counts['ADOPTION']} sourced adoption figures, the bodies behind each scheme and {counts['VIEWS']} interactive charts.")
-    files = {"schemes.csv": "One row per scheme with every coded trait", "links.csv": "One row per link between schemes, with source",
+    files = {"sustainability-scheme-codebook.xlsx": "Master workbook with the codebook, coding, links, makers and adoption figures",
+             "codebook.csv": "Definition and allowed values of every field", "schemes.csv": "One row per scheme with every coded trait", "links.csv": "One row per link between schemes, with source",
              "makers.csv": "Issuer, location and kinds of body behind each scheme", "adoption.csv": "Published user counts, with date and source",
              "scheme-data.json": "The full dataset behind the charts"}
-    kinds = {".csv": "text/csv", ".json": "application/json"}
+    kinds = {".csv": "text/csv", ".json": "application/json", ".xlsx": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet"}
     card = {"@context": "https://schema.org", "@type": "Dataset", "name": a["title"], "description": about_it, "url": a["url"],
             "version": a["version"], "datePublished": a["released"], "isAccessibleForFree": True, "inLanguage": "en", "keywords": a["keywords"],
             "creator": {"@type": "Person", "givenName": a["given"], "familyName": a["family"], "name": f"{a['given']} {a['family']}",

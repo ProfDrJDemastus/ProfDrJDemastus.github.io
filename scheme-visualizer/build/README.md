@@ -30,6 +30,12 @@ The script checks the tables first and stops with a plain message when something
 
 Materiality codes: F financial, I impact, D double, T threshold-based, N not stated, X not applicable. X is for certifications, accounting protocols, management systems, assurance standards and claims standards that state no basis.
 
+## The codebook workbook
+
+`../data/sustainability-scheme-codebook.xlsx` is a copy of the master codebook sheet, exported on 26 December 2026. It has six tabs: Codebook, References, Scheme coding, Links, Makers and Adoption. `codebook.csv` and `references.csv` in the same folder hold its first two tabs as plain text. The build does not touch these three files.
+
+The site itself is built from the tables in `source/`. When a code changes in the master sheet, change it in `source/` too and export the workbook again. On the export date all codes, makers and adoption figures were the same in both. Some notes in the workbook are longer, because they keep working remarks.
+
 ## Common changes
 
 - **Correct a code.** Change the cell in `schemes.csv` and run `build.py`.
