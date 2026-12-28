@@ -1,5 +1,6 @@
 numpy>=1.22
 scipy>=1.8
-# for tools/check.py and tools/thumbs.py only
+# for the tools only: check.py and thumbs.py (playwright, pillow), agreement.py (openpyxl)
 playwright
 pillow
+openpyxl
