@@ -1,5 +1,275 @@
 [
  {
+  "id": "W7254778136",
+  "doi": "10.1016/j.ecolecon.2026.109362",
+  "url": "https://doi.org/10.1016/j.ecolecon.2026.109362",
+  "title": "Self-management and environmental protection: How Yugoslavia's communist party engaged with The Limits to Growth",
+  "authors": [
+   "Aleksandar Matković"
+  ],
+  "journal": "Ecological Economics",
+  "journal_id": "ee",
+  "quartile": "Q1",
+  "published": "2026-12-26",
+  "type": "article",
+  "added": "2026-12-28",
+  "abstract": "This article examines the reception of The Limits to Growth within Yugoslavia's Communist Party, called the League of Communists of Yugoslavia, based on archival research, published sources and interviews, and traces how the Party envisioned a “Yugoslav” response based on expanding self-management, rather than degrowth. The article is divided into three sections. The first examines the Stockholm Conference and the first contacts between the Limits to Growth and the Yugoslav delegation; the second traces the circulation of ecological ideas from the Conference through the Yugoslav public sphere; and the third analyses the Party's internal debates.",
+  "keywords": [
+   "The Limits to Growth",
+   "League of Communists of Yugoslavia",
+   "self-management",
+   "environmental protection",
+   "Stockholm Conference",
+   "ecological thought",
+   "degrowth",
+   "Yugoslavia",
+   "public sphere"
+  ],
+  "cited": [],
+  "score": 4.0,
+  "terms": [
+   "limits to growth",
+   "degrowth"
+  ],
+  "theories": [
+   {
+    "id": "degrowth",
+    "why": [
+     "mentions \"degrowth\""
+    ]
+   }
+  ],
+  "watched": []
+ },
+ {
+  "id": "W7254716523",
+  "doi": "10.1016/j.ecolecon.2026.109357",
+  "url": "https://doi.org/10.1016/j.ecolecon.2026.109357",
+  "title": "Limited sustainality: bridging strong sustainability and bounded rationality through hybrid policy mixes",
+  "authors": [
+   "Luca Lancini"
+  ],
+  "journal": "Ecological Economics",
+  "journal_id": "ee",
+  "quartile": "Q1",
+  "published": "2026-12-25",
+  "type": "article",
+  "added": "2026-12-28",
+  "abstract": "Ecological economics centres on governing economic activity within biophysical limits while advancing human well-being and intergenerational justice. Yet everyday consumption still exceeds critical ecological thresholds despite widespread pro-environmental attitudes. This article examines one contributor to that gap, Limited Sustainality (LS): a mismatch between the cognitive demand that strong-sustainability-consistent choices impose and the effective cognitive capacity of households under bounded rationality, conditional on the institutional support available and on how the benchmark is specified. LS concerns two parts of the attitude–behaviour gap—understanding the ecological problem and identifying which options are consistent with a strong-sustainability benchmark—while the implementation of known actions depends mainly on motivational, payoff, social and feasibility mechanisms. The article (i) specifies seven sources of decision burden under a strong-sustainability benchmark, (ii) states the conditions under which LS arises and derives hypotheses that distinguish it from pure information-based and payoff-based explanations, and (iii) develops hybrid paternalism as an analytical lens that links each mechanism to the instruments and justifications appropriate to it, pairing internality-based measures with externality- and scale-based constraints. Policy mixes under strong sustainability may also need binding standards, mandates or bans, and absolute caps on throughput, where aggregate harms are material, information is asymmetric or strategically distorted, or lower decision burdens improve choices without reducing aggregate throughput.",
+  "keywords": [
+   "strong sustainability",
+   "bounded rationality",
+   "attitude-behavior gap",
+   "pro-environmental behavior",
+   "sustainability benchmarks",
+   "policy mix",
+   "intergenerational justice",
+   "household decision-making",
+   "ecological thresholds"
+  ],
+  "cited": [
+   "W1999167944",
+   "W2078744100",
+   "W2096885696"
+  ],
+  "score": 5.2,
+  "terms": [
+   "biophysical limits",
+   "throughput",
+   "strong sustainability",
+   "ecological economics"
+  ],
+  "theories": [
+   {
+    "id": "ecological-economics",
+    "why": [
+     "mentions \"ecological economics\"",
+     "mentions \"strong sustainability\"",
+     "cites Ekins et al. 2003"
+    ]
+   },
+   {
+    "id": "planetary-boundaries",
+    "why": [
+     "cites Rockström et al. 2009",
+     "cites Steffen et al. 2015"
+    ]
+   }
+  ],
+  "watched": []
+ },
+ {
+  "id": "W7165798411",
+  "doi": "10.1016/j.ecolecon.2026.109349",
+  "url": "https://doi.org/10.1016/j.ecolecon.2026.109349",
+  "title": "Change from within? The strategies used by public officials to advance post-growth approaches",
+  "authors": [
+   "Laura Angresius",
+   "Milena Büchs",
+   "Daniel W. O’Neill"
+  ],
+  "journal": "Ecological Economics",
+  "journal_id": "ee",
+  "quartile": "Q1",
+  "published": "2026-12-23",
+  "type": "article",
+  "added": "2026-12-28",
+  "abstract": "Many post-growth scholars highlight the state's potential role in enabling post-growth transformations. However, post-growth-minded public officials face a tension between aspiring for radical changes of established structures while working within them. To understand how public officials across different governance contexts navigate this tension, we ask: How do post-growth-minded public officials promote post-growth approaches in their work? How do the strategies differ between civil servants and elected officials? What do these strategies reveal about public officials' capacity to foster post-growth-aligned institutional changes? To answer these questions, we interviewed 41 post-growth-minded civil servants and elected officials from seven European countries and local to supranational governance scales. We find that public officials aim to influence thinking and discourses, decision-making processes, and the implementation of policies. Overall, elected officials tend to feel that they can be more outspoken about promoting post-growth approaches whereas civil servants are more inclined to promote post-growth approaches indirectly. Both groups pursue value- and interest-based collaborations with various actors within and beyond their institutions. Public officials' strategies indicate their limited capacity to advance post-growth approaches under the current growth paradigm. We suggest that deepening political and economic democracy, cooperation with civil society actors, and building a sense of collective agency among post-growth-minded public officials are key approaches for enhancing public officials' capacity to foster post-growth transformations.",
+  "keywords": [
+   "post-growth",
+   "public officials",
+   "public sector employees",
+   "elected officials",
+   "institutional change",
+   "growth paradigm",
+   "policy implementation",
+   "political economy of growth",
+   "economic democracy",
+   "political democracy",
+   "civil society cooperation",
+   "collective agency"
+  ],
+  "cited": [],
+  "score": 3.9,
+  "terms": [
+   "post-growth"
+  ],
+  "theories": [
+   {
+    "id": "degrowth",
+    "why": [
+     "mentions \"post-growth\""
+    ]
+   }
+  ],
+  "watched": []
+ },
+ {
+  "id": "W7253990405",
+  "doi": "10.1016/j.gloenvcha.2026.103277",
+  "url": "https://doi.org/10.1016/j.gloenvcha.2026.103277",
+  "title": "Tracking the degrowth transformation: A degrowth-aligned macroeconomic measurement framework",
+  "authors": [
+   "Felix van Hoften",
+   "Crelis Ferdinand Rammelt",
+   "Nicky Pouw"
+  ],
+  "journal": "Global Environmental Change",
+  "journal_id": "gec",
+  "quartile": "Q1",
+  "published": "2026-12-23",
+  "type": "article",
+  "added": "2026-12-28",
+  "abstract": "This paper introduces a global composite measurement framework that operationalises biophysical boundaries, multidimensional well-being, cross-national justice, and democratic quality, enabling systematic comparison across countries. Building on a synthesis of beyond-GDP metrics and the conceptual foundations of degrowth, this research identifies and selects dimensions and indicators consistent with degrowth criteria. This resulting novel measurement, the Degrowth Measurement Framework, methodologically inspired by doughnut measurement, emphasises the foundational value of nature and quality of all life, with a first attempt to include ecological unequal exchange. The results show that peripheral countries affected more by ecological unequal exchange exhibit lower levels of well-being, despite marginally exceeding biophysical boundaries. This finding supports the argument that unequal exchange results in a systematic drain of resources and energy by core economies, with relatively higher levels of well-being and pressures on earth systems. Confirming other macro-research, several countries overcome this binary and emerge as a frontrunners with relatively low environmental pressures and high social outcomes. The results also reveal systematically different constraint profiles for core and peripheral economies, which correspond to heterogeneous macroeconomic adjustment pathways discussed in the literature. Given the documented performative effects of economic indicators, this measurement has implications for how macroeconomic performance is evaluated in both policy and research contexts.",
+  "keywords": [
+   "degrowth",
+   "macroeconomic measurement",
+   "doughnut model",
+   "multidimensional well-being",
+   "quality of democracy",
+   "economic indicators"
+  ],
+  "cited": [
+   "W2096885696",
+   "W4386706488"
+  ],
+  "score": 7.1,
+  "terms": [
+   "degrowth"
+  ],
+  "theories": [
+   {
+    "id": "planetary-boundaries",
+    "why": [
+     "cites Rockström et al. 2009",
+     "cites Richardson et al. 2023"
+    ]
+   },
+   {
+    "id": "doughnut-economics",
+    "why": [
+     "mentions \"doughnut\""
+    ]
+   },
+   {
+    "id": "degrowth",
+    "why": [
+     "mentions \"degrowth\""
+    ]
+   }
+  ],
+  "watched": []
+ },
+ {
+  "id": "W7253997808",
+  "doi": "10.1016/j.jclepro.2026.150251",
+  "url": "https://doi.org/10.1016/j.jclepro.2026.150251",
+  "title": "Ownership and post-growth practices: Empirical insights from member- and steward-owned enterprises",
+  "authors": [
+   "J. Koning",
+   "Marlon Burgerhof",
+   "Jos Bijman",
+   "Kaj Morel"
+  ],
+  "journal": "Journal of Cleaner Production",
+  "journal_id": "jclp",
+  "quartile": "Q1",
+  "published": "2026-12-22",
+  "type": "article",
+  "added": "2026-12-28",
+  "abstract": "In an effort to advance the transition towards a post-growth economy, enterprises pursuing social or ecological goals often adopt non-conventional ownership structures. Yet little empirical research has examined the organisation of ownership rights and the implementation of post-growth practices. In a multiple-case study of member-owned enterprises (MOEs) and steward-owned enterprises (SOEs) in the Netherlands, we combine conceptual post-growth frameworks with the Common Good Matrix (CGM), identifying 53 ecological, social and participative practices. Across the cases, two recurring ownership configurations were identified: (1) constrained residual income rights and (2) the allocation of residual control and transfer rights to members and stewards. Drawing on patterns observed across cases and prior literature, we develop propositions on how these ownership configurations may be conducive to post-growth value practices. We also show that the CGM is a useful instrument for operationalising post-growth value creation at the enterprise level. The findings offer practical implications for educators, enterprise owners, financiers and policymakers seeking to develop ownership arrangements compatible with post-growth objectives.",
+  "keywords": [
+   "post-growth economy",
+   "ownership structure",
+   "residual control",
+   "environmental practices",
+   "social practices"
+  ],
+  "cited": [
+   "W1999167944",
+   "W3037473845",
+   "W4409854942",
+   "W4416225666",
+   "W7161033982",
+   "W836905562"
+  ],
+  "score": 4.6,
+  "terms": [
+   "post-growth"
+  ],
+  "theories": [
+   {
+    "id": "sufficiency-post-growth-organizing",
+    "why": [
+     "mentions \"post-growth\" with \"enterprises\"",
+     "cites Gossen et al. 2026",
+     "cites Nesterova et al. 2025",
+     "cites Niessen & Bocken 2026"
+    ]
+   },
+   {
+    "id": "degrowth",
+    "why": [
+     "mentions \"post-growth\"",
+     "cites Asara et al. 2015"
+    ]
+   },
+   {
+    "id": "planetary-boundaries",
+    "why": [
+     "cites Steffen et al. 2015"
+    ]
+   },
+   {
+    "id": "circular-society",
+    "why": [
+     "cites Calisto Friant et al. 2020"
+    ]
+   }
+  ],
+  "watched": []
+ },
+ {
   "id": "W7128690074",
   "doi": "10.1016/j.ecolecon.2026.109356",
   "url": "https://doi.org/10.1016/j.ecolecon.2026.109356",

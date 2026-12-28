@@ -250,5 +250,38 @@
     "added": 0
    }
   }
+ },
+ {
+  "date": "2026-12-28",
+  "since": "2026-11-06",
+  "backfill": false,
+  "ok": true,
+  "journals": 32,
+  "issns": 57,
+  "requests": 72,
+  "retrieved": 3000,
+  "unique": 1807,
+  "evaluated": 1733,
+  "added": 5,
+  "total": 539,
+  "capped": [],
+  "anchors_resolved": "32 of 32",
+  "finished": "2026-12-28T14:20:27+00:00",
+  "threshold": 3.0,
+  "rules_version": 2,
+  "followed": {
+   "James Demastus": {
+    "openalex_ids": [
+     "A5006077386"
+    ],
+    "added": 0
+   },
+   "Nancy E. Landrum": {
+    "openalex_ids": [
+     "A5071305222"
+    ],
+    "added": 0
+   }
+  }
  }
 ]
