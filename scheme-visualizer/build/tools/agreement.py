@@ -1,12 +1,13 @@
 #!/usr/bin/env python3
 """Draw a blind sample for a second coder, and measure how far two sets of codes agree.
 
-    python3 tools/agreement.py sample              draw the sample and save it in ../second-coder/
+    python3 tools/agreement.py sample              draw the sample and save it as a workbook in ../second-coder/
     python3 tools/agreement.py score FILE          compare FILE with the codes in ../source/
     python3 tools/agreement.py score FILE FILE     compare two coders with each other
 
-FILE is the filled-in sample as .csv or .xlsx (.xlsx needs openpyxl). It may use the
-words or the letters of the codes. Empty cells are skipped.
+The workbook holds no codes of the schemes in the sample, not even as examples in the
+guide. FILE is that workbook filled in, or its Coding tab as .csv. Cells may hold the
+words or the letters of the codes. Empty cells are skipped. Workbooks need openpyxl.
 
 Reports percent agreement, Cohen's kappa and Krippendorff's alpha for nominal codes,
 with a 95% interval for alpha from 2,000 resamples of the schemes. Krippendorff (2004)
@@ -19,7 +20,7 @@ from collections import Counter
 from pathlib import Path
 
 BUILD = Path(__file__).resolve().parents[1]
-SAMPLE = BUILD / "second-coder" / "sample.csv"
+SAMPLE = BUILD / "second-coder" / "second-coder-sheet.xlsx"
 SEED = 2026
 # schemes to draw per materiality basis: rare codes are drawn more often, so each one gets tested
 SHARE = {"X": 9, "N": 6, "T": 5, "F": 4, "D": 3, "I": 3}
@@ -29,19 +30,84 @@ TRAITS = read("coding_traits.csv")
 VALUES = read("coding_values.csv")
 
 
+START = [
+    ("Second coder sheet", ""),
+    ("", ""),
+    ("What this is", "{n} sustainability schemes to code on {k} questions. Your codes are compared with a first set, to see whether two people who use the same guide reach the same codes."),
+    ("Before you start", "Do not open the Sustainability Scheme Visualizer, its codebook or its data files until you have finished. They show the first set of codes."),
+    ("Step 1", "Read the Coding guide tab from start to end."),
+    ("Step 2", "On the Coding tab, take one scheme at a time. Open its official site and find the document that sets out the scheme. Use official documents, not articles about the scheme."),
+    ("Step 3", "Pick one value in every column. If two values seem to fit, follow the rule in the guide, pick one and say why under Comment."),
+    ("Step 4", "Under Page used, paste the address of the page or document that you relied on most."),
+    ("If you find nothing", "Leave the cell empty and say so under Comment. Do not guess."),
+    ("If a site does not open", "The addresses were not all tested. Search for the name of the scheme and use the site of its issuer."),
+    ("Work alone", "Do not discuss the codes with the first coder until you have finished."),
+    ("", ""),
+    ("Your name", ""),
+    ("Date started", ""),
+    ("Date finished", ""),
+]
+
+
 def sample():
+    from openpyxl import Workbook
+    from openpyxl.styles import Alignment, Font, PatternFill
+    from openpyxl.utils import get_column_letter
+    from openpyxl.worksheet.datavalidation import DataValidation
+
     official = {r["id"]: r["url"] for r in read("official.csv")}
     rnd, rows = random.Random(SEED), []
     schemes = [s for s in read("schemes.csv") if s["status"] == "Active"]
     for basis, n in SHARE.items():
         rows += rnd.sample([s for s in schemes if s["materiality"] == basis], n)
     rnd.shuffle(rows)  # so the order gives nothing away
+    drawn = {name for s in rows for name in (s["name"], s["short"])}
+
+    book, gray, top = Workbook(), PatternFill("solid", fgColor="F3F3F3"), Alignment(wrap_text=True, vertical="top")
+
+    def fill(sheet, table, widths, head=1):
+        for r in table:
+            sheet.append(r)
+        for i, w in enumerate(widths, 1):
+            sheet.column_dimensions[get_column_letter(i)].width = w
+        for r in sheet.iter_rows():
+            for c in r:
+                c.alignment, c.font = top, Font(name="Calibri", size=11, bold=c.row == head)
+                if c.row == head:
+                    c.fill = gray
+
+    start = book.active
+    start.title = "Start here"
+    fill(start, [[a, b.format(n=len(rows), k=len(TRAITS))] for a, b in START], (24, 90), head=0)
+    for c in start["A"]:
+        c.font = Font(name="Calibri", size=16 if c.row == 1 else 11, bold=True)
+    start["A1"].alignment = Alignment(wrap_text=False)
+
+    guide = book.create_sheet("Coding guide")
+    lines = []
+    for t in TRAITS:
+        for i, v in enumerate(v for v in VALUES if v["trait"] == t["trait"]):
+            lines.append([t["label"], v["label"], v["definition"], "" if v["example"] in drawn else v["example"],
+                          "" if i else t["question"], "" if i else t["rule"]])
+    fill(guide, [["Column", "Value", "Meaning", "Example", "Question", "Rule"], *lines], (22, 26, 56, 24, 40, 64))
+    guide.freeze_panes = "A2"
+
+    code = book.create_sheet("Coding")
+    fill(code, [["id", "Scheme", "First year", "Official site", *[t["label"] for t in TRAITS], "Page used", "Comment"],
+                *[[s["id"], s["name"], int(s["year"]), official[s["id"]]] + [None] * (len(TRAITS) + 2) for s in rows]],
+         (11, 34, 10, 36, *[22] * len(TRAITS), 40, 44))
+    code.freeze_panes = "C2"
+    for r in range(2, len(rows) + 2):
+        code.cell(r, 4).hyperlink = code.cell(r, 4).value
+    for i, t in enumerate(TRAITS, 5):
+        choices = DataValidation(type="list", formula1='"' + ",".join(v["label"] for v in VALUES if v["trait"] == t["trait"]) + '"', allow_blank=True)
+        choices.promptTitle, choices.prompt, choices.showInputMessage = t["label"], t["question"], True
+        choices.error, choices.showErrorMessage = "Pick a value from the list.", True
+        code.add_data_validation(choices)
+        choices.add(f"{get_column_letter(i)}2:{get_column_letter(i)}{len(rows) + 1}")
+
     SAMPLE.parent.mkdir(exist_ok=True)
-    with SAMPLE.open("w", encoding="utf-8", newline="") as f:
-        w = csv.writer(f, lineterminator="\n")
-        w.writerow(["id", "Scheme", "First year", "Official site"] + [t["label"] for t in TRAITS] + ["Page used", "Comment"])
-        for s in rows:
-            w.writerow([s["id"], s["name"], s["year"], official[s["id"]]] + [""] * (len(TRAITS) + 2))
+    book.save(SAMPLE)
     print(f"{len(rows)} of {len(schemes)} active schemes saved in {SAMPLE.relative_to(BUILD)}")
 
 

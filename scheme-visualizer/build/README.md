@@ -72,9 +72,9 @@ Counts in the text come from the tables. Headlines that state a finding are type
 
 ## Second coder
 
-1. `python3 tools/agreement.py sample` draws 30 active schemes and saves them, without their codes, in `second-coder/sample.csv`. Rare materiality codes are drawn more often, so that each one is tested. The draw is fixed, so it gives the same 30 schemes until the tables change.
-2. A person who has not seen the site's codes fills in the sample with the coding guide.
-3. `python3 tools/agreement.py score FILE` prints percent agreement, Cohen's kappa and Krippendorff's alpha for each trait, and lists the differences. Give it two files to compare two people.
+1. `python3 tools/agreement.py sample` draws 30 active schemes and saves them in `second-coder/second-coder-sheet.xlsx`, with instructions and the coding guide. The workbook holds none of their codes. Rare materiality codes are drawn more often, so that each one is tested. The draw is fixed, so it gives the same 30 schemes until the list of schemes changes.
+2. A person who has not seen the site's codes fills in the Coding tab.
+3. `python3 tools/agreement.py score FILE` prints percent agreement, Cohen's kappa and Krippendorff's alpha for each trait, and lists the differences. Give it two files to compare two people. It needs `openpyxl` for workbooks.
 
 ## Tools
 
