@@ -1,78 +1,149 @@
-id,name,issuer,city,country,location_to_be_checked,state,business,civil_society,who_stands_behind_it
-g21,GRI Standards,Global Reporting Initiative,Amsterdam,Netherlands,,yes,yes,yes,UNEP; companies on its board; CERES and Tellus Institute
-cdsb,CDSB Framework,CDSB (hosted by CDP),London,United Kingdom,,,yes,yes,World Economic Forum; CDP
-iirc,Integrated Reporting Framework,International Integrated Reporting Council,London,United Kingdom,,,yes,yes,"Companies, investors and accountants on its council; A4S and GRI"
-tcfd,TCFD,Financial Stability Board,Basel,Switzerland,,yes,yes,,Financial Stability Board; Bloomberg and member companies
-sasb,SASB Standards,SASB Foundation,San Francisco,United States,,,yes,yes,Non-profit foundation; Bloomberg on the business side
-issb,IFRS S1 and S2,IFRS Foundation,London,United Kingdom,,yes,yes,,IFRS Foundation
-tpt,TPT Framework,Transition Plan Taskforce,London,United Kingdom,,yes,,,UK Government
-nfrd,NFRD,European Commission,Brussels,Belgium,,yes,,,European Commission
-sfdr,SFDR,European Commission,Brussels,Belgium,,yes,,,European Commission
-tax,EU Taxonomy,European Commission,Brussels,Belgium,,yes,,,European Commission
-csrd,CSRD,European Commission,Brussels,Belgium,,yes,,,European Commission
-esrs,ESRS,EFRAG,Brussels,Belgium,,yes,yes,,"European Commission; EFRAG, whose members come from business and accounting"
-cdp,CDP,CDP,London,United Kingdom,,,,yes,CDP
-tnfd,TNFD,TNFD secretariat,London,United Kingdom,yes,yes,yes,yes,UNEP and UNDP; member companies; WWF and Global Canopy
-csa,S&P Global CSA,S&P Global,New York,United States,,,yes,,S&P Global
-ecov,EcoVadis,EcoVadis,Paris,France,,,yes,,EcoVadis
-sust,Sustainalytics ESG Risk Ratings,Morningstar Sustainalytics,Amsterdam,Netherlands,yes,,yes,,Morningstar
-msci,MSCI ESG Ratings,MSCI,New York,United States,,,yes,,MSCI
-ghgp,GHG Protocol,World Resources Institute,Washington DC,United States,,,yes,yes,WBCSD; WRI
-i14064,ISO 14064,ISO,Geneva,Switzerland,,yes,yes,,ISO
-pas2050,PAS 2050,BSI,London,United Kingdom,,yes,yes,,BSI; Carbon Trust
-pas2060,PAS 2060,BSI,London,United Kingdom,,yes,yes,,BSI
-i14067,ISO 14067,ISO,Geneva,Switzerland,,yes,yes,,ISO
-pcaf,PCAF Standard,PCAF secretariat,Utrecht,Netherlands,yes,,yes,,ASN Bank
-i14068,ISO 14068-1,ISO,Geneva,Switzerland,,yes,yes,,ISO
-lca,ISO 14040 and 14044,ISO,Geneva,Switzerland,,yes,yes,,ISO
-ncp,Natural Capital Protocol,Capitals Coalition,The Hague,Netherlands,yes,,yes,yes,"Capitals Coalition, whose members include both"
-aa1000,AA1000,AccountAbility,London,United Kingdom,yes,,,yes,AccountAbility
-isae3000,ISAE 3000,IAASB,New York,United States,,yes,yes,,IAASB
-isae3410,ISAE 3410,IAASB,New York,United States,,yes,yes,,IAASB
-issa5000,ISSA 5000,IAASB,New York,United States,,yes,yes,,IAASB
-bs,BS 7750,BSI,London,United Kingdom,,yes,yes,,BSI
-emas,EMAS,European Commission,Brussels,Belgium,,yes,,,European Commission
-i26,ISO 14001,ISO,Geneva,Switzerland,,yes,yes,,ISO
-i50001,ISO 50001,ISO,Geneva,Switzerland,,yes,yes,,ISO
-i20121,ISO 20121,ISO,Geneva,Switzerland,,yes,yes,,ISO
-i45001,ISO 45001,ISO,Geneva,Switzerland,,yes,yes,,ISO
-angel,Blue Angel,RAL for the German government,Bonn,Germany,,yes,,,German government
-swan,Nordic Swan,Nordic Council of Ministers,Copenhagen,Denmark,,yes,,,Nordic Council of Ministers
-euel,EU Ecolabel,European Commission,Brussels,Belgium,,yes,,,European Commission
-gk,Green Key,Foundation for Environmental Education,Copenhagen,Denmark,,,,yes,FEE
-i14020,ISO 14020 series,ISO,Geneva,Switzerland,,yes,yes,,ISO
-c2c,Cradle to Cradle Certified,Cradle to Cradle Products Innovation Institute,San Francisco,United States,yes,,,yes,C2C Products Innovation Institute
-fair,Fairtrade,Fairtrade International,Bonn,Germany,,,,yes,Fairtrade International
-ra,Rainforest Alliance,Rainforest Alliance,New York,United States,,,,yes,Rainforest Alliance
-fsc,FSC,FSC International,Bonn,Germany,,,yes,yes,"Economic, social and environmental chambers; WWF among the founders"
-msc,MSC,Marine Stewardship Council,London,United Kingdom,,,yes,yes,Unilever; WWF
-pefc,PEFC,PEFC Council,Geneva,Switzerland,,,yes,,PEFC Council
-breeam,BREEAM,BRE,Watford,United Kingdom,,,yes,,BRE
-leed,LEED,US Green Building Council,Washington DC,United States,,,yes,yes,"USGBC, a non-profit with company members"
-well,WELL,International WELL Building Institute,New York,United States,,,yes,,IWBI
-bc,B Corp,B Lab,Philadelphia,United States,yes,,,yes,B Lab
-sbti,SBTi,Science Based Targets initiative,London,United Kingdom,,yes,yes,yes,"UN Global Compact and its company members; CDP, WRI and WWF"
-sbtn,SBTN,Science Based Targets Network,New York,United States,yes,,yes,yes,"Global Commons Alliance, with companies in its pilot groups"
-ungc,UN Global Compact,UN Global Compact,New York,United States,,yes,yes,,United Nations; member companies
-sdgs,SDGs,United Nations,New York,United States,,yes,,,United Nations
-sdgc,SDG Compass,"GRI, UN Global Compact and WBCSD",New York,United States,yes,yes,yes,yes,UN Global Compact; WBCSD; GRI
-oecd,OECD MNE Guidelines,OECD,Paris,France,,yes,,,OECD
-ungps,UN Guiding Principles,UN Human Rights Office,Geneva,Switzerland,,yes,,,United Nations
-csddd,CSDDD,European Commission,Brussels,Belgium,,yes,,,European Commission
-bs8900,BS 8900,BSI,London,United Kingdom,,yes,yes,,BSI
-i26000,ISO 26000,ISO,Geneva,Switzerland,,yes,yes,yes,ISO; written by six stakeholder groups that included labor and NGOs
-i20400,ISO 20400,ISO,Geneva,Switzerland,,yes,yes,,ISO
-gstc,GSTC Criteria,Global Sustainable Tourism Council,Washington DC,United States,yes,yes,yes,yes,UNEP and UNWTO; member companies; Rainforest Alliance
-tns,The Natural Step,The Natural Step,Stockholm,Sweden,,,,yes,The Natural Step
-natcap,Natural Capitalism,Rocky Mountain Institute,Basalt,United States,,,,yes,Rocky Mountain Institute
-pb,Planetary Boundaries,Stockholm Resilience Centre,Stockholm,Sweden,,,,yes,Stockholm Resilience Centre
-dough,Doughnut Economics,Doughnut Economics Action Lab,Oxford,United Kingdom,yes,,,yes,"Oxfam, DEAL, CET Amsterdam"
-pbb,Planetary Boundaries for Business,Kering,Paris,France,,,yes,yes,Kering; CISL
-sdpi,SDPI (UNRISD),UNRISD,Geneva,Switzerland,,yes,,,UNRISD
-circ,Circular Economy (Ellen MacArthur Foundation),Ellen MacArthur Foundation,Cowes,United Kingdom,,,yes,yes,"B&Q, BT, Cisco, National Grid and Renault; Ellen MacArthur Foundation"
-bs8001,BS 8001,BSI,London,United Kingdom,,yes,yes,,BSI
-i59000,ISO 59000 series,ISO,Geneva,Switzerland,,yes,yes,,ISO
-re100,RE100,Climate Group,London,United Kingdom,,,,yes,"Climate Group, CDP"
-gfanz,GFANZ,GFANZ secretariat,New York,United States,yes,yes,yes,,UNFCCC Race to Zero; Bloomberg and member banks
-iwa42,IWA 42 net zero guidelines,ISO,Geneva,Switzerland,,yes,yes,,ISO
-vcmi,VCMI Claims Code,VCMI,London,United Kingdom,yes,,yes,yes,Multi-stakeholder initiative of companies and civil society groups
+id,name,issuer,city,country,location_source,location_url,location_to_be_checked,state,business,civil_society,who_stands_behind_it
+g21,GRI Standards,Global Reporting Initiative,Amsterdam,Netherlands,,,,yes,yes,yes,UNEP; companies on its board; CERES and Tellus Institute
+cdsb,CDSB Framework,CDSB (hosted by CDP),London,United Kingdom,,,,,yes,yes,World Economic Forum; CDP
+iirc,Integrated Reporting Framework,International Integrated Reporting Council,London,United Kingdom,,,,,yes,yes,"Companies, investors and accountants on its council; A4S and GRI"
+tcfd,TCFD,Financial Stability Board,Basel,Switzerland,Research Organization Registry,https://ror.org/04041kj44,,yes,yes,,Financial Stability Board; Bloomberg and member companies
+sasb,SASB Standards,SASB Foundation,San Francisco,United States,Research Organization Registry,https://ror.org/04w96wv49,,,yes,yes,Non-profit foundation; Bloomberg on the business side
+issb,IFRS S1 and S2,IFRS Foundation,London,United Kingdom,,,,yes,yes,,IFRS Foundation
+tpt,TPT Framework,Transition Plan Taskforce,London,United Kingdom,,,,yes,,,UK Government
+nfrd,NFRD,European Commission,Brussels,Belgium,Research Organization Registry,https://ror.org/00k4n6c32,,yes,,,European Commission
+sfdr,SFDR,European Commission,Brussels,Belgium,Research Organization Registry,https://ror.org/00k4n6c32,,yes,,,European Commission
+tax,EU Taxonomy,European Commission,Brussels,Belgium,Research Organization Registry,https://ror.org/00k4n6c32,,yes,,,European Commission
+csrd,CSRD,European Commission,Brussels,Belgium,Research Organization Registry,https://ror.org/00k4n6c32,,yes,,,European Commission
+esrs,ESRS,EFRAG,Brussels,Belgium,,,,yes,yes,,"European Commission; EFRAG, whose members come from business and accounting"
+cdp,CDP,CDP,London,United Kingdom,,,,,,yes,CDP
+tnfd,TNFD,TNFD secretariat,London,United Kingdom,,,yes,yes,yes,yes,UNEP and UNDP; member companies; WWF and Global Canopy
+csa,S&P Global CSA,S&P Global,New York,United States,,,,,yes,,S&P Global
+ecov,EcoVadis,EcoVadis,Paris,France,,,,,yes,,EcoVadis
+sust,Sustainalytics ESG Risk Ratings,Morningstar Sustainalytics,Amsterdam,Netherlands,,,yes,,yes,,Morningstar
+msci,MSCI ESG Ratings,MSCI,New York,United States,,,,,yes,,MSCI
+ghgp,GHG Protocol,World Resources Institute,Washington DC,United States,Research Organization Registry,https://ror.org/047ktk903,,,yes,yes,WBCSD; WRI
+i14064,ISO 14064,ISO,Geneva,Switzerland,Research Organization Registry,https://ror.org/004s85t07,,yes,yes,,ISO
+pas2050,PAS 2050,BSI,London,United Kingdom,Research Organization Registry,https://ror.org/05sjz3b60,,yes,yes,,BSI; Carbon Trust
+pas2060,PAS 2060,BSI,London,United Kingdom,Research Organization Registry,https://ror.org/05sjz3b60,,yes,yes,,BSI
+i14067,ISO 14067,ISO,Geneva,Switzerland,Research Organization Registry,https://ror.org/004s85t07,,yes,yes,,ISO
+pcaf,PCAF Standard,PCAF secretariat,Utrecht,Netherlands,,,yes,,yes,,ASN Bank
+i14068,ISO 14068-1,ISO,Geneva,Switzerland,Research Organization Registry,https://ror.org/004s85t07,,yes,yes,,ISO
+lca,ISO 14040 and 14044,ISO,Geneva,Switzerland,Research Organization Registry,https://ror.org/004s85t07,,yes,yes,,ISO
+ncp,Natural Capital Protocol,Capitals Coalition,The Hague,Netherlands,,,yes,,yes,yes,"Capitals Coalition, whose members include both"
+aa1000,AA1000,AccountAbility,London,United Kingdom,,,yes,,,yes,AccountAbility
+isae3000,ISAE 3000,IAASB,New York,United States,,,,yes,yes,,IAASB
+isae3410,ISAE 3410,IAASB,New York,United States,,,,yes,yes,,IAASB
+issa5000,ISSA 5000,IAASB,New York,United States,,,,yes,yes,,IAASB
+bs,BS 7750,BSI,London,United Kingdom,Research Organization Registry,https://ror.org/05sjz3b60,,yes,yes,,BSI
+emas,EMAS,European Commission,Brussels,Belgium,Research Organization Registry,https://ror.org/00k4n6c32,,yes,,,European Commission
+i26,ISO 14001,ISO,Geneva,Switzerland,Research Organization Registry,https://ror.org/004s85t07,,yes,yes,,ISO
+i50001,ISO 50001,ISO,Geneva,Switzerland,Research Organization Registry,https://ror.org/004s85t07,,yes,yes,,ISO
+i20121,ISO 20121,ISO,Geneva,Switzerland,Research Organization Registry,https://ror.org/004s85t07,,yes,yes,,ISO
+i45001,ISO 45001,ISO,Geneva,Switzerland,Research Organization Registry,https://ror.org/004s85t07,,yes,yes,,ISO
+angel,Blue Angel,RAL for the German government,Bonn,Germany,,,,yes,,,German government
+swan,Nordic Swan,Nordic Council of Ministers,Copenhagen,Denmark,,,,yes,,,Nordic Council of Ministers
+euel,EU Ecolabel,European Commission,Brussels,Belgium,Research Organization Registry,https://ror.org/00k4n6c32,,yes,,,European Commission
+gk,Green Key,Foundation for Environmental Education,Copenhagen,Denmark,"Il Sole 24 Ore, 2026",https://en.ilsole24ore.com/art/blue-flag-beaches-rise-257-liguria-heads-AIF4pK4C,,,,yes,FEE
+i14020,ISO 14020 series,ISO,Geneva,Switzerland,Research Organization Registry,https://ror.org/004s85t07,,yes,yes,,ISO
+c2c,Cradle to Cradle Certified,Cradle to Cradle Products Innovation Institute,San Francisco,United States,,,yes,,,yes,C2C Products Innovation Institute
+fair,Fairtrade,Fairtrade International,Bonn,Germany,,,,,,yes,Fairtrade International
+ra,Rainforest Alliance,Rainforest Alliance,New York,United States,Research Organization Registry,https://ror.org/0109e8m16,,,,yes,Rainforest Alliance
+fsc,FSC,FSC International,Bonn,Germany,,,,,yes,yes,"Economic, social and environmental chambers; WWF among the founders"
+msc,MSC,Marine Stewardship Council,London,United Kingdom,Research Organization Registry,https://ror.org/047kbbm64,,,yes,yes,Unilever; WWF
+pefc,PEFC,PEFC Council,Geneva,Switzerland,,,,,yes,,PEFC Council
+breeam,BREEAM,BRE,Watford,United Kingdom,Research Organization Registry,https://ror.org/02fmkev06,,,yes,,BRE
+leed,LEED,US Green Building Council,Washington DC,United States,Research Organization Registry,https://ror.org/00h6vxx49,,,yes,yes,"USGBC, a non-profit with company members"
+well,WELL,International WELL Building Institute,New York,United States,,,,,yes,,IWBI
+bc,B Corp,B Lab,Philadelphia,United States,,,yes,,,yes,B Lab
+sbti,SBTi,Science Based Targets initiative,London,United Kingdom,,,,yes,yes,yes,"UN Global Compact and its company members; CDP, WRI and WWF"
+sbtn,SBTN,Science Based Targets Network,New York,United States,,,yes,,yes,yes,"Global Commons Alliance, with companies in its pilot groups"
+ungc,UN Global Compact,UN Global Compact,New York,United States,Research Organization Registry,https://ror.org/04bxcqt73,,yes,yes,,United Nations; member companies
+sdgs,SDGs,United Nations,New York,United States,Research Organization Registry,https://ror.org/006kxhp52,,yes,,,United Nations
+sdgc,SDG Compass,"GRI, UN Global Compact and WBCSD",New York,United States,,,yes,yes,yes,yes,UN Global Compact; WBCSD; GRI
+oecd,OECD MNE Guidelines,OECD,Paris,France,Research Organization Registry,https://ror.org/0438wbg98,,yes,,,OECD
+ungps,UN Guiding Principles,UN Human Rights Office,Geneva,Switzerland,,,,yes,,,United Nations
+csddd,CSDDD,European Commission,Brussels,Belgium,Research Organization Registry,https://ror.org/00k4n6c32,,yes,,,European Commission
+bs8900,BS 8900,BSI,London,United Kingdom,Research Organization Registry,https://ror.org/05sjz3b60,,yes,yes,,BSI
+i26000,ISO 26000,ISO,Geneva,Switzerland,Research Organization Registry,https://ror.org/004s85t07,,yes,yes,yes,ISO; written by six stakeholder groups that included labor and NGOs
+i20400,ISO 20400,ISO,Geneva,Switzerland,Research Organization Registry,https://ror.org/004s85t07,,yes,yes,,ISO
+gstc,GSTC Criteria,Global Sustainable Tourism Council,Washington DC,United States,,,yes,yes,yes,yes,UNEP and UNWTO; member companies; Rainforest Alliance
+tns,The Natural Step,The Natural Step,Stockholm,Sweden,Research Organization Registry,https://ror.org/00m3nhd65,,,,yes,The Natural Step
+natcap,Natural Capitalism,Rocky Mountain Institute,Basalt,United States,Research Organization Registry,https://ror.org/03anfar33,,,,yes,Rocky Mountain Institute
+pb,Planetary Boundaries,Stockholm Resilience Centre,Stockholm,Sweden,Research Organization Registry,https://ror.org/0145rpw38,,,,yes,Stockholm Resilience Centre
+dough,Doughnut Economics,Doughnut Economics Action Lab,Oxford,United Kingdom,,,yes,,,yes,"Oxfam, DEAL, CET Amsterdam"
+pbb,Planetary Boundaries for Business,Kering,Paris,France,,,,,yes,yes,Kering; CISL
+sdpi,SDPI (UNRISD),UNRISD,Geneva,Switzerland,Research Organization Registry,https://ror.org/00rs5qv51,,yes,,,UNRISD
+circ,Circular Economy (Ellen MacArthur Foundation),Ellen MacArthur Foundation,Cowes,United Kingdom,Research Organization Registry,https://ror.org/027nzpm35,,,yes,yes,"B&Q, BT, Cisco, National Grid and Renault; Ellen MacArthur Foundation"
+bs8001,BS 8001,BSI,London,United Kingdom,Research Organization Registry,https://ror.org/05sjz3b60,,yes,yes,,BSI
+i59000,ISO 59000 series,ISO,Geneva,Switzerland,Research Organization Registry,https://ror.org/004s85t07,,yes,yes,,ISO
+re100,RE100,Climate Group,London,United Kingdom,,,,,,yes,"Climate Group, CDP"
+gfanz,GFANZ,GFANZ secretariat,New York,United States,,,yes,yes,yes,,UNFCCC Race to Zero; Bloomberg and member banks
+iwa42,IWA 42 net zero guidelines,ISO,Geneva,Switzerland,Research Organization Registry,https://ror.org/004s85t07,,yes,yes,,ISO
+vcmi,VCMI Claims Code,VCMI,London,United Kingdom,,,yes,,yes,yes,Multi-stakeholder initiative of companies and civil society groups
+king,King Code on Corporate Governance (South Africa),Institute of Directors in South Africa,Johannesburg,South Africa,,,,,yes,,"Institute of Directors in South Africa, a body of company directors"
+incsr,"Companies Act 2013, Section 135 (India)",Ministry of Corporate Affairs,New Delhi,India,Research Organization Registry,https://ror.org/05ecw4k09,,yes,,,Government of India
+pojk,POJK 51 on sustainable finance (Indonesia),Otoritas Jasa Keuangan,Jakarta,Indonesia,Research Organization Registry,https://ror.org/03f1asf06,,yes,,,Indonesia's financial regulator
+brsr,Business Responsibility and Sustainability Report (India),Securities and Exchange Board of India,Mumbai,India,,,,yes,,,India's securities regulator
+eiti,EITI Standard,EITI International Secretariat,Oslo,Norway,,,,yes,yes,yes,"Governments, oil, gas and mining companies, and civil society groups, all with seats on its board"
+i37120,ISO 37120,ISO,Geneva,Switzerland,Research Organization Registry,https://ror.org/004s85t07,,yes,yes,,ISO
+kld,KLD ratings,KLD Research & Analytics,Boston,United States,,,,,yes,,KLD Research & Analytics
+refi,LSEG ESG Scores,London Stock Exchange Group,London,United Kingdom,,,,,yes,,London Stock Exchange Group
+blmesg,Bloomberg ESG Disclosure Scores,Bloomberg,New York,United States,,,,,yes,,Bloomberg
+proper,PROPER (Indonesia),Ministry of Environment of Indonesia,Jakarta,Indonesia,,,,yes,,,Indonesia's environment ministry
+ftse,FTSE4Good Index Series,FTSE Russell,London,United Kingdom,,,,,yes,,"FTSE Russell, part of London Stock Exchange Group"
+ise,Corporate Sustainability Index ISE B3 (Brazil),B3,São Paulo,Brazil,,,,yes,yes,yes,"B3, the Brazilian exchange; the International Finance Corporation paid for its design; a business school, FGV, designed it"
+srik,SRI-KEHATI Index (Indonesia),KEHATI Foundation,Jakarta,Indonesia,,,,,yes,yes,"KEHATI, a biodiversity foundation; the Indonesia Stock Exchange"
+bist,BIST Sustainability Index (Türkiye),Borsa İstanbul,Istanbul,Türkiye,,,,yes,yes,,"Borsa İstanbul, an exchange owned mostly by the state's wealth fund"
+uigm,UI GreenMetric World University Rankings,Universitas Indonesia,Depok,Indonesia,Research Organization Registry,https://ror.org/0116zj450,,,,yes,Universitas Indonesia
+their,THE Impact Rankings,Times Higher Education,London,United Kingdom,,,,,yes,,Times Higher Education
+vcs,Verified Carbon Standard,Verra,Washington DC,United States,,,,,yes,yes,"Climate Group; the International Emissions Trading Association, WBCSD and World Economic Forum on the business side"
+iapb,IAPB Framework for biodiversity credits,International Advisory Panel on Biodiversity Credits,Paris,France,,,yes,yes,yes,yes,"UK and French governments; panel members from business, science and NGOs"
+epd,Environmental Product Declarations (ISO 14025),ISO,Geneva,Switzerland,Research Organization Registry,https://ror.org/004s85t07,,yes,yes,,ISO
+pef,Product Environmental Footprint,European Commission,Brussels,Belgium,Research Organization Registry,https://ror.org/00k4n6c32,,yes,,,European Commission
+ecofp,Ecological Footprint,Global Footprint Network,Oakland,United States,,,,,,yes,Global Footprint Network; started at the University of British Columbia
+chsb,Cornell Hotel Sustainability Benchmarking Index,Cornell Center for Hospitality Research,Ithaca,United States,Research Organization Registry,https://ror.org/05bnh6r87,,,yes,yes,Greenview and the hotel companies that send data; Cornell University
+ohsas,OHSAS 18001,BSI,London,United Kingdom,Research Organization Registry,https://ror.org/05sjz3b60,,yes,yes,,"BSI, for a group of standards bodies and certifiers"
+estar,ENERGY STAR,US Environmental Protection Agency,Washington DC,United States,Research Organization Registry,https://ror.org/03tns0030,,yes,,,US Environmental Protection Agency
+oeko,OEKO-TEX,OEKO-TEX Association,Zurich,Switzerland,,,,,yes,,An association of textile testing institutes
+rspo,RSPO,Roundtable on Sustainable Palm Oil,Kuala Lumpur,Malaysia,,,,,yes,yes,"Growers, traders, manufacturers, retailers and banks; WWF and other NGOs"
+ispo,Indonesian Sustainable Palm Oil,Ministry of Agriculture of Indonesia,Jakarta,Indonesia,,,,yes,,,Government of Indonesia
+iscc,ISCC PLUS,ISCC System,Cologne,Germany,,,,,yes,yes,"An association of producers, traders and users, with NGO and research members"
+ggap,GLOBALG.A.P.,FoodPLUS,Cologne,Germany,,,,,yes,,Retailers and farm suppliers
+vietgap,VietGAP,Ministry of Agriculture and Environment of Vietnam,Hanoi,Vietnam,Research Organization Registry,https://ror.org/05ep65r25,,yes,,,Government of Vietnam
+usdaorg,USDA Organic,US Department of Agriculture,Washington DC,United States,Research Organization Registry,https://ror.org/01na82s61,,yes,,,US Department of Agriculture
+euorg,EU organic label,European Commission,Brussels,Belgium,Research Organization Registry,https://ror.org/00k4n6c32,,yes,,,European Commission
+casbee,CASBEE,Institute for Built Environment and Carbon Neutral for SDGs,Tokyo,Japan,Research Organization Registry,https://ror.org/00k0q6e68,,yes,yes,yes,"A committee of government, industry and universities"
+passive,Passive House,Passive House Institute,Darmstadt,Germany,Research Organization Registry,https://ror.org/00p2sbg88,,,,yes,"Passive House Institute, an independent research institute"
+gstar,Green Star (Australia),Green Building Council of Australia,Sydney,Australia,Research Organization Registry,https://ror.org/04pf92341,,,yes,yes,"Green Building Council of Australia, a non-profit with company members"
+gmark,Green Mark (Singapore),Building and Construction Authority,Singapore,Singapore,Research Organization Registry,https://ror.org/036ve4657,,yes,,,Singapore's building regulator
+dgnb,DGNB System,German Sustainable Building Council,Stuttgart,Germany,,,,,yes,yes,"German Sustainable Building Council, a non-profit with company members"
+gbi,Green Building Index (Malaysia),Greenbuildingindex,Kuala Lumpur,Malaysia,,,,,yes,,Malaysia's associations of architects and consulting engineers
+greenship,Greenship (Indonesia),Green Building Council Indonesia,Jakarta,Indonesia,,,,,yes,yes,"Green Building Council Indonesia, a non-profit with company members"
+beam,BEAM Plus (Hong Kong),BEAM Society,Hong Kong,China,Research Organization Registry,https://ror.org/01n6k5w94,,,yes,yes,"BEAM Society and the Hong Kong Green Building Council, non-profits with company members"
+sa8000,SA8000,Social Accountability International,New York,United States,,,,,,yes,Social Accountability International
+biohot,BIO HOTELS,BIO HOTELS association,Nassereith,Austria,,,yes,,yes,,An association of organic hotels
+darksky,DarkSky Approved Lodging,DarkSky International,Tucson,United States,,,,,,yes,DarkSky International
+gsign,GreenSign Hotel,GreenSign Institut,Berlin,Germany,"GSTC, recognized standards for hotels",https://www.gstc.org/criteres-gstc/gstc-recognized-standards-for-hotels/?lang=fr,,,yes,,GreenSign Institut
+gpearl,Green Pearls,Green Pearls GmbH,Berlin,Germany,,,yes,,yes,,Green Pearls GmbH
+tlife,Travelife for Accommodation,Travelife Ltd,London,United Kingdom,,,,,yes,,"Travelife Ltd, set up by the UK travel association ABTA"
+biosph,Biosphere Tourism,Responsible Tourism Institute,Barcelona,Spain,,,yes,,,yes,Responsible Tourism Institute
+earthc,EarthCheck Company Standard,EarthCheck Pty Ltd,Brisbane,Australia,,,,,yes,,EarthCheck Pty Ltd
+ecoaus,ECO Certification (Ecotourism Australia),Ecotourism Australia,Brisbane,Australia,,,,,yes,yes,"Ecotourism Australia, a non-profit with company members"
+gtour,Green Tourism,Green Tourism,Perth,United Kingdom,,,,,,yes,"Green Tourism, a not-for-profit company"
+gglobe,Green Globe,Green Certification Inc.,Los Angeles,United States,,,yes,,yes,,Green Globe; started by the World Travel & Tourism Council
+gts,Good Travel Seal,Green Destinations,Warmond,Netherlands,"Travalyst list of certifications, May 2026",https://travalyst.org/wp-content/uploads/2024/04/Travalyst-Certifications-2-List-010526.pdf,,,,yes,Green Destinations
+blue,The Blue Standard,Oceanic Global Foundation,New York,United States,,,yes,,,yes,Oceanic Global Foundation
+tcert,TourCert,TourCert,Stuttgart,Germany,,,,,,yes,"TourCert, a non-profit started by church, nature and education groups"
+tsca,TSCA Tourism Business Standard,Tourism Sustainability Certifications Alliance,Berlin,Germany,,,yes,,yes,,An alliance of tourism certifiers
+bflag,Blue Flag,Foundation for Environmental Education,Copenhagen,Denmark,"Il Sole 24 Ore, 2026",https://en.ilsole24ore.com/art/blue-flag-beaches-rise-257-liguria-heads-AIF4pK4C,,,,yes,FEE
+rcare,Responsible Care,International Council of Chemical Associations,Brussels,Belgium,,,yes,,yes,,Chemical industry associations
+gme,Green Marine Europe,Green Marine Europe,Biarritz,France,,,,,yes,yes,Surfrider Foundation Europe; Green Marine and its shipping members
+nzmh,Net Zero Methodology for Hotels,World Sustainable Hospitality Alliance,London,United Kingdom,,,yes,,yes,,"World Sustainable Hospitality Alliance, World Travel & Tourism Council, Pacific Asia Travel Association and Greenview"
+mdgs,Millennium Development Goals,United Nations,New York,United States,Research Organization Registry,https://ror.org/006kxhp52,,yes,,,United Nations
+prme,PRME,PRME Secretariat,New York,United States,,,,yes,,yes,UN Global Compact; associations of business schools
+pri,Principles for Responsible Investment,PRI Association,London,United Kingdom,,,,yes,yes,,UNEP Finance Initiative and UN Global Compact; the investors who sign
+equator,Equator Principles,Equator Principles Association,London,United Kingdom,,,yes,,yes,,The banks that adopt them
+ukmsa,UK Modern Slavery Act,Home Office,London,United Kingdom,Research Organization Registry,https://ror.org/00y81cg83,,yes,,,UK Government
+lksg,German Supply Chain Act,Federal Ministry of Labour and Social Affairs,Berlin,Germany,Research Organization Registry,https://ror.org/036e5c451,,yes,,,German government
+eutr,EU Timber Regulation,European Commission,Brussels,Belgium,Research Organization Registry,https://ror.org/00k4n6c32,,yes,,,European Commission
+eudr,EU Deforestation Regulation,European Commission,Brussels,Belgium,Research Organization Registry,https://ror.org/00k4n6c32,,yes,,,European Commission
+gcet,Global Code of Ethics for Tourism,UN Tourism,Madrid,Spain,,,,yes,,,UN Tourism
+eut2030,European Agenda for Tourism 2030,Council of the European Union,Brussels,Belgium,,,,yes,,,Council of the European Union
+glasgow,Glasgow Declaration on Climate Action in Tourism,UN Tourism,Madrid,Spain,,,,yes,yes,yes,UN Tourism and UNEP; tourism companies and NGOs behind Tourism Declares
+earthch,Earth Charter,Earth Charter International,San José,Costa Rica,,,,,,yes,Earth Charter International

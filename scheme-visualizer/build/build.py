@@ -32,6 +32,11 @@ NO_BASIS_JOBS = {"Certification", "Accounting protocol", "Management system",
 DESCENT = ("Merged into", "Replaced by", "Handed over to", "Basis for")
 RELIANCE = ("Required or used by", "Aligned with")
 LINK_TYPES = DESCENT + RELIANCE + ("Rival of",)
+GROUP_OF = {"Government": "State", "Intergovernmental": "State", "Regulator": "State",
+            "Independent standard setter": "Standard setter", "Multi-stakeholder": "Multi-stakeholder",
+            "NGO": "Civil society", "Academic": "Civil society", "Company": "Business", "Industry association": "Business"}
+ENOUGH_PAPERS = 100  # articles that must name a scheme for it to get in on papers alone
+EARLY = 3            # years before a scheme began in which an article may already discuss it
 BODIES = {"vrf": dict(name="Value Reporting Foundation", short="VRF", year=2021, ended=2022,
                       status="Merged into the IFRS Foundation 2022")}  # links pass through it, but it is not a scheme
 
@@ -56,6 +61,9 @@ def load():
         s.update(status=r["status"], family=r["family"], superfamily=r["superfamily"],
                  decade=f"{int(r['year']) // 10 * 10}s",
                  alive="Active" if r["status"] == "Active" else "Absorbed or ended", sym=r["symbol"])
+        if s["issuer"] not in GROUP_OF:
+            stop(f"{s['name']} has an unknown kind of issuer: {s['issuer']}.")
+        s["issuerGroup"] = GROUP_OF[s["issuer"]]
         if r["ended"]:
             s["ended"] = int(r["ended"])
         if r["wheel_name"]:
@@ -111,6 +119,68 @@ def load():
         if i not in by_id:
             stop(f"organizations.csv names an unknown scheme: {i}.")
     return schemes, by_id, versions, several, links, ties
+
+
+def papers(by_id):
+    """Articles that name each scheme, by year, from tools/paper_counts.py."""
+    now, by_year = int(json.loads((SRC / "about.json").read_text(encoding="utf-8"))["released"][:4]), {}
+    for r in table("papers.csv"):
+        i, y = r["id"], int(r["year"])
+        # OpenAlex holds a few articles dated in the future, and an article long before a scheme began is a false match
+        if y <= now and (i not in by_id or y >= by_id[i]["year"] - EARLY):
+            by_year.setdefault(i, {})[y] = int(r["papers"])
+    checks = table("paper_checks.csv")
+    return by_year, {r["id"]: sum(by_year.get(r["id"], {}).values()) for r in checks}, max(r["counted"] for r in checks)
+
+
+def inclusion(by_id, links, totals):
+    """Why each scheme is in: studied, named in enough papers, or a direct relative of one that is."""
+    studied = {r["id"]: r["study"] for r in table("studied.csv")}
+    kept = {i for i, v in studied.items() if v.startswith("Kept")}
+    why = {}
+    for i in by_id:
+        if i in studied and i not in kept:
+            why[i] = ("Studied", studied[i])
+        elif totals.get(i, 0) >= ENOUGH_PAPERS:
+            why[i] = ("Papers", f"Named in {totals[i]:,} articles")
+    kin = [(l["a"], l["b"]) for l in links if l["t"] in DESCENT and not l["_partial"]]
+    inside, grew = dict.fromkeys(why), True
+    while grew:
+        grew = False
+        for a, b in kin + [(b, a) for a, b in kin]:
+            if a in inside and b not in inside:
+                inside[b], grew = a, True
+    for i in by_id:
+        if i not in why and i in inside:
+            a = inside[i]
+            why[i] = ("Lineage", f"Direct relative of {BODIES[a]['name'] if a in BODIES else by_id[a]['name']}")
+        elif i not in why and i in kept:
+            why[i] = ("Kept", "On the site since version 1.0")
+        elif i not in why:
+            stop(f"{by_id[i]['name']} meets none of the three tests for inclusion.")
+        elif i in kept:
+            stop(f"{by_id[i]['name']} now meets a test, so take it out of the kept rows in studied.csv.")
+    return why
+
+
+def screening(by_id, why, totals):
+    """Every scheme that was considered, with the decision and the reason."""
+    outside = {r["id"]: r["reason"] for r in table("out_of_scope.csv")}
+    rows = []
+    for r in table("paper_queries.csv"):
+        i, n = r["id"], totals.get(r["id"], 0)
+        if i in by_id:
+            rows.append([i, by_id[i]["name"], n, "In", *why[i]])
+        elif i in outside:
+            rows.append([i, r["name"], n, "Out", "Out of scope", outside[i]])
+        elif n >= ENOUGH_PAPERS:
+            stop(f"{r['name']} is named in {n} articles, so add it to schemes.csv or explain it in out_of_scope.csv.")
+        else:
+            rows.append([i, r["name"], n, "Out", "Too few papers", f"Fewer than {ENOUGH_PAPERS} articles, and not studied or directly related"])
+    missing = set(by_id) - {r[0] for r in rows}
+    if missing:
+        stop(f"paper_queries.csv has no search for {', '.join(sorted(missing))}.")
+    return sorted(rows, key=lambda r: (r[3], -r[2]))
 
 
 def unique(items):
@@ -313,6 +383,24 @@ def on_maps(places, maps):
     return out
 
 
+def used_where(by_id, maps):
+    """Use by country, for the schemes whose issuers publish it."""
+    at, out = maps["world"]["at"], []
+    counts = {}
+    for r in table("use_by_country.csv"):
+        if r["country"] not in at:
+            stop(f"map.json has no position for {r['country']}.")
+        counts.setdefault(r["id"], []).append([r["country"], int(r["number"])])
+    for r in table("use_by_country_sources.csv"):
+        if r["id"] not in by_id:
+            stop(f"use_by_country_sources.csv names an unknown scheme: {r['id']}.")
+        out.append(dict(id=r["id"], unit=r["unit"], total=int(r["total"]), q=r["qualifier"], at=r["as_of"], s=r["source"],
+                        u=r["url"], note=r["note"], by=sorted(counts.pop(r["id"]), key=lambda x: -x[1])))
+    if counts:
+        stop(f"use_by_country_sources.csv has no source for {', '.join(counts)}.")
+    return out
+
+
 def makers_and_users(by_id):
     """Who stands behind each scheme, where its issuer sits and how widely it is used."""
     maps = json.loads((SRC / "map.json").read_text(encoding="utf-8"))
@@ -332,11 +420,13 @@ def makers_and_users(by_id):
         use.append(dict(id=r["id"], n=int(r["number"]), q=r["qualifier"], unit=r["unit"], g=r["group"], k=r["kind"],
                         at=r["as_of"], s=r["source"], u=r["url"], note=r["note"]))
     corners = ("state", "business", "civil_society")
+    shown = {r["country"] for r in table("use_by_country.csv")} | {r["country"] for r in issuers.values()}
     return dict(
         gov={i: dict(z="".join(k for k, c in zip("SBC", corners) if r[c] == "yes"), ss=r["standard_setter"] == "yes", who=r["who"])
              for i, r in behind.items()},
-        iss={i: dict(i=r["issuer"], c=r["city"], k=r["country"], check=r["check"] == "yes", note=r["note"]) for i, r in issuers.items()},
-        places=places, map={k: maps[k] for k in ("world", "europe")}, use=use), behind, issuers
+        iss={i: dict(i=r["issuer"], c=r["city"], k=r["country"], check=r["check"] == "yes", note=r["note"], s=r["source"], u=r["url"])
+             for i, r in issuers.items()},
+        places=places, map=dict(maps, world=dict(maps["world"], at={k: v for k, v in maps["world"]["at"].items() if k in shown})), use=use, used=used_where(by_id, maps)), behind, issuers
 
 
 def public(x):
@@ -357,18 +447,31 @@ def luminance(color):
 
 
 def palette():
-    """CSS variables for the six materiality colors, and for text placed on top of them."""
-    colors = json.loads((SRC / "palette.json").read_text(encoding="utf-8"))
+    """CSS variables for every color set in palette.json, and for text placed on top of each color."""
+    sets = json.loads((SRC / "palette.json").read_text(encoding="utf-8"))
     dark, light, css = "#0d1416", "#ffffff", []
 
     def text_on(fill, a, b):
         contrast = lambda x: (max(luminance(x), luminance(fill)) + .05) / (min(luminance(x), luminance(fill)) + .05)
         return a if contrast(a) >= contrast(b) else b
 
-    for k, c in colors.items():
-        css.append(f"--{k}:light-dark({c['light']},{c['dark']})")
-        css.append(f"--o{k}:light-dark({text_on(c['light'], light, '#14161a')},{text_on(c['dark'], '#e6ecee', dark)})")
-    return ";".join(css) + ";", {k: c["light"] for k, c in colors.items()}
+    for group in sets.values():
+        for _, _, k, on_light, on_dark in group["items"]:
+            css.append(f"--{k}:light-dark({on_light},{on_dark})")
+            css.append(f"--o{k}:light-dark({text_on(on_light, light, '#14161a')},{text_on(on_dark, '#e6ecee', dark)})")
+    modes = {m: dict(label=g["label"], items=[i[:3] for i in g["items"]]) for m, g in sets.items()}
+    plain = {m: {i[0]: [i[3], i[4]] for i in g["items"]} for m, g in sets.items()}  # light and dark
+    return ";".join(css) + ";", plain, modes
+
+
+PAGES = (("", "5vw"), ("schemes", "4vw"), ("wheel", "4vw"), ("periodic-table", "2vw"), ("family-trials", "5vw"),
+         ("prototypes", "5vw"), ("genealogy", "4vw"), ("makers-and-users", "5vw"))
+MONTHS = "January February March April May June July August September October November December".split()
+
+
+def long_date(iso):
+    y, m, d = iso.split("-")
+    return f"{int(d)} {MONTHS[int(m) - 1]} {y}"
 
 
 WORDS = ("Zero One Two Three Four Five Six Seven Eight Nine Ten Eleven Twelve Thirteen Fourteen Fifteen Sixteen "
@@ -387,10 +490,12 @@ def citation(about, counts):
     files = {"sustainability-scheme-codebook.xlsx": "Master workbook with the codebook, coding, links, makers and adoption figures",
              "codebook.csv": "Definition and allowed values of every field", "schemes.csv": "One row per scheme with every coded trait", "links.csv": "One row per link between schemes, with source",
              "makers.csv": "Issuer, location and kinds of body behind each scheme", "adoption.csv": "Published user counts, with date and source",
+             "use-by-country.csv": "Use by country for the schemes that publish it", "articles-by-year.csv": "Articles in OpenAlex that name each scheme, by year",
+             "screening.csv": "Every scheme considered, with the decision and the reason", "open-questions.csv": "Codes that still need a decision or a source",
              "scheme-data.json": "The full dataset behind the charts"}
     kinds = {".csv": "text/csv", ".json": "application/json", ".xlsx": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet"}
     card = {"@context": "https://schema.org", "@type": "Dataset", "name": a["title"], "description": about_it, "url": a["url"],
-            "version": a["version"], "datePublished": a["released"], "isAccessibleForFree": True, "inLanguage": "en", "keywords": a["keywords"],
+            "version": a["version"], "datePublished": a["released"], "isAccessibleForFree": True, "inLanguage": "en", "license": "https://creativecommons.org/licenses/by/4.0/", "keywords": a["keywords"],
             "creator": {"@type": "Person", "givenName": a["given"], "familyName": a["family"], "name": f"{a['given']} {a['family']}",
                         "identifier": f"https://orcid.org/{a['orcid']}", "affiliation": {"@type": "Organization", "name": a["affiliation"]}},
             "distribution": [{"@type": "DataDownload", "name": f, "description": d, "encodingFormat": kinds[Path(f).suffix],
@@ -404,15 +509,49 @@ def citation(about, counts):
     cff = "\n".join(["cff-version: 1.2.0", "message: If you use this dataset or its charts, please cite it as below.", "type: dataset",
                      f"title: {a['title']}", f"abstract: {q(about_it)}", "authors:", f"  - family-names: {a['family']}",
                      f"    given-names: {a['given']}", f"    orcid: {q('https://orcid.org/' + a['orcid'])}", f"    affiliation: {a['affiliation']}",
-                     f"version: {q(a['version'])}", f"date-released: {q(a['released'])}", f"url: {q(a['url'])}", "keywords:"]
+                     f"version: {q(a['version'])}", f"date-released: {q(a['released'])}", f"url: {q(a['url'])}", "license: CC-BY-4.0", "keywords:"]
                     + [f"  - {k}" for k in a["keywords"]]) + "\n"
     return {"__APA__": apa, "__BIBTEX__": esc(bib), "__CITE_META__": meta, "__ORCID__": a["orcid"], "__CODE_URL__": a["code"]}, cff
 
 
-def back_link(gutter):
-    return ('<body>\n<div class="sv-back" style="padding:12px max(' + gutter + ',16px);border-bottom:1px solid '
-            'var(--rule,#d9dde0);font:15px Inter,system-ui,sans-serif"><a href="../" style="color:var(--acc,#0b5d63);'
-            'text-decoration:none;display:inline-block;padding:6px 0">&larr; Sustainability Scheme Visualizer</a></div>')
+def menu(views, root, page):
+    """The view menu in the top bar."""
+    groups = [("Overview", [views["overview"]])] + [(g["name"], g["views"]) for g in views["groups"]]
+    link = lambda v: f'<a href="{root}{v[0]}"{" aria-current=page" if v[0] == page + "/" else ""}>{markup.escape(v[2])}</a>'
+    return "".join(f"<div><b>{markup.escape(name)}</b>{''.join(map(link, vs))}</div>" for name, vs in groups)
+
+
+def cards(views):
+    """The view cards on the landing page."""
+    esc = markup.escape
+    card = lambda v: (f'<a class="card" href="{v[0]}"><img src="img/{v[1]}.jpg" alt="{esc(v[2])} preview" width="640" height="400" loading="lazy">'
+                      f'<div class="t"><span class="form">{esc(v[3])}</span><h3>{esc(v[2])}</h3><p>{esc(v[4])}</p><span class="go">Open view &rarr;</span></div></a>')
+    return "\n".join(f'<section class="band group"><div class="wrap"><h2>{esc(g["title"])}</h2><p class="q">{esc(g["text"])}</p>'
+                     f'<div class="cards">{"".join(map(card, g["views"]))}</div></div></section>' for g in views["groups"])
+
+
+def search_index(schemes, versions, issuers, modes):
+    """What the search and the color switch need to know about each scheme."""
+    other = {r["id"]: r["other_names"] for r in table("aliases.csv")}
+    place = {m: {i[0]: n for n, i in enumerate(g["items"])} for m, g in modes.items()}
+    rows = [[s["id"], s["short"], s["name"], s["year"], s["family"], f"{other.get(s['id'], '')}; {issuers[s['id']]['issuer']}"]
+            + [place[m][s[m]] for m in modes] for s in schemes]
+    ids = {s["id"] for s in schemes}
+    return rows, {v["id"]: [v["scheme"], v["m"]] for v in versions if v["id"] not in ids}
+
+
+def in_head(about, page, html):
+    """Icon and link preview tags."""
+    title = re.search(r"<title>(.*?)</title>", html).group(1)
+    text = re.search(r'<meta name="description" content="(.*?)">', html).group(1)
+    root, site = "../" if page else "", about["url"]
+    full = title if not page else f"{title} | {about['title']}"
+    return (f'<link rel="icon" href="{root}img/icon.svg" type="image/svg+xml">\n<link rel="apple-touch-icon" href="{root}img/icon.png">\n'
+            f'<meta property="og:type" content="website">\n<meta property="og:site_name" content="{about["title"]}">\n'
+            f'<meta property="og:title" content="{full}">\n<meta property="og:description" content="{text}">\n'
+            f'<meta property="og:url" content="{site}{page + "/" if page else ""}">\n<meta property="og:image" content="{site}img/preview.png">\n'
+            f'<meta property="og:image:width" content="1200">\n<meta property="og:image:height" content="630">\n'
+            f'<meta property="og:image:alt" content="The wheel of sustainability schemes">\n<meta name="twitter:card" content="summary_large_image">\n</head>')
 
 
 def finished(page, html):
@@ -436,6 +575,7 @@ def write_csv(path, head, rows):
 
 
 def main():
+    about = json.loads((SRC / "about.json").read_text(encoding="utf-8"))
     schemes, by_id, versions, several, links, ties = load()
     parents, cites, uses = descent_and_reliance(links)
     tree, order, xy, share = likeness(schemes)
@@ -444,38 +584,89 @@ def main():
                 mds=xy, mdsVar=share, key=dichotomous_key(schemes))
     rim, rim_ties = wheel(schemes, versions, several, links, parents, uses)
     makers, behind, issuers = makers_and_users(by_id)
+    by_year, totals, counted = papers(by_id)
+    why = inclusion(by_id, links, totals)
+    screened = screening(by_id, why, totals)
+    makers["papers"] = {i: by_year.get(i, {}) for i in by_id}
+    official = {r["id"]: r for r in table("official.csv")}
+    if set(official) != set(by_id):
+        stop(f"official.csv must have one row per scheme. Check {', '.join(sorted(set(official) ^ set(by_id)))}.")
+    questions = {}
+    for r in table("open_questions.csv"):
+        if r["id"] not in by_id:
+            stop(f"open_questions.csv names an unknown scheme: {r['id']}.")
+        questions.setdefault(r["id"], []).append([r["field"], r["question"]])
+    profiles = {i: dict(why=why[i], site=[official[i]["site"], official[i]["url"]], q=questions.get(i, []),
+                        org=[o for o, s in ties if s == i]) for i in by_id}
 
     hover = (TPL / "hover.js").read_text(encoding="utf-8")
     plain = hover
     for k, v in BASIS.items():  # the periodic table shows the names without the letters
         plain = plain.replace(f"{k}:'{k} {v.lower()}'", f"{k}:'{v}'")
-    css, light = palette()
-    landing = (TPL / "landing.html").read_text(encoding="utf-8")
-    views = 1 + len(re.findall(r"^\s+\['[^']+','[\w-]+',", landing, re.M))  # the wheel plus every card
+    css, colors, modes = palette()
+    index, version_of = search_index(schemes, versions, issuers, modes)
+    views = json.loads((SRC / "views.json").read_text(encoding="utf-8"))
+    n_views = 1 + sum(len(g["views"]) for g in views["groups"])
     alone = len(schemes) - sum(len(c[k]["same"]) for c in data["key"] for k in ("da", "db") if "same" in c[k])
+    reasons = Counter(w[0] for w in why.values())
     counts = {"SCHEMES": len(schemes), "VERSIONS": len(versions), "FAMILIES": len({s["family"] for s in schemes}),
               "KEYED": alone, "NOBASIS": sum(s["materiality"] == "X" for s in schemes), "LINKS": len(links),
               "CONFIRMED": sum(l["c"] == "Confirmed" for l in links), "PARTLY": sum(l["c"] != "Confirmed" for l in links),
-              "VIEWS": views, "ADOPTION": len(makers["use"])}
-    cite, cff = citation(json.loads((SRC / "about.json").read_text(encoding="utf-8")), counts)
-    fill = {"__DATA__": js(data), "__HOVER__": hover, "__TREE__": js(rim), "__LINKS__": js(rim_ties),
-            "__P__": js(timeline(by_id, versions, several, links)), "__MAKERS__": js(makers), "__PALETTE__": css, "__BASIS_JS__": js(light),
-            "__VIEWS__": WORDS[views] if views < len(WORDS) else str(views)}
-    fill.update({f"__N_{k}__": str(v) for k, v in counts.items()})
+              "VIEWS": n_views, "ADOPTION": len(makers["use"]), "COUNTRIES": len({r["country"] for r in issuers.values()}),
+              "LOCATED": sum(bool(r["source"]) for r in issuers.values()), "UNLOCATED": sum(not r["source"] for r in issuers.values()),
+              "QUESTIONS": sum(map(len, questions.values())), "SCREENED": len(screened), "ENOUGH": ENOUGH_PAPERS,
+              "STUDIED": reasons["Studied"], "PAPERED": reasons["Papers"], "RELATED": reasons["Lineage"], "KEPT": reasons["Kept"],
+              "LEFTOUT": sum(r[3] == "Out" for r in screened), "LIMITS": sum(s["materiality"] == "T" for s in schemes),
+              "LIMITSCIVIL": sum(s["materiality"] == "T" and behind[s["id"]]["civil_society"] == "yes" for s in schemes),
+              "ISSUERSWEST": sum(r["country"] == "United States" or r["country"] in makers["map"]["europe"]["at"] for r in issuers.values())}
+    cite, cff = citation(about, counts)
+    guide = coding_guide(schemes)
+    fill = {"__CARDS__": cards(views), "__DATA__": js(data), "__HOVER__": hover, "__TREE__": js(rim), "__LINKS__": js(rim_ties),
+            "__P__": js(timeline(by_id, versions, several, links)), "__MAKERS__": js(makers), "__PALETTE__": css,
+            "__BASIS_JS__": js(colors["materiality"]), "__COLORS_JS__": js(colors), "__PROFILES__": js(profiles),
+            "__GUIDE__": js({t["trait"]: {v["value"]: v["definition"] for v in vs} for t, vs in guide}),
+            "__VIEWS_JS__": js([[v[2], v[0]] for v in [views["overview"]] + [v for g in views["groups"] for v in g["views"]]]),
+            "__SCREENED__": js([r for r in screened if r[3] == "Out"]), "__COUNTED__": long_date(counted),
+            "__VIEWS__": WORDS[n_views] if n_views < len(WORDS) else str(n_views)}
+    fill.update({f"__N_{k}__": f"{v:,}" for k, v in counts.items()})
+    fill["__N_LASTYEAR__"] = about["released"][:4]
     fill.update(cite)
-    for page, gutter in (("wheel", "5vw"), ("periodic-table", "2vw"), ("family-trials", "5vw"),
-                         ("prototypes", "5vw"), ("genealogy", "4vw"), ("makers-and-users", "5vw")):
-        html = (TPL / f"{page}.html").read_text(encoding="utf-8")
+    bar = (TPL / "bar.html").read_text(encoding="utf-8").replace("__BARJS__", (TPL / "bar.js").read_text(encoding="utf-8"))
+    bar = bar.replace("__MODES__", js(modes)).replace("__INDEX__", js(index)).replace("__VERSION_OF__", js(version_of))
+    for page, gutter in PAGES:
+        root = "../" if page else ""
+        top = bar.replace("__MENU__", menu(views, root, page)).replace("__ROOT__", root).replace("__GUTTER__", gutter)
+        html = (TPL / f"{page or 'landing'}.html").read_text(encoding="utf-8").replace("<body>", "<body>\n" + top, 1)
+        html = html.replace("</body>", "<script>SV.start()</script>\n</body>", 1)
         for token, value in fill.items():
             html = html.replace(token, plain if token == "__HOVER__" and page == "periodic-table" else value)
-        write(SITE / page / "index.html", finished(page, html.replace("<body>", back_link(gutter), 1)))
-    for token, value in fill.items():
-        landing = landing.replace(token, value)
-    write(SITE / "index.html", finished("landing", landing))
+        html = html.replace("</head>", in_head(about, page, html), 1)
+        write(SITE / page / "index.html", finished(page or "landing", html))
+    write_data(schemes, by_id, versions, links, ties, behind, issuers, data, why, totals, by_year, screened, official, questions, guide)
+    write(SITE / "CITATION.cff", cff)
+    print(f"{len(schemes)} schemes, {len(versions)} schemes and versions, {len(links)} links, {len(ties)} organization ties, "
+          + ", ".join(f"{n} {k.lower()}" for k, n in reasons.items()))
 
+
+def coding_guide(schemes):
+    """The definition of every code. Stops when a scheme has a code that is not defined."""
+    values = table("coding_values.csv")
+    guide = [(t, [v for v in values if v["trait"] == t["trait"]]) for t in table("coding_traits.csv")]
+    for t, vs in guide:
+        if t["table"] == "schemes":
+            allowed = {v["value"] for v in vs}
+            for s in schemes:
+                if s[t["trait"]] not in allowed:
+                    stop(f"{s['name']} has the {t['trait']} code {s[t['trait']]!r}, which coding_values.csv does not define.")
+    return guide
+
+
+def write_data(schemes, by_id, versions, links, ties, behind, issuers, data, why, totals, by_year, screened, official, questions, guide):
+    """The downloads in ../data."""
     backing = {}
     for o, i in ties:
         backing.setdefault(i, []).append(o)
+    out = SITE / "data"
     cols = ["id", "name", "short", "year", "superfamily", "family", "materiality", "function", "issuer", "legal",
             "assurance", "unit", "sector", "breadth", "pillars", "audience", "status"]
     rows = []
@@ -483,22 +674,33 @@ def main():
         r = s.get("recode")
         note = (f"Materiality is {BASIS[r['from']].lower()} until {r['year'] - 1} and "
                 f"{BASIS[s['materiality']].lower()} since {r['year']}") if r else ""
-        rows.append([BASIS[s[c]] if c == "materiality" else s[c] for c in cols] + ["; ".join(backing.get(s["id"], [])), note])
-    write_csv(SITE / "data" / "schemes.csv", cols + ["backing_bodies", "coding_note"], rows)
+        rows.append([BASIS[s[c]] if c == "materiality" else s[c] for c in cols]
+                    + ["; ".join(backing.get(s["id"], [])), note, why[s["id"]][0], totals.get(s["id"], 0), official[s["id"]]["url"]])
+    write_csv(out / "schemes.csv", cols + ["backing_bodies", "coding_note", "included_because", "articles", "official_site"], rows)
     name = lambda i: BODIES[i]["name"] if i in BODIES else by_id[i]["name"]
-    write_csv(SITE / "data" / "links.csv",
+    write_csv(out / "links.csv",
               ["from_id", "from", "link", "to_id", "to", "year", "what_happened", "check", "source", "url"],
               [[l["a"], name(l["a"]), l["t"], l["b"], name(l["b"]), l["y"] or "", l["w"], l["c"], l["s"], l["u"]] for l in links])
-    write_csv(SITE / "data" / "makers.csv",
-              ["id", "name", "issuer", "city", "country", "location_to_be_checked", "state", "business", "civil_society", "who_stands_behind_it"],
-              [[i, by_id[i]["name"], issuers[i]["issuer"], issuers[i]["city"], issuers[i]["country"], issuers[i]["check"]]
+    write_csv(out / "makers.csv",
+              ["id", "name", "issuer", "city", "country", "location_source", "location_url", "location_to_be_checked",
+               "state", "business", "civil_society", "who_stands_behind_it"],
+              [[i, by_id[i]["name"], issuers[i]["issuer"], issuers[i]["city"], issuers[i]["country"], issuers[i]["source"], issuers[i]["url"], issuers[i]["check"]]
                + [behind[i][c] for c in ("state", "business", "civil_society", "who")] for i in by_id])
-    write_csv(SITE / "data" / "adoption.csv", ["id", "name", "number", "qualifier", "unit", "kind", "as_of", "source", "url", "note"],
+    write_csv(out / "adoption.csv", ["id", "name", "number", "qualifier", "unit", "kind", "as_of", "source", "url", "note"],
               [[r["id"], by_id[r["id"]]["name"]] + [r[c] for c in ("number", "qualifier", "unit", "kind", "as_of", "source", "url", "note")]
                for r in table("adoption.csv")])
-    write(SITE / "CITATION.cff", cff)
-    write(SITE / "data" / "scheme-data.json", json.dumps(public(data), ensure_ascii=False))
-    print(f"{len(schemes)} schemes, {len(versions)} schemes and versions, {len(links)} links, {len(ties)} organization ties")
+    where = {r["id"]: r for r in table("use_by_country_sources.csv")}
+    write_csv(out / "use-by-country.csv", ["id", "name", "country", "number", "unit", "world_total", "as_of", "source", "url"],
+              [[r["id"], by_id[r["id"]]["name"], r["country"], r["number"]] + [where[r["id"]][c] for c in ("unit", "total", "as_of", "source", "url")]
+               for r in table("use_by_country.csv")])
+    write_csv(out / "articles-by-year.csv", ["id", "name", "year", "articles"],
+              [[i, by_id[i]["name"], y, n] for i in by_id for y, n in sorted(by_year.get(i, {}).items())])
+    write_csv(out / "screening.csv", ["id", "name", "articles", "decision", "test", "reason"], screened)
+    write_csv(out / "open-questions.csv", ["id", "name", "field", "question"],
+              [[i, by_id[i]["name"], *q] for i, qs in questions.items() for q in qs])
+    write_csv(out / "coding-guide.csv", ["trait", "question", "rule", "code", "shown_as", "definition", "example"],
+              [[t["label"], t["question"], t["rule"], v["value"], v["label"], v["definition"], v["example"]] for t, vs in guide for v in vs])
+    write(out / "scheme-data.json", json.dumps(public(data), ensure_ascii=False))
 
 
 if __name__ == "__main__":

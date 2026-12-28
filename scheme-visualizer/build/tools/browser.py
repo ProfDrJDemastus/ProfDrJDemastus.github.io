@@ -2,7 +2,8 @@
 
     pip install playwright pillow && playwright install chromium
 
-Two pages load D3 from cdnjs. To work offline, point D3_FILE at a local copy of d3.min.js 7.8.5.
+Two pages load D3 from cdnjs. To work offline, point D3_FILE at a local copy of d3.min.js 7.8.5
+and, if you have one, FONTS_FILE at a style sheet that holds the two web fonts.
 """
 import os
 from contextlib import contextmanager
@@ -11,7 +12,7 @@ from pathlib import Path
 from playwright.sync_api import sync_playwright
 
 SITE = Path(__file__).resolve().parents[2]
-PAGES = ["", "wheel", "periodic-table", "family-trials", "prototypes", "genealogy", "makers-and-users"]
+PAGES = ["", "schemes", "wheel", "periodic-table", "family-trials", "prototypes", "genealogy", "makers-and-users"]
 
 
 def address(page):
@@ -32,5 +33,6 @@ def tab(b, width, height, dark=False):
     if os.environ.get("D3_FILE"):
         d3 = Path(os.environ["D3_FILE"]).read_text(encoding="utf-8")
         t.route("**/cdnjs.cloudflare.com/**", lambda r: r.fulfill(body=d3, content_type="application/javascript"))
-        t.route("**/fonts.googleapis.com/**", lambda r: r.fulfill(body="", content_type="text/css"))
+        fonts = Path(os.environ["FONTS_FILE"]).read_text(encoding="utf-8") if os.environ.get("FONTS_FILE") else ""
+        t.route("**/fonts.googleapis.com/**", lambda r: r.fulfill(body=fonts, content_type="text/css"))
     return t

@@ -1,0 +1,91 @@
+id,country,number
+i26,China,381019
+i26,South Korea,28137
+i26,Italy,28116
+i26,Japan,22932
+i26,Spain,20836
+i26,India,17609
+i26,United Kingdom,16140
+i26,Germany,10473
+i26,Australia,8575
+i26,Romania,7103
+i26,United States,5343
+i26,Brazil,3260
+i26,Colombia,2389
+i45001,China,355480
+i45001,Italy,23502
+i45001,South Korea,20024
+i45001,India,14171
+i45001,United Kingdom,10757
+i45001,Australia,9467
+i45001,Spain,7753
+i45001,Saudi Arabia,5148
+i45001,United Arab Emirates,4882
+i45001,Germany,4732
+i45001,Colombia,2750
+i45001,Peru,2659
+i45001,United States,2427
+i50001,China,14459
+i50001,Germany,6524
+i50001,Italy,1971
+i50001,Türkiye,1760
+i50001,United Kingdom,1473
+i50001,India,1279
+i50001,Spain,1262
+i50001,France,980
+i50001,Hungary,721
+i50001,Taiwan,601
+i50001,United States,168
+i50001,Peru,143
+i50001,Chile,137
+sbti,Japan,2091
+sbti,United Kingdom,1363
+sbti,United States,943
+sbti,China,598
+sbti,Germany,531
+sbti,France,431
+sbti,Sweden,427
+sbti,India,286
+sbti,Denmark,273
+sbti,Netherlands,258
+sbti,Taiwan,155
+sbti,Hong Kong,89
+sbti,South Korea,70
+sbti,Singapore,51
+sbti,Bangladesh,34
+sbti,Thailand,28
+sbti,Pakistan,25
+pefc,France,2110
+pefc,Germany,1757
+pefc,Spain,1193
+pefc,Italy,1004
+pefc,United Kingdom,856
+pefc,Poland,667
+pefc,Austria,616
+pefc,China,551
+pefc,Japan,497
+pefc,Netherlands,495
+pefc,Malaysia,380
+pefc,Portugal,299
+pefc,Finland,271
+pefc,Belgium,265
+pefc,Czechia,240
+leed,United States,2228
+leed,China,1939
+leed,India,611
+leed,Canada,288
+leed,Brazil,171
+leed,Mexico,144
+leed,South Korea,100
+leed,Hong Kong,96
+bflag,Spain,794
+bflag,Greece,658
+bflag,Türkiye,628
+bflag,Italy,612
+bflag,France,488
+bflag,Portugal,438
+euel,Italy,19000
+euel,Spain,16820
+euel,France,13417
+euel,Germany,10258
+euel,Portugal,7399

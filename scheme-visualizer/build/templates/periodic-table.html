@@ -27,10 +27,10 @@ button:focus-visible,select:focus-visible,[data-k]:focus-visible{outline:2px sol
 .key{display:flex;flex-wrap:wrap;gap:8px 18px;margin:14px 0 4px;font-size:14px}.key span{display:inline-flex;gap:7px;align-items:center;white-space:nowrap;cursor:default}.key i{width:14px;height:14px;border-radius:3px;flex:none;border:2px solid transparent}
 .say{font-size:15px;margin:8px 0 0;max-width:90ch}
 .cq{container-type:inline-size;margin-top:18px}
-.wall{--g:4px;--t:calc((100cqw - 24.5px)/7);display:flex;flex-wrap:wrap;gap:26px 16px;align-items:flex-end}
-@container (min-width:780px){.wall{--t:calc((100cqw - 61px)/13)}}
-@container (min-width:1290px){.wall{--t:calc((100cqw - 117px)/21);flex-wrap:nowrap}}
-.blk .cols{display:flex;gap:var(--g);align-items:flex-end}
+.wall{--g:4px;--t:calc((100cqw - 24.5px)/7);display:flex;flex-wrap:wrap;gap:30px 20px;align-items:flex-end}
+.blk .cols{display:flex;gap:14px var(--g);align-items:flex-end;flex-wrap:wrap}
+@container (min-width:780px){.wall{--t:calc((100cqw - 65px)/13)}.blk .cols{flex-wrap:nowrap}.b1{order:3}.b2{order:2}.b3{order:4}}
+@container (min-width:1290px){.wall{--t:calc((100cqw - 89px)/19)}.b1,.b2,.b3{order:0}}
 .blk .nm{border-top:2px solid var(--ink);margin-top:8px;padding-top:6px;text-align:center;font:400 17px "Libre Caslon Text",Georgia,serif}
 .col{width:var(--t);display:flex;flex-direction:column;gap:var(--g)}
 .col .fh{font-weight:600;font-size:clamp(9px,calc(var(--t)*.152),13px);line-height:1.15;text-align:center;padding-bottom:3px;margin:0 -3px}
@@ -83,22 +83,22 @@ const S=DATA.schemes.map(x=>{const s=Object.assign({},x);s.issuerGroup=GRP[s.iss
 HOV.init(S,DATA.parents);
 const kin=id=>DATA.parents.filter(p=>p.includes(id)).map(p=>'s:'+(p[0]===id?p[1]:p[0]));
 HOV.REL.wall=id=>{const f=S.find(s=>s.id===id).family;return S.filter(s=>s.family===f).map(s=>'s:'+s.id).concat(kin(id))};HOV.REL.gap=kin;
-const P=Object.assign(__BASIS_JS__,{N:'#a2a8b1',X:'#dfe3e7'}); // paler grays, so the small print on a tile stays readable
+const CO=__COLORS_JS__,P=Object.assign({},CO.materiality,{N:['#a2a8b1','#788187'],X:['#dfe3e7','#4a555c']}); // paler grays in light mode, so the small print on a tile stays readable
 const F={
  materiality:{l:'Materiality basis',o:['F','I','D','T','N','X'],n:{F:'Financial',I:'Impact',D:'Double',T:'Threshold-based',N:'Not stated',X:'Not applicable'},c:[P.F,P.I,P.D,P.T,P.N,P.X]},
  checker:{l:'Who checks it',o:['No one','Self-declaration','Second party','Independent third party'],c:[P.X,P.N,P.I,P.F]},
- legal:{l:'Legal force',o:['Voluntary','Referenced in law','Mandatory'],c:[P.X,P.I,P.F]},
+ legal:{l:'Legal force',o:['Voluntary','Referenced in law','Mandatory'],c:[P.X,['#7cc0c5','#3c98a0'],CO.legal.Mandatory]},
  audience:{l:'Audience',o:['Investors','Stakeholders','Management','Buyers','Consumers'],c:[P.F,P.D,P.N,P.I,P.T]},
- issuerGroup:{l:'Issuer',o:['State','Standard setter','Multi-stakeholder','Civil society','Business'],c:['#6fa8dc',P.F,P.D,P.T,P.I]},
- decade:{l:'Decade',o:['1970s','1980s','1990s','2000s','2010s','2020s'],c:['#dbe9ea','#b3d1d3','#7fb0b4','#46888d','#0b5d63','#06343a']},
+ issuerGroup:{l:'Issuer',o:['State','Standard setter','Multi-stakeholder','Civil society','Business'],c:['State','Standard setter','Multi-stakeholder','Civil society','Business'].map(k=>CO.issuerGroup[k])},
+ decade:{l:'Decade',o:['1970s','1980s','1990s','2000s','2010s','2020s'],c:[]},
  function:{l:'Primary function',o:['Principles','Guidance','Commitment','Reporting framework','Reporting standard','Regulation','Taxonomy','Rating','Accounting protocol','Claims standard','Assurance standard','Target-setting','Management system','Certification']}};
 const CB=['materiality','checker','legal','audience','issuerGroup'],AX=['materiality','function','checker','audience','issuerGroup','decade'];
 const PRE=[['Who checks each basis','materiality','checker'],['Who each basis speaks to','materiality','audience'],['Who checks what','function','checker'],['Who makes what','function','issuerGroup'],['Who writes for whom','audience','issuerGroup'],['What stopped arriving','function','decade']];
 const $=i=>document.getElementById(i),esc=HOV.esc,nm=(f,v)=>F[f].n?F[f].n[v]:v,cnt=(A,f,v)=>A.filter(s=>s[f]===v).length;
 const col=(f,s)=>F[f].c[F[f].o.indexOf(s[f])];
 const lum=h=>{const c=[1,3,5].map(i=>parseInt(h.slice(i,i+2),16)/255).map(v=>v<=.03928?v/12.92:((v+.055)/1.055)**2.4);return .2126*c[0]+.7152*c[1]+.0722*c[2]};
-const on=h=>(lum(h)+.05)/.0583>1.05/(lum(h)+.05)?'#14161a':'#ffffff';
-const SHY={'Circular Economy (EMF)':'Ellen MacArthur','Sustainalytics':'Sustain\u00adalytics','ISO 14068-1':'ISO 14068\u20111'};const HY=f=>f.replace('commitments','commit\u00adments').replace('Management','Manage\u00adment').replace('ertification','ertifi\u00adcation');
+const on1=h=>(lum(h)+.05)/.0583>1.05/(lum(h)+.05)?'#14161a':'#ffffff',ld=c=>`light-dark(${c[0]},${c[1]})`,on=c=>ld(c.map(on1));
+const SHY={'GLOBALG.A.P.':'GLOBAL\u200bG.A.P.','Circular Economy (EMF)':'Ellen MacArthur','Sustainalytics':'Sustain\u00adalytics','ISO 14068-1':'ISO 14068\u20111','BIST Sustainability':'BIST','Responsible Care':'Respons\u00adible Care','UK Modern Slavery Act':'UK Slavery Act','German Supply Chain Act':'Supply Chain Act','Green Marine Europe':'Green Marine','Tourism Code of Ethics':'Tourism Ethics','ISO 14025 (EPD)':'ISO 14025','THE Impact Rankings':'THE Impact'};const HY=f=>f.replace('commitments','commit\u00adments').replace('Management','Manage\u00adment').replace('ertification','ertifi\u00adcation').replace('Sector and city reporting','Sector and city');
 /* pairings: which cells are impossible by definition, and which empties are surprising */
 const ruled=(a,x,b,y)=>{const v={[a]:x,[b]:y};return ((v.function==='Certification'||v.function==='Assurance standard')&&(v.checker==='No one'||v.checker==='Self-declaration'))||(v.function==='Regulation'&&v.issuerGroup&&v.issuerGroup!=='State')};
 function cross(a,b){const M=a==='materiality'||b==='materiality',P=(M?S.filter(s=>s.materiality!=='X'):S).map(s=>s.recode&&(a==='decade'||b==='decade')?{...s,materiality:s.recode.from}:s),val=f=>F[f].o.filter(v=>cnt(P,f,v));
@@ -114,11 +114,11 @@ $('gp').innerHTML=PRE.map((p,i)=>`<button type="button" data-i="${i}">${esc(p[0]
 $('ga').innerHTML=AX.filter(a=>OK[a].length).map(a=>`<option value="${a}">${esc(F[a].l)}</option>`).join('');
 const fams={};S.forEach(s=>(fams[s.family]=fams[s.family]||[]).push(s));Object.values(fams).forEach(f=>f.sort((a,b)=>a.year-b.year||a.name.localeCompare(b.name)));
 $('wall').innerHTML=['Principles','Conformity','Measurement','Disclosure'].map((b,i)=>{const fs=Object.keys(fams).filter(f=>fams[f][0].superfamily===b).sort((x,y)=>(i<2?1:-1)*(fams[y].length-fams[x].length)||x.localeCompare(y));
- return`<div class="blk"><div class="cols">${fs.map(f=>`<div class="col"><div class="fh" tabindex="0" data-k="g:family=${esc(f)}">${esc(HY(f))}</div>${fams[f].map(s=>`<button type="button" class="tile" data-id="${s.id}" data-k="s:${s.id}" aria-label="${esc(s.name)}, ${s.year}"><span class="yr">${s.year}</span><span class="sy">${esc(s.sym)}</span><span class="sn">${esc(SHY[s.short]||s.short)}</span></button>`).join('')}</div>`).join('')}</div><div class="nm" tabindex="0" data-k="g:superfamily=${b}">${b}</div></div>`}).join('');
+ return`<div class="blk b${i}"><div class="cols">${fs.map(f=>`<div class="col"><div class="fh" tabindex="0" data-k="g:family=${esc(f)}">${esc(HY(f))}</div>${fams[f].map(s=>`<button type="button" class="tile" data-id="${s.id}" data-k="s:${s.id}" aria-label="${esc(s.name)}, ${s.year}"><span class="yr">${s.year}</span><span class="sy">${esc(s.sym)}</span><span class="sn">${esc(SHY[s.short]||s.short)}</span></button>`).join('')}</div>`).join('')}</div><div class="nm" tabindex="0" data-k="g:superfamily=${b}">${b}</div></div>`}).join('');
 function paint(){const f=st.c;
  document.querySelectorAll('#cp button').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.c===f)));
- $('wall').querySelectorAll('.tile').forEach(t=>{const s=S.find(x=>x.id===t.dataset.id),c=col(f,s),g=s.alive!=='Active';t.style.background=g?'var(--bg)':c;t.style.borderColor=c;t.style.color=g?'var(--ink)':on(c)});
- $('key').innerHTML=F[f].o.map((v,i)=>`<span data-k="g:${f}=${v}"><i style="background:${F[f].c[i]}"></i>${esc(nm(f,v))} ${cnt(S,f,v)}</span>`).join('')+`<span data-k="g:alive=Absorbed or ended"><i style="border-color:var(--ink)"></i>Absorbed or ended ${S.filter(s=>s.alive!=='Active').length}</span>`;
+ $('wall').querySelectorAll('.tile').forEach(t=>{const s=S.find(x=>x.id===t.dataset.id),c=col(f,s),g=s.alive!=='Active';t.style.background=g?'var(--bg)':ld(c);t.style.borderColor=ld(c);t.style.color=g?'var(--ink)':on(c)});
+ $('key').innerHTML=F[f].o.map((v,i)=>`<span data-k="g:${f}=${v}"><i style="background:${ld(F[f].c[i])}"></i>${esc(nm(f,v))} ${cnt(S,f,v)}</span>`).join('')+`<span data-k="g:alive=Absorbed or ended"><i style="border-color:var(--ink)"></i>Absorbed or ended ${S.filter(s=>s.alive!=='Active').length}</span>`;
  const multi=Object.values(fams).filter(m=>m.length>1),one=multi.filter(m=>new Set(m.map(s=>s[f])).size===1).length;
  $('say').textContent=`${F[f].l}: ${one} of the ${multi.length} families with more than one scheme are a single color.`;
  save();HOV.reapply('wall')}
@@ -131,7 +131,7 @@ function gaps(){
  $('glist').innerHTML=R.sur.map(c=>`<li><b>${esc(nm(R.a,c.x))} × ${esc(nm(R.b,c.y))}</b>, about ${Math.round(c.e)} expected</li>`).join('')+(M?`<li style="color:var(--mut)">Based on the ${R.P.length} schemes where materiality applies.</li>`:'');
  const f=R.a==='materiality'||R.b==='materiality'?'superfamily':'materiality';
  $('gt').innerHTML='<thead><tr><td></td>'+R.B.map(y=>`<th scope="col" tabindex="0" data-k="g:${R.b}=${y}">${esc(nm(R.b,y))}<small>${cnt(R.P,R.b,y)}</small></th>`).join('')+'</tr></thead><tbody>'+R.A.map(x=>`<tr><th scope="row" tabindex="0" data-k="g:${R.a}=${x}">${esc(nm(R.a,x))}<small>${cnt(R.P,R.a,x)}</small></th>`+R.B.map(y=>{const c=R.cells[x+'|'+y];
-  return`<td class="${c.k}">`+(c.k==='full'?`<div class="chips">${c.m.map(s=>{const k=col('materiality',s);return`<span class="chip" tabindex="0" data-k="s:${s.id}"><i style="border-color:${k};background:${s.alive==='Active'?k:'transparent'}"></i>${esc(s.short)}</span>`}).join('')}</div>`:c.k==='sur'?`<b>None</b>about ${Math.round(c.e)} expected`:c.k==='no'?'<span>Ruled out by definition</span>':'')+'</td>'}).join('')+'</tr>').join('')+'</tbody>';
+  return`<td class="${c.k}">`+(c.k==='full'?`<div class="chips">${c.m.map(s=>{const k=ld(col('materiality',s));return`<span class="chip" tabindex="0" data-k="s:${s.id}"><i style="border-color:${k};background:${s.alive==='Active'?k:'transparent'}"></i>${esc(s.short)}</span>`}).join('')}</div>`:c.k==='sur'?`<b>None</b>about ${Math.round(c.e)} expected`:c.k==='no'?'<span>Ruled out by definition</span>':'')+'</td>'}).join('')+'</tr>').join('')+'</tbody>';
  save();HOV.reapply('gap')}
 $('cp').addEventListener('click',e=>{const b=e.target.closest('button');if(b){st.c=b.dataset.c;paint()}});
 $('gp').addEventListener('click',e=>{const b=e.target.closest('button');if(b){[,st.a,st.b]=PRE[b.dataset.i];gaps()}});

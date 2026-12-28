@@ -39,7 +39,7 @@ i45001,ISO 45001,ISO 45001,,Id,2018,,Active,Conformity,Management systems,Manage
 angel,Blue Angel,Blue Angel,,Bl,1978,,Active,Conformity,Ecolabels,Certification,X,Government,Voluntary,Third party,Product,Cross-sector,Multi-issue,E,Consumers
 swan,Nordic Swan,Nordic Swan,,No,1989,,Active,Conformity,Ecolabels,Certification,X,Intergovernmental,Voluntary,Third party,Product,Cross-sector,Multi-issue,E,Consumers
 euel,EU Ecolabel,EU Ecolabel,,Ee,1992,,Active,Conformity,Ecolabels,Certification,X,Regulator,Voluntary,Third party,Product,Cross-sector,Multi-issue,E,Consumers
-gk,Green Key,Green Key,,Gk,1994,,Active,Conformity,Ecolabels,Certification,X,NGO,Voluntary,Third party,Site,Hospitality,Multi-issue,E,Consumers
+gk,Green Key,Green Key,,Gk,1994,,Active,Conformity,Hotel labels,Certification,X,NGO,Voluntary,Third party,Site,Tourism,Multi-issue,E,Consumers
 i14020,ISO 14020 series,ISO 14020,,If,1998,,Active,Conformity,Ecolabels,Guidance,N,Independent standard setter,Voluntary,Self-declaration,Product,Cross-sector,Multi-issue,E,Consumers
 c2c,Cradle to Cradle Certified,Cradle to Cradle,Cradle to Cradle,Ca,2005,,Active,Conformity,Ecolabels,Certification,X,NGO,Voluntary,Third party,Product,Cross-sector,Multi-issue,ESG,Buyers
 fair,Fairtrade,Fairtrade,,Fa,1988,,Active,Conformity,Commodity certification,Certification,X,NGO,Voluntary,Third party,Product,Agriculture,Multi-issue,ESG,Consumers
@@ -62,17 +62,88 @@ csddd,CSDDD,CSDDD,,Cd,2024,,Active,Principles,Due diligence,Regulation,I,Regulat
 bs8900,BS 8900,BS 8900,,B8,2006,,Active,Principles,Guidance standards,Guidance,N,Independent standard setter,Voluntary,None,Organization,Cross-sector,Multi-issue,ESG,Management
 i26000,ISO 26000,ISO 26000,,I6,2010,,Active,Principles,Guidance standards,Guidance,N,Independent standard setter,Voluntary,None,Organization,Cross-sector,Multi-issue,ESG,Management
 i20400,ISO 20400,ISO 20400,,Ig,2017,,Active,Principles,Guidance standards,Guidance,N,Independent standard setter,Voluntary,None,Organization,Cross-sector,Multi-issue,ESG,Management
-gstc,GSTC Criteria,GSTC,,Gs,2008,,Active,Principles,Tourism criteria,Principles,N,Multi-stakeholder,Voluntary,Accredited third party,Site,Hospitality,Multi-issue,ESG,Management
+gstc,GSTC Criteria,GSTC,,Gs,2008,,Active,Principles,Tourism principles,Principles,N,Multi-stakeholder,Voluntary,Accredited third party,Site,Tourism,Multi-issue,ESG,Management
 tns,The Natural Step,Natural Step,,Nt,1989,,Active,Principles,Thresholds and systems,Principles,T,NGO,Voluntary,None,Organization,Cross-sector,Multi-issue,ESG,Management
 natcap,Natural Capitalism,Natural Capitalism,,Nu,1999,,Active,Principles,Thresholds and systems,Principles,N,Academic,Voluntary,None,Organization,Cross-sector,Multi-issue,E,Management
 pb,Planetary Boundaries,Planetary Boundaries,,Pb,2009,,Active,Principles,Thresholds and systems,Principles,T,Academic,Voluntary,None,Territory,Cross-sector,Multi-issue,E,Stakeholders
 dough,Doughnut Economics,Doughnut,,Do,2012,,Active,Principles,Thresholds and systems,Principles,T,NGO,Voluntary,None,Organization,Cross-sector,Multi-issue,ESG,Stakeholders
 pbb,Planetary Boundaries for Business,PB for Business,PB for Business,Pc,2019,,Active,Principles,Thresholds and systems,Guidance,T,Company,Voluntary,None,Organization,Cross-sector,Multi-issue,E,Management
 sdpi,SDPI (UNRISD),SDPI,,Si,2022,,Active,Principles,Thresholds and systems,Guidance,T,Intergovernmental,Voluntary,None,Organization,Cross-sector,Multi-issue,ESG,Stakeholders
-circ,Circular Economy (Ellen MacArthur Foundation),Circular Economy (EMF),Ellen MacArthur Circular Economy,Ce,2012,,Active,Principles,Circularity,Principles,N,NGO,Voluntary,None,Organization,Cross-sector,Single-issue,E,Management
+circ,Circular Economy (Ellen MacArthur Foundation),Circular Economy (EMF),Circular Economy (EMF),Ce,2012,,Active,Principles,Circularity,Principles,N,NGO,Voluntary,None,Organization,Cross-sector,Single-issue,E,Management
 bs8001,BS 8001,BS 8001,,B0,2017,,Active,Principles,Circularity,Guidance,N,Independent standard setter,Voluntary,None,Organization,Cross-sector,Single-issue,E,Management
 i59000,ISO 59000 series,ISO 59000,,I9,2024,,Active,Principles,Circularity,Guidance,N,Independent standard setter,Voluntary,None,Organization,Cross-sector,Single-issue,E,Management
 re100,RE100,RE100,,Re,2014,,Active,Principles,Climate commitments,Commitment,N,NGO,Voluntary,Self-declaration,Organization,Cross-sector,Single-issue,E,Stakeholders
 gfanz,GFANZ,GFANZ,,Gf,2021,,Active,Principles,Climate commitments,Commitment,N,Industry association,Voluntary,Self-declaration,Portfolio,Finance,Single-issue,E,Investors
 iwa42,IWA 42 net zero guidelines,IWA 42,IWA 42 net zero,Iw,2022,,Active,Principles,Climate commitments,Guidance,N,Independent standard setter,Voluntary,None,Organization,Cross-sector,Single-issue,E,Management
-vcmi,VCMI Claims Code,VCMI,,Vc,2023,,Active,Principles,Climate commitments,Claims standard,X,Multi-stakeholder,Voluntary,Third party,Organization,Cross-sector,Single-issue,E,Stakeholders
+vcmi,VCMI Claims Code,VCMI,,Vc,2023,,Active,Measurement,Carbon and nature credits,Claims standard,X,Multi-stakeholder,Voluntary,Third party,Organization,Cross-sector,Single-issue,E,Stakeholders
+king,King Code on Corporate Governance (South Africa),King Code,King Code,Kg,1994,,Active,Disclosure,National rules,Principles,N,Industry association,Referenced in law,Self-declaration,Organization,Cross-sector,Multi-issue,ESG,Stakeholders
+incsr,"Companies Act 2013, Section 135 (India)",India CSR law,India CSR law,In,2013,,Active,Disclosure,National rules,Regulation,N,Government,Mandatory,Self-declaration,Organization,Cross-sector,Multi-issue,ESG,Stakeholders
+pojk,POJK 51 on sustainable finance (Indonesia),POJK 51,POJK 51,Oj,2017,,Active,Disclosure,National rules,Regulation,N,Regulator,Mandatory,Self-declaration,Organization,Cross-sector,Multi-issue,ESG,Stakeholders
+brsr,Business Responsibility and Sustainability Report (India),BRSR,BRSR,Bh,2021,,Active,Disclosure,National rules,Reporting framework,F,Regulator,Mandatory,Third party,Organization,Cross-sector,Multi-issue,ESG,Investors
+eiti,EITI Standard,EITI,,Ei,2003,,Active,Disclosure,Sector and city reporting,Reporting standard,N,Multi-stakeholder,Voluntary,Second party,Territory,Extractives,Multi-issue,ESG,Stakeholders
+i37120,ISO 37120,ISO 37120,,I3,2014,,Active,Disclosure,Sector and city reporting,Reporting standard,N,Independent standard setter,Voluntary,Third party,Territory,Cross-sector,Multi-issue,ESG,Management
+kld,KLD ratings,KLD,,Kl,1991,2010,Merged into MSCI 2010,Disclosure,Ratings,Rating,N,Company,Voluntary,Second party,Organization,Cross-sector,Multi-issue,ESG,Investors
+refi,LSEG ESG Scores,LSEG ESG,,Ls,2003,,Active,Disclosure,Ratings,Rating,N,Company,Voluntary,Second party,Organization,Cross-sector,Multi-issue,ESG,Investors
+blmesg,Bloomberg ESG Disclosure Scores,Bloomberg ESG,Bloomberg ESG,Bg,2009,,Active,Disclosure,Ratings,Rating,N,Company,Voluntary,Second party,Organization,Cross-sector,Multi-issue,ESG,Investors
+proper,PROPER (Indonesia),PROPER,PROPER,Pr,1995,,Active,Disclosure,Ratings,Rating,N,Government,Mandatory,Second party,Site,Cross-sector,Multi-issue,E,Stakeholders
+ftse,FTSE4Good Index Series,FTSE4Good,FTSE4Good,Ft,2001,,Active,Disclosure,Market indexes,Rating,N,Company,Voluntary,Second party,Organization,Cross-sector,Multi-issue,ESG,Investors
+ise,Corporate Sustainability Index ISE B3 (Brazil),ISE B3,ISE B3,B3,2005,,Active,Disclosure,Market indexes,Rating,N,Company,Voluntary,Second party,Organization,Cross-sector,Multi-issue,ESG,Investors
+srik,SRI-KEHATI Index (Indonesia),SRI-KEHATI,SRI-KEHATI,Ke,2009,,Active,Disclosure,Market indexes,Rating,N,NGO,Voluntary,Second party,Organization,Cross-sector,Multi-issue,ESG,Investors
+bist,BIST Sustainability Index (Türkiye),BIST Sustainability,BIST Sustainability,Bt,2014,,Active,Disclosure,Market indexes,Rating,N,Company,Voluntary,Second party,Organization,Cross-sector,Multi-issue,ESG,Investors
+uigm,UI GreenMetric World University Rankings,UI GreenMetric,UI GreenMetric,Ui,2010,,Active,Disclosure,University rankings,Rating,N,Academic,Voluntary,Second party,Organization,Education,Multi-issue,E,Stakeholders
+their,THE Impact Rankings,THE Impact Rankings,,Th,2019,,Active,Disclosure,University rankings,Rating,N,Company,Voluntary,Second party,Organization,Education,Multi-issue,ESG,Stakeholders
+vcs,Verified Carbon Standard,VCS,,Vs,2006,,Active,Measurement,Carbon and nature credits,Certification,X,NGO,Voluntary,Accredited third party,Site,Cross-sector,Single-issue,E,Buyers
+iapb,IAPB Framework for biodiversity credits,IAPB Framework,IAPB Framework,Bd,2024,,Active,Measurement,Carbon and nature credits,Principles,N,Multi-stakeholder,Voluntary,None,Site,Cross-sector,Single-issue,E,Buyers
+epd,Environmental Product Declarations (ISO 14025),ISO 14025 (EPD),ISO 14025 (EPD),Ep,2000,,Active,Measurement,Impact accounting,Claims standard,X,Independent standard setter,Voluntary,Third party,Product,Cross-sector,Multi-issue,E,Buyers
+pef,Product Environmental Footprint,PEF,,Pt,2013,,Active,Measurement,Impact accounting,Accounting protocol,X,Regulator,Referenced in law,Third party,Product,Cross-sector,Multi-issue,E,Management
+ecofp,Ecological Footprint,Ecological Footprint,,Ef,1996,,Active,Measurement,Impact accounting,Accounting protocol,T,NGO,Voluntary,None,Territory,Cross-sector,Multi-issue,E,Stakeholders
+chsb,Cornell Hotel Sustainability Benchmarking Index,Cornell CHSB,Cornell CHSB,Ch,2014,,Active,Measurement,Impact accounting,Rating,N,Academic,Voluntary,Second party,Site,Tourism,Multi-issue,E,Management
+ohsas,OHSAS 18001,OHSAS 18001,,Oh,1999,2021,"Replaced by ISO 45001, withdrawn 2021",Conformity,Management systems,Management system,X,Independent standard setter,Voluntary,Accredited third party,Organization,Cross-sector,Single-issue,S,Management
+estar,ENERGY STAR,ENERGY STAR,,En,1992,,Active,Conformity,Ecolabels,Certification,X,Government,Voluntary,Third party,Product,Cross-sector,Single-issue,E,Consumers
+oeko,OEKO-TEX,OEKO-TEX,,Ok,1992,,Active,Conformity,Ecolabels,Certification,X,Industry association,Voluntary,Third party,Product,Textiles,Multi-issue,ESG,Consumers
+rspo,RSPO,RSPO,,Rs,2004,,Active,Conformity,Commodity certification,Certification,X,Multi-stakeholder,Voluntary,Accredited third party,Site,Agriculture,Multi-issue,ESG,Buyers
+ispo,Indonesian Sustainable Palm Oil,ISPO,ISPO,Ip,2011,,Active,Conformity,Commodity certification,Certification,X,Government,Mandatory,Accredited third party,Site,Agriculture,Multi-issue,ESG,Buyers
+iscc,ISCC PLUS,ISCC PLUS,,Cc,2012,,Active,Conformity,Commodity certification,Certification,X,Multi-stakeholder,Voluntary,Accredited third party,Site,Cross-sector,Multi-issue,ESG,Buyers
+ggap,GLOBALG.A.P.,GLOBALG.A.P.,,Gp,1997,,Active,Conformity,Farming standards,Certification,X,Industry association,Voluntary,Accredited third party,Site,Agriculture,Multi-issue,ESG,Buyers
+vietgap,VietGAP,VietGAP,,Vg,2008,,Active,Conformity,Farming standards,Certification,X,Government,Voluntary,Third party,Site,Agriculture,Multi-issue,ESG,Buyers
+usdaorg,USDA Organic,USDA Organic,,Us,2000,,Active,Conformity,Farming standards,Certification,X,Government,Referenced in law,Accredited third party,Site,Agriculture,Multi-issue,E,Consumers
+euorg,EU organic label,EU organic,EU organic,Eo,1991,,Active,Conformity,Farming standards,Certification,X,Regulator,Referenced in law,Accredited third party,Site,Agriculture,Multi-issue,E,Consumers
+casbee,CASBEE,CASBEE,,Cb,2002,,Active,Conformity,Buildings,Certification,X,Multi-stakeholder,Voluntary,Third party,Site,Buildings,Multi-issue,E,Buyers
+passive,Passive House,Passive House,,Ph,1996,,Active,Conformity,Buildings,Certification,X,Academic,Voluntary,Third party,Site,Buildings,Single-issue,E,Buyers
+gstar,Green Star (Australia),Green Star,Green Star,Ga,2003,,Active,Conformity,Buildings,Certification,X,NGO,Voluntary,Third party,Site,Buildings,Multi-issue,ESG,Buyers
+gmark,Green Mark (Singapore),Green Mark,Green Mark,Gm,2005,,Active,Conformity,Buildings,Certification,X,Government,Referenced in law,Second party,Site,Buildings,Multi-issue,E,Buyers
+dgnb,DGNB System,DGNB,DGNB,Dg,2009,,Active,Conformity,Buildings,Certification,X,NGO,Voluntary,Third party,Site,Buildings,Multi-issue,ESG,Buyers
+gbi,Green Building Index (Malaysia),GBI Malaysia,GBI Malaysia,Gb,2009,,Active,Conformity,Buildings,Certification,X,Industry association,Voluntary,Third party,Site,Buildings,Multi-issue,E,Buyers
+greenship,Greenship (Indonesia),Greenship,Greenship,Gi,2010,,Active,Conformity,Buildings,Certification,X,NGO,Voluntary,Third party,Site,Buildings,Multi-issue,E,Buyers
+beam,BEAM Plus (Hong Kong),BEAM Plus,BEAM Plus,Be,1996,,Active,Conformity,Buildings,Certification,X,NGO,Voluntary,Third party,Site,Buildings,Multi-issue,E,Buyers
+sa8000,SA8000,SA8000,,S8,1997,,Active,Conformity,Company certification,Certification,X,NGO,Voluntary,Accredited third party,Site,Cross-sector,Multi-issue,S,Buyers
+biohot,BIO HOTELS,BIO HOTELS,,Bo,2001,,Active,Conformity,Hotel labels,Certification,X,Industry association,Voluntary,Third party,Site,Tourism,Multi-issue,E,Consumers
+darksky,DarkSky Approved Lodging,DarkSky Lodging,DarkSky Lodging,Dk,2023,,Active,Conformity,Hotel labels,Certification,X,NGO,Voluntary,Second party,Site,Tourism,Single-issue,E,Consumers
+gsign,GreenSign Hotel,GreenSign,GreenSign,Sn,2015,,Active,Conformity,Hotel labels,Certification,X,Company,Voluntary,Third party,Site,Tourism,Multi-issue,ESG,Consumers
+gpearl,Green Pearls,Green Pearls,,Pl,2012,,Active,Conformity,Hotel labels,Commitment,N,Company,Voluntary,Second party,Site,Tourism,Multi-issue,ESG,Consumers
+tlife,Travelife for Accommodation,Travelife,Travelife,Tl,2007,,Active,Conformity,Hotel labels,Certification,X,Industry association,Voluntary,Third party,Site,Tourism,Multi-issue,ESG,Buyers
+biosph,Biosphere Tourism,Biosphere,Biosphere,Bp,1998,,Active,Conformity,Tourism labels,Certification,X,NGO,Voluntary,Third party,Organization,Tourism,Multi-issue,ESG,Consumers
+earthc,EarthCheck Company Standard,EarthCheck,EarthCheck,Ea,2008,,Active,Conformity,Tourism labels,Certification,X,Company,Voluntary,Third party,Organization,Tourism,Multi-issue,ESG,Consumers
+ecoaus,ECO Certification (Ecotourism Australia),ECO Certification,ECO Certification,Au,1996,,Active,Conformity,Tourism labels,Certification,X,NGO,Voluntary,Third party,Organization,Tourism,Multi-issue,ESG,Consumers
+gtour,Green Tourism,Green Tourism,,Gt,1997,,Active,Conformity,Tourism labels,Certification,X,NGO,Voluntary,Third party,Organization,Tourism,Multi-issue,ESG,Consumers
+gglobe,Green Globe,Green Globe,,Gl,1994,,Active,Conformity,Tourism labels,Certification,X,Company,Voluntary,Third party,Organization,Tourism,Multi-issue,ESG,Consumers
+gts,Good Travel Seal,Good Travel Seal,,Go,2020,,Active,Conformity,Tourism labels,Certification,X,NGO,Voluntary,Third party,Organization,Tourism,Multi-issue,ESG,Consumers
+blue,The Blue Standard,Blue Standard,Blue Standard,On,2021,,Active,Conformity,Tourism labels,Certification,X,NGO,Voluntary,Second party,Organization,Tourism,Multi-issue,E,Consumers
+tcert,TourCert,TourCert,,To,2009,,Active,Conformity,Tourism labels,Certification,X,NGO,Voluntary,Third party,Organization,Tourism,Multi-issue,ESG,Consumers
+tsca,TSCA Tourism Business Standard,TSCA Standard,TSCA Standard,Ts,2025,,Active,Conformity,Tourism labels,Certification,X,Industry association,Voluntary,Third party,Organization,Tourism,Multi-issue,ESG,Buyers
+bflag,Blue Flag,Blue Flag,,Bf,1985,,Active,Conformity,Tourism labels,Certification,X,NGO,Voluntary,Third party,Site,Tourism,Multi-issue,E,Consumers
+rcare,Responsible Care,Responsible Care,,Rc,1985,,Active,Conformity,Industry programs,Commitment,N,Industry association,Voluntary,Second party,Organization,Chemicals,Multi-issue,ESG,Stakeholders
+gme,Green Marine Europe,Green Marine Europe,,Me,2020,,Active,Conformity,Industry programs,Certification,X,NGO,Voluntary,Third party,Organization,Shipping,Multi-issue,E,Stakeholders
+nzmh,Net Zero Methodology for Hotels,Net Zero Hotels,Net Zero Hotels,Nz,2021,,Active,Conformity,Targets,Target-setting,T,Industry association,Voluntary,None,Site,Tourism,Single-issue,E,Management
+mdgs,Millennium Development Goals,MDGs,MDGs,Md,2000,2015,Replaced by the SDGs 2015,Principles,UN agenda,Principles,N,Intergovernmental,Voluntary,None,Territory,Cross-sector,Multi-issue,ESG,Stakeholders
+prme,PRME,PRME,,Pm,2007,,Active,Principles,UN agenda,Principles,N,Intergovernmental,Voluntary,Self-declaration,Organization,Education,Multi-issue,ESG,Stakeholders
+pri,Principles for Responsible Investment,PRI,PRI,Pi,2006,,Active,Principles,Finance principles,Principles,F,Industry association,Voluntary,Self-declaration,Portfolio,Finance,Multi-issue,ESG,Investors
+equator,Equator Principles,Equator Principles,,Eq,2003,,Active,Principles,Finance principles,Principles,I,Industry association,Voluntary,Self-declaration,Site,Finance,Multi-issue,ESG,Investors
+ukmsa,UK Modern Slavery Act,UK Modern Slavery Act,,Uk,2015,,Active,Principles,Supply chain laws,Regulation,N,Government,Mandatory,Self-declaration,Organization,Cross-sector,Single-issue,S,Stakeholders
+lksg,German Supply Chain Act,German Supply Chain Act,,Lk,2021,,Active,Principles,Supply chain laws,Regulation,I,Government,Mandatory,Self-declaration,Organization,Cross-sector,Multi-issue,ESG,Stakeholders
+eutr,EU Timber Regulation,EUTR,EUTR,Et,2010,2026,Repealed by the EUDR 2026,Principles,Supply chain laws,Regulation,N,Regulator,Mandatory,Self-declaration,Product,Forestry,Single-issue,E,Stakeholders
+eudr,EU Deforestation Regulation,EUDR,EUDR,Ed,2023,,Active,Principles,Supply chain laws,Regulation,N,Regulator,Mandatory,Self-declaration,Product,Cross-sector,Single-issue,E,Stakeholders
+gcet,Global Code of Ethics for Tourism,Tourism Code of Ethics,Tourism Code of Ethics,Ct,1999,,Active,Principles,Tourism principles,Principles,N,Intergovernmental,Voluntary,None,Organization,Tourism,Multi-issue,ESG,Stakeholders
+eut2030,European Agenda for Tourism 2030,EU Tourism Agenda,EU Tourism Agenda,Ag,2022,,Active,Principles,Tourism principles,Principles,N,Intergovernmental,Voluntary,None,Territory,Tourism,Multi-issue,ESG,Stakeholders
+glasgow,Glasgow Declaration on Climate Action in Tourism,Glasgow Declaration,Glasgow Declaration,Gw,2021,,Active,Principles,Tourism principles,Commitment,N,Intergovernmental,Voluntary,Self-declaration,Organization,Tourism,Single-issue,E,Stakeholders
+earthch,Earth Charter,Earth Charter,,Eh,2000,,Active,Principles,Thresholds and systems,Principles,N,NGO,Voluntary,None,Organization,Cross-sector,Multi-issue,ESG,Stakeholders

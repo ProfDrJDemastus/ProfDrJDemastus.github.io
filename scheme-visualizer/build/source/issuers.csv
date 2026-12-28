@@ -1,78 +1,149 @@
-id,issuer,city,country,check,note
-g21,Global Reporting Initiative,Amsterdam,Netherlands,,Started in Boston in 1997
-cdsb,CDSB (hosted by CDP),London,United Kingdom,,
-iirc,International Integrated Reporting Council,London,United Kingdom,,
-tcfd,Financial Stability Board,Basel,Switzerland,,
-sasb,SASB Foundation,San Francisco,United States,,
-issb,IFRS Foundation,London,United Kingdom,,The board that writes the standards sits in Frankfurt
-tpt,Transition Plan Taskforce,London,United Kingdom,,
-nfrd,European Commission,Brussels,Belgium,,
-sfdr,European Commission,Brussels,Belgium,,
-tax,European Commission,Brussels,Belgium,,
-csrd,European Commission,Brussels,Belgium,,
-esrs,EFRAG,Brussels,Belgium,,
-cdp,CDP,London,United Kingdom,,
-tnfd,TNFD secretariat,London,United Kingdom,yes,
-csa,S&P Global,New York,United States,,Run from Zurich before S&P Global bought it
-ecov,EcoVadis,Paris,France,,
-sust,Morningstar Sustainalytics,Amsterdam,Netherlands,yes,
-msci,MSCI,New York,United States,,
-ghgp,World Resources Institute,Washington DC,United States,,Run jointly with the WBCSD in Geneva
-i14064,ISO,Geneva,Switzerland,,
-pas2050,BSI,London,United Kingdom,,
-pas2060,BSI,London,United Kingdom,,
-i14067,ISO,Geneva,Switzerland,,
-pcaf,PCAF secretariat,Utrecht,Netherlands,yes,
-i14068,ISO,Geneva,Switzerland,,
-lca,ISO,Geneva,Switzerland,,
-ncp,Capitals Coalition,The Hague,Netherlands,yes,
-aa1000,AccountAbility,London,United Kingdom,yes,
-isae3000,IAASB,New York,United States,,
-isae3410,IAASB,New York,United States,,
-issa5000,IAASB,New York,United States,,
-bs,BSI,London,United Kingdom,,
-emas,European Commission,Brussels,Belgium,,
-i26,ISO,Geneva,Switzerland,,
-i50001,ISO,Geneva,Switzerland,,
-i20121,ISO,Geneva,Switzerland,,
-i45001,ISO,Geneva,Switzerland,,
-angel,RAL for the German government,Bonn,Germany,,
-swan,Nordic Council of Ministers,Copenhagen,Denmark,,
-euel,European Commission,Brussels,Belgium,,
-gk,Foundation for Environmental Education,Copenhagen,Denmark,,
-i14020,ISO,Geneva,Switzerland,,
-c2c,Cradle to Cradle Products Innovation Institute,San Francisco,United States,yes,
-fair,Fairtrade International,Bonn,Germany,,
-ra,Rainforest Alliance,New York,United States,,
-fsc,FSC International,Bonn,Germany,,Had its first office in Oaxaca in Mexico
-msc,Marine Stewardship Council,London,United Kingdom,,
-pefc,PEFC Council,Geneva,Switzerland,,
-breeam,BRE,Watford,United Kingdom,,
-leed,US Green Building Council,Washington DC,United States,,
-well,International WELL Building Institute,New York,United States,,
-bc,B Lab,Philadelphia,United States,yes,
-sbti,Science Based Targets initiative,London,United Kingdom,,
-sbtn,Science Based Targets Network,New York,United States,yes,
-ungc,UN Global Compact,New York,United States,,
-sdgs,United Nations,New York,United States,,
-sdgc,"GRI, UN Global Compact and WBCSD",New York,United States,yes,A joint guide from three bodies; placed with the UN Global Compact
-oecd,OECD,Paris,France,,
-ungps,UN Human Rights Office,Geneva,Switzerland,,
-csddd,European Commission,Brussels,Belgium,,
-bs8900,BSI,London,United Kingdom,,
-i26000,ISO,Geneva,Switzerland,,
-i20400,ISO,Geneva,Switzerland,,
-gstc,Global Sustainable Tourism Council,Washington DC,United States,yes,
-tns,The Natural Step,Stockholm,Sweden,,
-natcap,Rocky Mountain Institute,Basalt,United States,,
-pb,Stockholm Resilience Centre,Stockholm,Sweden,,
-dough,Doughnut Economics Action Lab,Oxford,United Kingdom,yes,
-pbb,Kering,Paris,France,,Written with CISL in Cambridge
-sdpi,UNRISD,Geneva,Switzerland,,
-circ,Ellen MacArthur Foundation,Cowes,United Kingdom,,
-bs8001,BSI,London,United Kingdom,,
-i59000,ISO,Geneva,Switzerland,,
-re100,Climate Group,London,United Kingdom,,
-gfanz,GFANZ secretariat,New York,United States,yes,
-iwa42,ISO,Geneva,Switzerland,,
-vcmi,VCMI,London,United Kingdom,yes,
+id,issuer,city,country,check,note,ror,source,url
+g21,Global Reporting Initiative,Amsterdam,Netherlands,,Started in Boston in 1997,,,
+cdsb,CDSB (hosted by CDP),London,United Kingdom,,,,,
+iirc,International Integrated Reporting Council,London,United Kingdom,,,,,
+tcfd,Financial Stability Board,Basel,Switzerland,,,https://ror.org/04041kj44,Research Organization Registry,https://ror.org/04041kj44
+sasb,SASB Foundation,San Francisco,United States,,,https://ror.org/04w96wv49,Research Organization Registry,https://ror.org/04w96wv49
+issb,IFRS Foundation,London,United Kingdom,,The board that writes the standards sits in Frankfurt,,,
+tpt,Transition Plan Taskforce,London,United Kingdom,,,,,
+nfrd,European Commission,Brussels,Belgium,,,https://ror.org/00k4n6c32,Research Organization Registry,https://ror.org/00k4n6c32
+sfdr,European Commission,Brussels,Belgium,,,https://ror.org/00k4n6c32,Research Organization Registry,https://ror.org/00k4n6c32
+tax,European Commission,Brussels,Belgium,,,https://ror.org/00k4n6c32,Research Organization Registry,https://ror.org/00k4n6c32
+csrd,European Commission,Brussels,Belgium,,,https://ror.org/00k4n6c32,Research Organization Registry,https://ror.org/00k4n6c32
+esrs,EFRAG,Brussels,Belgium,,,,,
+cdp,CDP,London,United Kingdom,,,,,
+tnfd,TNFD secretariat,London,United Kingdom,yes,,,,
+csa,S&P Global,New York,United States,,Run from Zurich before S&P Global bought it,,,
+ecov,EcoVadis,Paris,France,,,,,
+sust,Morningstar Sustainalytics,Amsterdam,Netherlands,yes,,,,
+msci,MSCI,New York,United States,,,,,
+ghgp,World Resources Institute,Washington DC,United States,,Run jointly with the WBCSD in Geneva,https://ror.org/047ktk903,Research Organization Registry,https://ror.org/047ktk903
+i14064,ISO,Geneva,Switzerland,,,https://ror.org/004s85t07,Research Organization Registry,https://ror.org/004s85t07
+pas2050,BSI,London,United Kingdom,,,https://ror.org/05sjz3b60,Research Organization Registry,https://ror.org/05sjz3b60
+pas2060,BSI,London,United Kingdom,,,https://ror.org/05sjz3b60,Research Organization Registry,https://ror.org/05sjz3b60
+i14067,ISO,Geneva,Switzerland,,,https://ror.org/004s85t07,Research Organization Registry,https://ror.org/004s85t07
+pcaf,PCAF secretariat,Utrecht,Netherlands,yes,,,,
+i14068,ISO,Geneva,Switzerland,,,https://ror.org/004s85t07,Research Organization Registry,https://ror.org/004s85t07
+lca,ISO,Geneva,Switzerland,,,https://ror.org/004s85t07,Research Organization Registry,https://ror.org/004s85t07
+ncp,Capitals Coalition,The Hague,Netherlands,yes,,,,
+aa1000,AccountAbility,London,United Kingdom,yes,,,,
+isae3000,IAASB,New York,United States,,,,,
+isae3410,IAASB,New York,United States,,,,,
+issa5000,IAASB,New York,United States,,,,,
+bs,BSI,London,United Kingdom,,,https://ror.org/05sjz3b60,Research Organization Registry,https://ror.org/05sjz3b60
+emas,European Commission,Brussels,Belgium,,,https://ror.org/00k4n6c32,Research Organization Registry,https://ror.org/00k4n6c32
+i26,ISO,Geneva,Switzerland,,,https://ror.org/004s85t07,Research Organization Registry,https://ror.org/004s85t07
+i50001,ISO,Geneva,Switzerland,,,https://ror.org/004s85t07,Research Organization Registry,https://ror.org/004s85t07
+i20121,ISO,Geneva,Switzerland,,,https://ror.org/004s85t07,Research Organization Registry,https://ror.org/004s85t07
+i45001,ISO,Geneva,Switzerland,,,https://ror.org/004s85t07,Research Organization Registry,https://ror.org/004s85t07
+angel,RAL for the German government,Bonn,Germany,,,,,
+swan,Nordic Council of Ministers,Copenhagen,Denmark,,,,,
+euel,European Commission,Brussels,Belgium,,,https://ror.org/00k4n6c32,Research Organization Registry,https://ror.org/00k4n6c32
+gk,Foundation for Environmental Education,Copenhagen,Denmark,,,,"Il Sole 24 Ore, 2026",https://en.ilsole24ore.com/art/blue-flag-beaches-rise-257-liguria-heads-AIF4pK4C
+i14020,ISO,Geneva,Switzerland,,,https://ror.org/004s85t07,Research Organization Registry,https://ror.org/004s85t07
+c2c,Cradle to Cradle Products Innovation Institute,San Francisco,United States,yes,,,,
+fair,Fairtrade International,Bonn,Germany,,,,,
+ra,Rainforest Alliance,New York,United States,,,https://ror.org/0109e8m16,Research Organization Registry,https://ror.org/0109e8m16
+fsc,FSC International,Bonn,Germany,,Had its first office in Oaxaca in Mexico,,,
+msc,Marine Stewardship Council,London,United Kingdom,,,https://ror.org/047kbbm64,Research Organization Registry,https://ror.org/047kbbm64
+pefc,PEFC Council,Geneva,Switzerland,,,,,
+breeam,BRE,Watford,United Kingdom,,,https://ror.org/02fmkev06,Research Organization Registry,https://ror.org/02fmkev06
+leed,US Green Building Council,Washington DC,United States,,,https://ror.org/00h6vxx49,Research Organization Registry,https://ror.org/00h6vxx49
+well,International WELL Building Institute,New York,United States,,,,,
+bc,B Lab,Philadelphia,United States,yes,,,,
+sbti,Science Based Targets initiative,London,United Kingdom,,,,,
+sbtn,Science Based Targets Network,New York,United States,yes,,,,
+ungc,UN Global Compact,New York,United States,,,https://ror.org/04bxcqt73,Research Organization Registry,https://ror.org/04bxcqt73
+sdgs,United Nations,New York,United States,,,https://ror.org/006kxhp52,Research Organization Registry,https://ror.org/006kxhp52
+sdgc,"GRI, UN Global Compact and WBCSD",New York,United States,yes,A joint guide from three bodies; placed with the UN Global Compact,,,
+oecd,OECD,Paris,France,,,https://ror.org/0438wbg98,Research Organization Registry,https://ror.org/0438wbg98
+ungps,UN Human Rights Office,Geneva,Switzerland,,,,,
+csddd,European Commission,Brussels,Belgium,,,https://ror.org/00k4n6c32,Research Organization Registry,https://ror.org/00k4n6c32
+bs8900,BSI,London,United Kingdom,,,https://ror.org/05sjz3b60,Research Organization Registry,https://ror.org/05sjz3b60
+i26000,ISO,Geneva,Switzerland,,,https://ror.org/004s85t07,Research Organization Registry,https://ror.org/004s85t07
+i20400,ISO,Geneva,Switzerland,,,https://ror.org/004s85t07,Research Organization Registry,https://ror.org/004s85t07
+gstc,Global Sustainable Tourism Council,Washington DC,United States,yes,,,,
+tns,The Natural Step,Stockholm,Sweden,,,https://ror.org/00m3nhd65,Research Organization Registry,https://ror.org/00m3nhd65
+natcap,Rocky Mountain Institute,Basalt,United States,,,https://ror.org/03anfar33,Research Organization Registry,https://ror.org/03anfar33
+pb,Stockholm Resilience Centre,Stockholm,Sweden,,,https://ror.org/0145rpw38,Research Organization Registry,https://ror.org/0145rpw38
+dough,Doughnut Economics Action Lab,Oxford,United Kingdom,yes,,,,
+pbb,Kering,Paris,France,,Written with CISL in Cambridge,,,
+sdpi,UNRISD,Geneva,Switzerland,,,https://ror.org/00rs5qv51,Research Organization Registry,https://ror.org/00rs5qv51
+circ,Ellen MacArthur Foundation,Cowes,United Kingdom,,,https://ror.org/027nzpm35,Research Organization Registry,https://ror.org/027nzpm35
+bs8001,BSI,London,United Kingdom,,,https://ror.org/05sjz3b60,Research Organization Registry,https://ror.org/05sjz3b60
+i59000,ISO,Geneva,Switzerland,,,https://ror.org/004s85t07,Research Organization Registry,https://ror.org/004s85t07
+re100,Climate Group,London,United Kingdom,,,,,
+gfanz,GFANZ secretariat,New York,United States,yes,,,,
+iwa42,ISO,Geneva,Switzerland,,,https://ror.org/004s85t07,Research Organization Registry,https://ror.org/004s85t07
+vcmi,VCMI,London,United Kingdom,yes,,,,
+king,Institute of Directors in South Africa,Johannesburg,South Africa,,The Johannesburg stock exchange requires listed companies to apply it,,,
+incsr,Ministry of Corporate Affairs,New Delhi,India,,,https://ror.org/05ecw4k09,Research Organization Registry,https://ror.org/05ecw4k09
+pojk,Otoritas Jasa Keuangan,Jakarta,Indonesia,,,https://ror.org/03f1asf06,Research Organization Registry,https://ror.org/03f1asf06
+brsr,Securities and Exchange Board of India,Mumbai,India,,Outside assurance covers a core set of indicators only,,,
+eiti,EITI International Secretariat,Oslo,Norway,,Countries sign up and then require their companies to report,,,
+i37120,ISO,Geneva,Switzerland,,,https://ror.org/004s85t07,Research Organization Registry,https://ror.org/004s85t07
+kld,KLD Research & Analytics,Boston,United States,,"Bought by RiskMetrics in 2009, which MSCI bought in 2010",,,
+refi,London Stock Exchange Group,London,United Kingdom,,"Started as Asset4 in Switzerland, then Thomson Reuters and Refinitiv",,,
+blmesg,Bloomberg,New York,United States,,,,,
+proper,Ministry of Environment of Indonesia,Jakarta,Indonesia,,Restarted in 2002 after a pause,,,
+ftse,FTSE Russell,London,United Kingdom,,,,,
+ise,B3,São Paulo,Brazil,,,,,
+srik,KEHATI Foundation,Jakarta,Indonesia,,,,,
+bist,Borsa İstanbul,Istanbul,Türkiye,,,,,
+uigm,Universitas Indonesia,Depok,Indonesia,,,https://ror.org/0116zj450,Research Organization Registry,https://ror.org/0116zj450
+their,Times Higher Education,London,United Kingdom,,,,,
+vcs,Verra,Washington DC,United States,,,,,
+iapb,International Advisory Panel on Biodiversity Credits,Paris,France,yes,,,,
+epd,ISO,Geneva,Switzerland,,"A technical report in 2000, a standard since 2006, revised in 2026. Separate programs, such as the International EPD System, issue the declarations",https://ror.org/004s85t07,Research Organization Registry,https://ror.org/004s85t07
+pef,European Commission,Brussels,Belgium,,,https://ror.org/00k4n6c32,Research Organization Registry,https://ror.org/00k4n6c32
+ecofp,Global Footprint Network,Oakland,United States,,,,,
+chsb,Cornell Center for Hospitality Research,Ithaca,United States,,,https://ror.org/05bnh6r87,Research Organization Registry,https://ror.org/05bnh6r87
+ohsas,BSI,London,United Kingdom,,,https://ror.org/05sjz3b60,Research Organization Registry,https://ror.org/05sjz3b60
+estar,US Environmental Protection Agency,Washington DC,United States,,,https://ror.org/03tns0030,Research Organization Registry,https://ror.org/03tns0030
+oeko,OEKO-TEX Association,Zurich,Switzerland,,,,,
+rspo,Roundtable on Sustainable Palm Oil,Kuala Lumpur,Malaysia,,"Registered in Zurich, run from Kuala Lumpur",,,
+ispo,Ministry of Agriculture of Indonesia,Jakarta,Indonesia,,Required for palm oil companies in Indonesia,,,
+iscc,ISCC System,Cologne,Germany,,,,,
+ggap,FoodPLUS,Cologne,Germany,,Called EurepGAP until 2007,,,
+vietgap,Ministry of Agriculture and Environment of Vietnam,Hanoi,Vietnam,,,https://ror.org/05ep65r25,Research Organization Registry,https://ror.org/05ep65r25
+usdaorg,US Department of Agriculture,Washington DC,United States,,Certification is needed to sell a product as organic,https://ror.org/01na82s61,Research Organization Registry,https://ror.org/01na82s61
+euorg,European Commission,Brussels,Belgium,,Certification is needed to sell a product as organic,https://ror.org/00k4n6c32,Research Organization Registry,https://ror.org/00k4n6c32
+casbee,Institute for Built Environment and Carbon Neutral for SDGs,Tokyo,Japan,,,https://ror.org/00k0q6e68,Research Organization Registry,https://ror.org/00k0q6e68
+passive,Passive House Institute,Darmstadt,Germany,,The first house was built in 1991,https://ror.org/00p2sbg88,Research Organization Registry,https://ror.org/00p2sbg88
+gstar,Green Building Council of Australia,Sydney,Australia,,,https://ror.org/04pf92341,Research Organization Registry,https://ror.org/04pf92341
+gmark,Building and Construction Authority,Singapore,Singapore,,New buildings must reach a minimum level by law,https://ror.org/036ve4657,Research Organization Registry,https://ror.org/036ve4657
+dgnb,German Sustainable Building Council,Stuttgart,Germany,,,,,
+gbi,Greenbuildingindex,Kuala Lumpur,Malaysia,,,,,
+greenship,Green Building Council Indonesia,Jakarta,Indonesia,,,,,
+beam,BEAM Society,Hong Kong,China,,Began as HK-BEAM in 1996; BEAM Plus since 2010,https://ror.org/01n6k5w94,Research Organization Registry,https://ror.org/01n6k5w94
+sa8000,Social Accountability International,New York,United States,,,,,
+biohot,BIO HOTELS association,Nassereith,Austria,yes,,,,
+darksky,DarkSky International,Tucson,United States,,,,,
+gsign,GreenSign Institut,Berlin,Germany,,,,"GSTC, recognized standards for hotels",https://www.gstc.org/criteres-gstc/gstc-recognized-standards-for-hotels/?lang=fr
+gpearl,Green Pearls GmbH,Berlin,Germany,yes,A network that hotels join by meeting its requirements,,,
+tlife,Travelife Ltd,London,United Kingdom,,,,,
+biosph,Responsible Tourism Institute,Barcelona,Spain,yes,,,,
+earthc,EarthCheck Pty Ltd,Brisbane,Australia,,Ran the Green Globe label in Asia and the Pacific before using its own name,,,
+ecoaus,Ecotourism Australia,Brisbane,Australia,,,,,
+gtour,Green Tourism,Perth,United Kingdom,,,,,
+gglobe,Green Certification Inc.,Los Angeles,United States,yes,,,,
+gts,Green Destinations,Warmond,Netherlands,,,,"Travalyst list of certifications, May 2026",https://travalyst.org/wp-content/uploads/2024/04/Travalyst-Certifications-2-List-010526.pdf
+blue,Oceanic Global Foundation,New York,United States,yes,,,,
+tcert,TourCert,Stuttgart,Germany,,,,,
+tsca,Tourism Sustainability Certifications Alliance,Berlin,Germany,yes,,,,
+bflag,Foundation for Environmental Education,Copenhagen,Denmark,,Started in France in 1985,,"Il Sole 24 Ore, 2026",https://en.ilsole24ore.com/art/blue-flag-beaches-rise-257-liguria-heads-AIF4pK4C
+rcare,International Council of Chemical Associations,Brussels,Belgium,yes,Started in Canada in 1985,,,
+gme,Green Marine Europe,Biarritz,France,,,,,
+nzmh,World Sustainable Hospitality Alliance,London,United Kingdom,yes,,,,
+mdgs,United Nations,New York,United States,,,https://ror.org/006kxhp52,Research Organization Registry,https://ror.org/006kxhp52
+prme,PRME Secretariat,New York,United States,,Run by the UN Global Compact,,,
+pri,PRI Association,London,United Kingdom,,,,,
+equator,Equator Principles Association,London,United Kingdom,yes,Built on the International Finance Corporation's rules,,,
+ukmsa,Home Office,London,United Kingdom,,,https://ror.org/00y81cg83,Research Organization Registry,https://ror.org/00y81cg83
+lksg,Federal Ministry of Labour and Social Affairs,Berlin,Germany,,,https://ror.org/036e5c451,Research Organization Registry,https://ror.org/036e5c451
+eutr,European Commission,Brussels,Belgium,,"The EUDR repeals it, with some transitional rules for timber",https://ror.org/00k4n6c32,Research Organization Registry,https://ror.org/00k4n6c32
+eudr,European Commission,Brussels,Belgium,,Applies to larger companies from 30 December 2026,https://ror.org/00k4n6c32,Research Organization Registry,https://ror.org/00k4n6c32
+gcet,UN Tourism,Madrid,Spain,,,,,
+eut2030,Council of the European Union,Brussels,Belgium,,,,,
+glasgow,UN Tourism,Madrid,Spain,,,,,
+earthch,Earth Charter International,San José,Costa Rica,,,,,

@@ -1,0 +1,149 @@
+id,url,site
+g21,https://www.globalreporting.org/,GRI
+cdsb,https://www.ifrs.org/sustainability/climate-disclosure-standards-board/,IFRS Foundation
+iirc,https://integratedreporting.ifrs.org/,IFRS Foundation
+tcfd,https://www.fsb-tcfd.org/,TCFD
+sasb,https://sasb.ifrs.org/,IFRS Foundation
+issb,https://www.ifrs.org/groups/international-sustainability-standards-board/,IFRS Foundation
+tpt,https://www.ifrs.org/news-and-events/news/2024/06/issb-delivers-further-harmonisation-of-the-sustainability-disclosure-landscape-new-work-plan/,IFRS Foundation
+nfrd,https://eur-lex.europa.eu/eli/dir/2014/95/oj,EUR-Lex
+sfdr,https://eur-lex.europa.eu/eli/reg/2019/2088/oj,EUR-Lex
+tax,https://eur-lex.europa.eu/eli/reg/2020/852/oj,EUR-Lex
+csrd,https://eur-lex.europa.eu/eli/dir/2022/2464/oj,EUR-Lex
+esrs,https://eur-lex.europa.eu/eli/reg_del/2023/2772/oj,EUR-Lex
+cdp,https://www.cdp.net/,CDP
+tnfd,https://tnfd.global/,TNFD
+csa,https://www.spglobal.com/esg/csa/,S&P Global
+ecov,https://ecovadis.com/,EcoVadis
+sust,https://www.sustainalytics.com/,Morningstar Sustainalytics
+msci,https://www.msci.com/,MSCI
+ghgp,https://ghgprotocol.org/,GHG Protocol
+i14064,https://www.iso.org/standard/66453.html,ISO
+pas2050,https://www.bsigroup.com/,BSI
+pas2060,https://www.bsigroup.com/,BSI
+i14067,https://www.iso.org/standard/71206.html,ISO
+pcaf,https://carbonaccountingfinancials.com/,PCAF
+i14068,https://www.iso.org/standard/43279.html,ISO
+lca,https://www.iso.org/standard/37456.html,ISO
+ncp,https://capitalscoalition.org/capitals-approach/natural-capital-protocol/,Capitals Coalition
+aa1000,https://www.accountability.org/,AccountAbility
+isae3000,https://www.iaasb.org/,IAASB
+isae3410,https://www.iaasb.org/,IAASB
+issa5000,https://www.iaasb.org/,IAASB
+bs,https://www.bsigroup.com/,BSI
+emas,https://green-forum.ec.europa.eu/green-business/emas_en,European Commission
+i26,https://www.iso.org/iso-14001-environmental-management.html,ISO
+i50001,https://www.iso.org/iso-50001-energy-management.html,ISO
+i20121,https://www.iso.org/iso-20121-sustainable-events.html,ISO
+i45001,https://www.iso.org/iso-45001-occupational-health-and-safety.html,ISO
+angel,https://www.blauer-engel.de/en,Blue Angel
+swan,https://www.nordic-swan-ecolabel.org/,Nordic Swan
+euel,https://environment.ec.europa.eu/topics/circular-economy/eu-ecolabel_en,European Commission
+gk,https://www.greenkey.global/,Green Key
+i14020,https://www.iso.org/standard/79479.html,ISO
+c2c,https://c2ccertified.org/,Cradle to Cradle Products Innovation Institute
+fair,https://www.fairtrade.net/,Fairtrade International
+ra,https://www.rainforest-alliance.org/,Rainforest Alliance
+fsc,https://fsc.org/,FSC
+msc,https://www.msc.org/,MSC
+pefc,https://pefc.org/,PEFC
+breeam,https://breeam.com/,BRE
+leed,https://www.usgbc.org/leed,US Green Building Council
+well,https://www.wellcertified.com/,International WELL Building Institute
+bc,https://www.bcorporation.net/,B Lab
+sbti,https://sciencebasedtargets.org/,SBTi
+sbtn,https://sciencebasedtargetsnetwork.org/,SBTN
+ungc,https://unglobalcompact.org/,UN Global Compact
+sdgs,https://sdgs.un.org/goals,United Nations
+sdgc,https://sdgcompass.org/,SDG Compass
+oecd,https://mneguidelines.oecd.org/,OECD
+ungps,https://www.ohchr.org/en/publications/reference-publications/guiding-principles-business-and-human-rights,UN Human Rights Office
+csddd,https://eur-lex.europa.eu/eli/dir/2024/1760/oj,EUR-Lex
+bs8900,https://www.bsigroup.com/,BSI
+i26000,https://www.iso.org/iso-26000-social-responsibility.html,ISO
+i20400,https://www.iso.org/standard/63026.html,ISO
+gstc,https://www.gstc.org/gstc-criteria/,GSTC
+tns,https://thenaturalstep.org/,The Natural Step
+natcap,https://rmi.org/,RMI
+pb,https://www.stockholmresilience.org/research/planetary-boundaries.html,Stockholm Resilience Centre
+dough,https://doughnuteconomics.org/,Doughnut Economics Action Lab
+pbb,https://www.cisl.cam.ac.uk/resources/natural-resource-security-publications/linking-planetary-boundaries-to-business-part-of-kerings-series-on-planetary-boundaries-for-business,CISL
+sdpi,https://www.unrisd.org/,UNRISD
+circ,https://www.ellenmacarthurfoundation.org/,Ellen MacArthur Foundation
+bs8001,https://www.bsigroup.com/,BSI
+i59000,https://www.iso.org/standard/80648.html,ISO
+re100,https://www.there100.org/,RE100
+gfanz,https://www.gfanzero.com/,GFANZ
+iwa42,https://www.iso.org/netzero,ISO
+vcmi,https://vcmintegrity.org/,VCMI
+king,https://www.iodsa.co.za/,Institute of Directors in South Africa
+incsr,https://www.mca.gov.in/,Ministry of Corporate Affairs
+pojk,https://www.ojk.go.id/,Otoritas Jasa Keuangan
+brsr,https://www.sebi.gov.in/,Securities and Exchange Board of India
+eiti,https://eiti.org/,EITI
+i37120,https://www.iso.org/,ISO
+kld,https://www.msci.com/,MSCI
+refi,https://www.lseg.com/en/data-analytics/sustainable-finance/esg-scores,LSEG
+blmesg,https://www.bloomberg.com/professional/,Bloomberg
+proper,https://proper.menlhk.go.id/,PROPER
+ftse,https://www.lseg.com/en/ftse-russell/indices/ftse4good,FTSE Russell
+ise,https://iseb3.com.br/,ISE B3
+srik,https://kehati.or.id/,KEHATI
+bist,https://www.borsaistanbul.com/en,Borsa İstanbul
+uigm,https://greenmetric.ui.ac.id/,UI GreenMetric
+their,https://www.timeshighereducation.com/impactrankings,Times Higher Education
+vcs,https://verra.org/programs/verified-carbon-standard/,Verra
+iapb,https://www.iapbiocredits.org/,IAPB
+epd,https://www.iso.org/standard/14025,ISO
+pef,https://green-forum.ec.europa.eu/environmental-footprint-methods_en,European Commission
+ecofp,https://www.footprintnetwork.org/,Global Footprint Network
+chsb,https://ecommons.cornell.edu/entities/publication/c01af4e4-060a-4c53-aacb-d4991d5e729e,Cornell University
+ohsas,https://www.bsigroup.com/ohsas-18001-occupational-health-and-safety/,BSI
+estar,https://www.energystar.gov/,ENERGY STAR
+oeko,https://www.oeko-tex.com/,OEKO-TEX
+rspo,https://rspo.org/,RSPO
+ispo,https://ditjenbun.pertanian.go.id/,Directorate General of Estate Crops
+iscc,https://www.iscc-system.org/,ISCC
+ggap,https://www.globalgap.org/,GLOBALG.A.P.
+vietgap,https://mae.gov.vn/,Ministry of Agriculture and Environment
+usdaorg,https://www.ams.usda.gov/about-ams/programs-offices/national-organic-program,National Organic Program
+euorg,https://agriculture.ec.europa.eu/farming/organic-farming_en,European Commission
+casbee,https://www.ibecs.or.jp/CASBEE/english/,CASBEE
+passive,https://passivehouse.com/,Passive House Institute
+gstar,https://new.gbca.org.au/,Green Building Council of Australia
+gmark,https://www1.bca.gov.sg/buildsg/sustainability/green-mark-certification-scheme,Building and Construction Authority
+dgnb,https://www.dgnb.de/en,DGNB
+gbi,https://www.greenbuildingindex.org/,Green Building Index
+greenship,https://www.gbcindonesia.org/,Green Building Council Indonesia
+beam,https://www.beamsociety.org.hk/,BEAM Society
+sa8000,https://sa-intl.org/programs/sa8000/,Social Accountability International
+biohot,https://www.biohotels.info/,BIO HOTELS
+darksky,https://darksky.org/what-we-do/darksky-approved/lodging/lodging-guidelines/,DarkSky International
+gsign,https://www.greensign.de/,GreenSign
+gpearl,https://www.greenpearls.com/meet-us/green-pearls-requirements/,Green Pearls
+tlife,https://travelifesupport.com/,Travelife
+biosph,https://www.biospheretourism.com/,Biosphere
+earthc,https://earthcheck.org/,EarthCheck
+ecoaus,https://ecotourism.org.au/,Ecotourism Australia
+gtour,https://www.green-tourism.com/,Green Tourism
+gglobe,https://www.greenglobe.com/,Green Globe
+gts,https://gti.greendestinations.org/good-travel-seal/,Green Destinations
+blue,https://bluestandard.com/,The Blue Standard
+tcert,https://tourcert.org/,TourCert
+tsca,https://tourismsustainability.org/,TSCA
+bflag,https://www.blueflag.global/,Blue Flag
+rcare,https://icca-chem.org/,ICCA
+gme,https://greenmarineeurope.org/,Green Marine Europe
+nzmh,https://sustainablehospitalityalliance.org/,World Sustainable Hospitality Alliance
+mdgs,https://www.un.org/millenniumgoals/,United Nations
+prme,https://www.unprme.org/,PRME
+pri,https://www.unpri.org/,PRI
+equator,https://equator-principles.com/,Equator Principles Association
+ukmsa,https://www.legislation.gov.uk/ukpga/2015/30/contents,UK legislation
+lksg,https://www.gesetze-im-internet.de/lksg/,German federal law
+eutr,https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32010R0995,EUR-Lex
+eudr,https://environment.ec.europa.eu/topics/forests/eu-deforestation-regulation-eudr_en,European Commission
+gcet,https://www.untourism.int/global-code-of-ethics-for-tourism,UN Tourism
+eut2030,https://data.consilium.europa.eu/doc/document/ST-15441-2022-INIT/en/pdf,Council of the European Union
+glasgow,https://www.oneplanetnetwork.org/sites/default/files/2022-02/GlasgowDeclaration_EN_0.pdf,One Planet Network
+earthch,https://earthcharter.org/,Earth Charter International

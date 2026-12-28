@@ -1,0 +1,23 @@
+id,field,question
+earthch,materiality,"N or T? Principle 5 asks that the use of renewable resources stay within their rate of regeneration, which is a qualitative limit."
+eudr,materiality,"N or T? Products must come from land not cleared after 31 December 2020, which is an absolute limit."
+brsr,materiality,F or D? Its question on material issues asks about risk or opportunity for the business. Its other questions ask about impacts.
+nzmh,materiality,"Coded T because its targets use carbon budgets, the same reason as SBTi. Confirm."
+ecofp,materiality,Coded T because it compares demand with what nature can regenerate. Confirm.
+cdp,year,2000 is the founding of CDP. The first questionnaire dates from 2003.
+passive,year,1996 is the founding of the institute. The first house dates from 1991.
+kld,status,Its sale to RiskMetrics in 2009 and MSCI in 2010 still needs a source. A sourced link to MSCI ESG Ratings can follow.
+proper,legal,Mandatory or voluntary? The ministry chooses which companies are rated.
+lksg,status,A reform of this law was under discussion. Check that it is still in force as coded.
+earthc,year,2008 is a guess at when the EarthCheck name replaced Green Globe in the region.
+biosph,year,1998 needs a source.
+gsign,year,2015 needs a source.
+gts,year,2020 needs a source.
+tsca,year,2025 needs a source.
+tlife,year,2007 needs a source.
+gpearl,function,"Coded as a commitment, because hotels join a network by meeting requirements and receive no certificate. Confirm."
+vietgap,issuer,The agriculture ministry merged with the environment ministry in 2025. Confirm the current issuer.
+rcare,assurance,"Second party, because national associations run the checks. Some countries require an outside auditor."
+equator,unit,"Coded as Site because each financed project is assessed. Organization is arguable, because banks adopt them."
+emas,legal,"Voluntary or Referenced in law? An EU regulation sets it up, but nobody has to use it. The EU organic label is coded Referenced in law, because the law reserves the word organic for certified products."
+euel,legal,Voluntary or Referenced in law? The question is the same as for EMAS.

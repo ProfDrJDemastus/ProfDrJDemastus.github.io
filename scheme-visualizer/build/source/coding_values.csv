@@ -1,0 +1,72 @@
+trait,value,label,definition,example
+function,Principles,Principles,"States aims, values or general duties, without a method to meet or check them.",Earth Charter
+function,Guidance,Guidance,Gives practical advice on how to do something. Nobody certifies against it.,ISO 26000
+function,Commitment,Commitment,"Asks members to sign a public pledge, often with a date or target.",RE100
+function,Reporting framework,Reporting framework,Sets the structure or principles of a report and leaves most indicators open.,TCFD
+function,Reporting standard,Reporting standard,Sets the disclosures or indicators that a report must contain.,GRI Standards
+function,Regulation,Regulation,"A law or binding rule that sets duties, including the duty to report.",CSRD
+function,Taxonomy,Taxonomy,Sorts activities into sustainable and not sustainable.,EU Taxonomy
+function,Rating,Rating,Scores or ranks organizations. Includes market indexes that select companies by score.,MSCI ESG Ratings
+function,Accounting protocol,Accounting protocol,"Sets how to measure emissions, impacts or footprints.",GHG Protocol
+function,Claims standard,Claims standard,"Sets when a public claim may be made, such as carbon neutral.",ISO 14068-1
+function,Assurance standard,Assurance standard,Sets how auditors check sustainability information.,ISSA 5000
+function,Target-setting,Target-setting,"Sets the method for targets, or validates them.",SBTi
+function,Management system,Management system,"Sets requirements for policies, goals and reviews, without fixed performance levels.",ISO 14001
+function,Certification,Certification,Awards a certificate or label when set criteria are met.,FSC
+materiality,F,Financial,"Issues that affect the value, risk or return of the company or investment.",IFRS S1 and S2
+materiality,I,Impact,Issues where the organization affects people or the environment.,GRI Standards
+materiality,D,Double,Financial effects and impacts together.,ESRS
+materiality,T,Threshold-based,"Performance is judged against a limit set by nature or society, such as a carbon budget. Limits in words count too.",Planetary Boundaries
+materiality,N,Not stated,The scheme could state a basis but does not.,SDGs
+materiality,X,Not applicable,No basis is stated and the function is one of the five in the rule.,FSC
+issuer,Intergovernmental,Intergovernmental,"A body made up of states or set up by them, such as a UN agency, the OECD or the Financial Stability Board.",OECD Guidelines
+issuer,Government,Government,"A national or local government, ministry or parliament.",UK Modern Slavery Act
+issuer,Regulator,Regulator,"A body that makes binding rules for a market, such as a securities regulator or the European Commission.",BRSR
+issuer,Independent standard setter,Independent standard setter,"A body whose main work is writing standards, such as ISO, BSI, the IAASB, the IFRS Foundation or GRI.",ISO 14001
+issuer,Multi-stakeholder,Multi-stakeholder,"A body run jointly by two or more of business, civil society and the state.",FSC
+issuer,NGO,NGO,"A nonprofit run by civil society or by its members, including foundations and green building councils.",MSC
+issuer,Industry association,Industry association,A body run by companies of one or more industries.,Responsible Care
+issuer,Company,Company,A for-profit company.,EcoVadis
+issuer,Academic,Academic,"A university, a research center or a group of researchers.",UI GreenMetric
+legal,Voluntary,Voluntary,"No law requires it, and no law depends on it.",ISO 14001
+legal,Referenced in law,Referenced in law,"Laws, listing rules or public programs require it, name it or build on it in some places or for some claims.",GHG Protocol
+legal,Mandatory,Mandatory,The organizations in its scope must comply by law.,CSDDD
+assurance,None,None,"Nobody checks, or there is nothing to check.",ISO 26000
+assurance,Self-declaration,Self-declaration,The user states its own result. Outside checks are optional.,GRI Standards
+assurance,Second party,Second party,The issuer or rater checks or scores the user itself.,EcoVadis
+assurance,Third party,Third party,"An independent body checks, and the scheme does not require that body to be accredited.",BREEAM
+assurance,Accredited third party,Accredited third party,"An independent body checks, and an accreditation body has to approve it first.",FSC
+unit,Organization,Organization,A whole company or other organization.,B Corp
+unit,Site,Site,"A building, hotel, farm, forest, fishery, beach or project.",LEED
+unit,Product,Product,"A product, material or service.",EU Ecolabel
+unit,Portfolio,Portfolio,"Loans, investments or funds.",PCAF
+unit,Territory,Territory,"A city, region, country or the planet.",SDGs
+sector,Cross-sector,Cross-sector,"Any industry, or many unrelated ones.",GRI Standards
+sector,Agriculture,Agriculture,Farming and farm products.,GLOBALG.A.P.
+sector,Buildings,Buildings,"Design, construction or use of buildings.",LEED
+sector,Chemicals,Chemicals,Chemical companies.,Responsible Care
+sector,Education,Education,Universities and schools.,PRME
+sector,Events,Events,Events and their organizers.,ISO 20121
+sector,Extractives,Extractives,"Oil, gas and mining.",EITI
+sector,Finance,Finance,"Banks, investors and insurers.",PRI
+sector,Fisheries,Fisheries,Fishing and fish products.,MSC
+sector,Forestry,Forestry,Forests and wood products.,PEFC
+sector,Shipping,Shipping,"Ships, ports and shipyards.",Green Marine Europe
+sector,Textiles,Textiles,Textiles and clothing.,OEKO-TEX
+sector,Tourism,Tourism,"Hotels, destinations, tour operators and beaches.",GSTC Criteria
+breadth,Single-issue,Single-issue,One topic.,GHG Protocol
+breadth,Multi-issue,Multi-issue,Two or more topics.,GRI Standards
+pillars,E,Environmental,Only or mainly environmental issues.,ISO 14001
+pillars,S,Social,Only or mainly social issues.,SA8000
+pillars,ESG,Environmental and social,"Environmental and social issues, with or without governance.",B Corp
+audience,Investors,Investors,"Investors, lenders or insurers.",TCFD
+audience,Stakeholders,Stakeholders,"The public, affected people, regulators, or several groups at once.",GRI Standards
+audience,Management,Management,The organization's own managers.,ISO 14001
+audience,Buyers,Buyers,"Business customers, tenants or purchasing teams.",EcoVadis
+audience,Consumers,Consumers,People who buy or book for themselves.,Fairtrade
+state,yes,Yes,"At least one government, regulator or intergovernmental body.",EU Ecolabel
+state,no,No,None of these.,B Corp
+business,yes,Yes,At least one company or business association.,Responsible Care
+business,no,No,None of these.,Earth Charter
+civil_society,yes,Yes,"At least one NGO, foundation, labor group or research center.",MSC
+civil_society,no,No,None of these.,MSCI ESG

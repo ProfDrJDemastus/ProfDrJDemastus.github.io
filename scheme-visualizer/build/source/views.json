@@ -1,0 +1,193 @@
+{
+ "overview": [
+  "wheel/",
+  "wheel",
+  "The wheel",
+  "Family poster",
+  "All __N_VERSIONS__ schemes and versions in one family poster."
+ ],
+ "groups": [
+  {
+   "name": "Lineage",
+   "title": "Lineage: who descends from whom",
+   "text": "Lifelines, fossil layers, pedigrees and inherited traits, showing how schemes grow from, merge into and replace one another. The wheel above is the overview.",
+   "views": [
+    [
+     "genealogy/",
+     "genealogy",
+     "Genealogy timeline",
+     "Family record",
+     "Lifelines from 1976 to today that merge, end and hand over, such as SASB and TCFD into ISSB. Every link has a source."
+    ],
+    [
+     "prototypes/#strata",
+     "strata",
+     "Strata",
+     "Geological column",
+     "Every scheme and version as a rock layer by year, with fossils and the 2021 to 2024 consolidation layer."
+    ],
+    [
+     "prototypes/#gedcom",
+     "gedcom",
+     "GEDCOM pedigree",
+     "Genealogy software",
+     "Every lineage as a family-history file, with a pedigree chart for any scheme that has predecessors."
+    ],
+    [
+     "prototypes/#inherit",
+     "inheritance",
+     "Inheritance",
+     "Mendelian genetics chart",
+     "Which coded traits each successor kept from each predecessor."
+    ]
+   ]
+  },
+  {
+   "name": "Resemblance",
+   "title": "Resemblance: who is like whom",
+   "text": "Views built from the ten coded traits, regardless of history.",
+   "views": [
+    [
+     "family-trials/#cladogram",
+     "cladogram",
+     "Cladogram",
+     "Biological classification",
+     "Schemes clustered by shared traits. Hover a branch to see what its members have in common."
+    ],
+    [
+     "prototypes/#niche",
+     "niche-space",
+     "Niche space",
+     "Community ecology",
+     "A trait map where crowded niches suggest competition and merger."
+    ],
+    [
+     "prototypes/#key",
+     "key",
+     "Dichotomous key",
+     "Field guide",
+     "Identify any scheme by answering yes-or-no questions about its traits."
+    ]
+   ]
+  },
+  {
+   "name": "Classification",
+   "title": "Classification: where the gaps are",
+   "text": "Grids and counts that show which kinds of scheme exist, and which do not.",
+   "views": [
+    [
+     "periodic-table/",
+     "periodic-table",
+     "Periodic table",
+     "Chemistry wall chart",
+     "One fixed cell per scheme, grouped by family. Recolor by trait, then use the gap finder to see what is missing."
+    ],
+    [
+     "prototypes/#seats",
+     "hemicycle",
+     "Hemicycle",
+     "Parliament seating chart",
+     "Seats by materiality basis, from financial to not applicable."
+    ],
+    [
+     "family-trials/#alluvial",
+     "alluvial",
+     "Alluvial",
+     "Flow chart",
+     "Active schemes by decade, stacked by materiality basis or by any other color you choose."
+    ]
+   ]
+  },
+  {
+   "name": "Networks",
+   "title": "Networks: who is tied to whom",
+   "text": "Founders, hosts, partners and documented ties that connect schemes across families.",
+   "views": [
+    [
+     "family-trials/#interlocks",
+     "interlocks",
+     "Interlocks",
+     "Board interlock network",
+     "Schemes linked through the organizations that founded, host or back them."
+    ],
+    [
+     "prototypes/#web",
+     "food-web",
+     "Food web",
+     "Ecological trophic levels",
+     "Producers at the bottom, schemes that build on others above."
+    ]
+   ]
+  },
+  {
+   "name": "Power and reach",
+   "title": "Power and reach: who makes them and who uses them",
+   "text": "Legal force, the bodies behind each scheme, and where and how widely schemes are used and studied.",
+   "views": [
+    [
+     "makers-and-users/#law",
+     "voluntary-to-law",
+     "Voluntary to law",
+     "Staircase",
+     "Which voluntary schemes feed into law, and where they enter. Every link has a source."
+    ],
+    [
+     "makers-and-users/#triangle",
+     "governance-triangle",
+     "Governance triangle",
+     "Political science",
+     "State, business and civil society behind each scheme, year by year."
+    ],
+    [
+     "makers-and-users/#limits",
+     "where-limits-come-from",
+     "Where limits come from",
+     "Dot matrix",
+     "Who stands behind the schemes that measure against ecological limits, and who stands behind the rest."
+    ],
+    [
+     "makers-and-users/#adoption",
+     "adoption",
+     "Adoption",
+     "Dot plot",
+     "Published user counts for __N_ADOPTION__ schemes, from 174 certificates to over 850,000."
+    ],
+    [
+     "makers-and-users/#map",
+     "issuer-map",
+     "Map of issuers",
+     "World map",
+     "Where the issuers sit, in __N_COUNTRIES__ countries."
+    ],
+    [
+     "makers-and-users/#used",
+     "used-where",
+     "Issued here, used there",
+     "Flow map",
+     "Eight schemes and the countries that use them most."
+    ],
+    [
+     "makers-and-users/#attention",
+     "research-attention",
+     "Research attention",
+     "Heat map",
+     "Papers per year that name each scheme, from 1995 to today."
+    ]
+   ]
+  },
+  {
+   "name": "Play",
+   "title": "Play",
+   "text": "For teaching and outreach.",
+   "views": [
+    [
+     "prototypes/#cards",
+     "cards",
+     "Top Trumps",
+     "Card game",
+     "A card for every scheme. Pick a stat and deal two."
+    ]
+   ]
+  }
+ ]
+}

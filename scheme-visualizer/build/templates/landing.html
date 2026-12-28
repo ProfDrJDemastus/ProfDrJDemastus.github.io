@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Sustainability Scheme Visualizer</title>
-<meta name="description" content="__VIEWS__ interactive ways to explore how __N_SCHEMES__ sustainability schemes, standards and frameworks relate: family trees, networks, a periodic table, a map and more.">
+<meta name="description" content="__VIEWS__ interactive ways to explore __N_SCHEMES__ sustainability schemes, standards and frameworks: family trees, networks, a periodic table, maps, adoption figures and a profile for each scheme.">
 __CITE_META__
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Libre+Caslon+Text:wght@400;700&display=swap">
 <style>
@@ -25,6 +25,7 @@ a{color:var(--acc)}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 .hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:40px;align-items:center}
 .hero p.lead{font-size:18px;max-width:52ch;margin:18px 0 0}
+.find{display:inline-flex;align-items:center;min-height:46px;padding:0 20px;border-radius:6px;background:var(--acc);color:var(--bg);text-decoration:none;font-weight:500}.find:hover{text-decoration:underline}.find:focus-visible{outline:2px solid var(--acc);outline-offset:3px}
 .stats{display:flex;flex-wrap:wrap;gap:14px 28px;margin-top:26px}.stats div{white-space:nowrap}.stats b{display:block;font:400 32px/1 "Libre Caslon Text",Georgia,serif}.stats span{font-size:13px;color:var(--mut)}
 .legend{display:flex;flex-wrap:wrap;gap:8px 16px;margin-top:22px;font-size:14px}.legend span{display:inline-flex;gap:7px;align-items:center;white-space:nowrap}.legend i{width:12px;height:12px;border-radius:50%;display:inline-block}
 .feature{display:block;text-decoration:none;color:inherit;border:1px solid var(--rule);border-radius:14px;overflow:hidden;background:var(--bg)}
@@ -55,14 +56,17 @@ a{color:var(--acc)}
 <header class="band"><div class="wrap hero">
 <div>
 <h1>Sustainability Scheme Visualizer</h1>
-<p class="lead">__VIEWS__ ways to see how sustainability schemes, standards and frameworks relate to one another: who descends from whom, who backs whom, how alike they are, who uses them, and where the gaps are. Every view is interactive. Hover any scheme or group to see its details and connections.</p>
-<div class="stats" id="stats"><div><b>__N_SCHEMES__</b><span>schemes</span></div><div><b>__N_VERSIONS__</b><span>schemes and versions</span></div><div><b>__N_FAMILIES__</b><span>families</span></div><div><b>__N_VIEWS__</b><span>views</span></div></div>
+<p class="lead">__VIEWS__ ways to see how sustainability schemes, standards and frameworks relate to one another: who descends from whom, who backs whom, how alike they are, who uses them, and where the gaps are. Hover any scheme or group for its details, or look one up.</p>
+<p style="margin:20px 0 0"><a class="find" href="schemes/">Look up a scheme</a></p>
+<div class="stats" id="stats"><div><b>__N_SCHEMES__</b><span>schemes</span></div><div><b>__N_FAMILIES__</b><span>families</span></div><div><b>__N_COUNTRIES__</b><span>countries of issue</span></div><div><b>__N_LINKS__</b><span>sourced links</span></div></div>
 <div class="legend"><span><i style="background:var(--F)"></i>Financial</span><span><i style="background:var(--I)"></i>Impact</span><span><i style="background:var(--D)"></i>Double</span><span><i style="background:var(--T)"></i>Threshold-based</span><span><i style="background:var(--N)"></i>Not stated</span><span><i style="background:var(--X)"></i>Not applicable</span></div>
 </div>
 <a class="feature" href="wheel/"><img src="img/wheel.jpg" alt="Radial family tree of sustainability schemes" width="640" height="400"><div><b>Start with the wheel</b><span>All __N_VERSIONS__ schemes and versions in one family poster</span></div></a>
 </div></header>
 
-<main id="views"></main>
+<main id="views">
+__CARDS__
+</main>
 
 <section class="band group" id="cite"><div class="wrap">
 <h2>Cite this</h2><p class="q">Use this when you take data, charts or screenshots from the site. Add the date you visited, because the coding is still being checked.</p>
@@ -72,39 +76,15 @@ a{color:var(--acc)}
 </div></div></section>
 
 <footer class="foot band"><div class="wrap cols">
-<div><h3>About the data</h3><p>Each scheme is coded on ten traits (function, materiality basis, issuer, legal force, assurance, unit of analysis, sector, issue breadth, ESG pillars and audience), plus founding bodies. The coding is provisional and is being checked against official documents. The __N_LINKS__ links between schemes each have a published source: __N_CONFIRMED__ are confirmed and __N_PARTLY__ partly confirmed. The __N_ADOPTION__ adoption figures have a source each. The bodies behind each scheme and the issuer locations are still to be sourced.</p></div>
-<div><h3>Download</h3><p><a href="data/sustainability-scheme-codebook.xlsx">sustainability-scheme-codebook.xlsx</a>: the master workbook, with the codebook, coding, links, makers and adoption figures.</p><p><a href="data/codebook.csv">codebook.csv</a>: definition and allowed values of every field, including fields not coded yet.</p><p><a href="data/schemes.csv">schemes.csv</a>: one row per scheme with every coded trait and its backing bodies.</p><p><a href="data/links.csv">links.csv</a>: one row per link between schemes, with type, year, note and source.</p><p><a href="data/makers.csv">makers.csv</a>: the issuer, its location and the kinds of body behind each scheme.</p><p><a href="data/adoption.csv">adoption.csv</a>: published user counts, with date and source.</p><p><a href="data/scheme-data.json">scheme-data.json</a>: the full dataset behind every view, including versions and links.</p></div>
-<div><h3>Author</h3><p>Dr. James Demastus, University of Deusto. Part of ongoing research on sustainability schemes and strong sustainability.</p><p><a href="https://orcid.org/__ORCID__">ORCID __ORCID__</a></p><p><a href="__CODE_URL__">Source tables and build code</a></p></div>
+<div><h3>Which schemes are in</h3><p>A scheme gets in when the author has studied it, when at least __N_ENOUGH__ articles name it, or when it is a direct relative of a scheme that is in. __N_KEPT__ earlier entries meet none of these and are kept from version 1.0. <a href="schemes/#rule">See the rule and the __N_LEFTOUT__ schemes left out</a>.</p>
+<h3 style="margin-top:20px">What is checked and what is not</h3><p>Each scheme is coded on ten traits. The codes were drafted with AI assistance, are provisional and have not been through a second coder. __N_QUESTIONS__ of them are listed as open questions. All __N_LINKS__ links between schemes have a published source: __N_CONFIRMED__ are confirmed and __N_PARTLY__ partly confirmed. So do the __N_ADOPTION__ adoption figures and the use by country. __N_LOCATED__ of __N_SCHEMES__ issuer locations are sourced. The bodies behind each scheme are still mostly from desk knowledge.</p></div>
+<div><h3>Download</h3><p><a href="data/sustainability-scheme-codebook.xlsx">sustainability-scheme-codebook.xlsx</a>: the master workbook.</p><p><a href="data/codebook.csv">codebook.csv</a>: definition and allowed values of every field.</p><p><a href="data/coding-guide.csv">coding-guide.csv</a>: the definition and decision rule behind every code.</p><p><a href="data/schemes.csv">schemes.csv</a>: one row per scheme with every code.</p><p><a href="data/links.csv">links.csv</a>: one row per link, with type, year, note and source.</p><p><a href="data/makers.csv">makers.csv</a>: issuer, location and kinds of body behind each scheme.</p><p><a href="data/adoption.csv">adoption.csv</a> and <a href="data/use-by-country.csv">use-by-country.csv</a>: published user counts, with date and source.</p><p><a href="data/articles-by-year.csv">articles-by-year.csv</a>: articles in OpenAlex that name each scheme.</p><p><a href="data/screening.csv">screening.csv</a>: every scheme checked, with the decision and reason.</p><p><a href="data/open-questions.csv">open-questions.csv</a>: codes that still need a decision or a source.</p><p><a href="data/scheme-data.json">scheme-data.json</a>: the data behind the charts.</p></div>
+<div><h3>Author</h3><p>Dr. James Demastus, University of Deusto. Part of ongoing research on sustainability schemes and strong sustainability.</p><p><a href="https://orcid.org/__ORCID__">ORCID __ORCID__</a></p>
+<h3 style="margin-top:20px">License</h3><p>Data and charts: <a rel="license" href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. You may reuse and adapt them, including commercially, if you credit the author. Code: MIT. <a href="__CODE_URL__">Source tables and build code</a>. Map shapes are from Natural Earth and article counts from OpenAlex.</p></div>
 </div></footer>
 
 <script>
 {
-const GROUPS=[
- {h:'Lineage: who descends from whom',q:'Lifelines, fossil layers, pedigrees and inherited traits, showing how schemes grow from, merge into and replace one another. The wheel above is the overview.',v:[
-  ['genealogy/','genealogy','Genealogy timeline','Family record','Lifelines from 1976 to today that merge, end and hand over, such as SASB and TCFD into ISSB. Every link has a source.'],
-  ['prototypes/#strata','strata','Strata','Geological column','Every scheme and version as a rock layer by year, with fossils and the 2021 to 2024 consolidation layer.'],
-  ['prototypes/#gedcom','gedcom','GEDCOM pedigree','Genealogy software','Every lineage as a family-history file, with a pedigree chart for any scheme that has predecessors.'],
-  ['prototypes/#inherit','inheritance','Inheritance','Mendelian genetics chart','Which coded traits each successor kept from each predecessor.']]},
- {h:'Resemblance: who is like whom',q:'Views built from the ten coded traits, regardless of history.',v:[
-  ['family-trials/#cladogram','cladogram','Cladogram','Biological classification','Schemes clustered by shared traits. Hover a branch to see what its members have in common.'],
-  ['prototypes/#niche','niche-space','Niche space','Community ecology','A trait map where crowded niches suggest competition and merger.'],
-  ['prototypes/#key','key','Dichotomous key','Field guide','Identify any scheme by answering yes-or-no questions about its traits.']]},
- {h:'Classification: where the gaps are',q:'Grids and counts that show which kinds of scheme exist, and which do not.',v:[
-  ['periodic-table/','periodic-table','Periodic table','Chemistry wall chart','One fixed cell per scheme, grouped by family. Recolor by trait, then use the gap finder to see what is missing.'],
-  ['prototypes/#seats','hemicycle','Hemicycle','Parliament seating chart','Seats by materiality basis, from financial to not applicable.'],
-  ['family-trials/#alluvial','alluvial','Alluvial','Flow chart','Active schemes by decade and materiality basis.']]},
- {h:'Networks: who is tied to whom',q:'Founders, hosts, partners and documented ties that connect schemes across families.',v:[
-  ['family-trials/#interlocks','interlocks','Interlocks','Board interlock network','Schemes linked through the organizations that founded, host or back them.'],
-  ['prototypes/#web','food-web','Food web','Ecological trophic levels','Producers at the bottom, schemes that build on others above. GHG Protocol feeds the most.']]},
- {h:'Power and reach: who makes them and who uses them',q:'Legal force, the bodies behind each scheme, published adoption figures and where the issuers sit.',v:[
-  ['makers-and-users/#law','voluntary-to-law','Voluntary to law','Staircase','Which voluntary schemes feed into law, and where they enter. Every link has a source.'],
-  ['makers-and-users/#triangle','governance-triangle','Governance triangle','Political science','State, business and civil society behind each scheme, year by year. One zone is empty.'],
-  ['makers-and-users/#adoption','adoption','Adoption','Dot plot','Published user counts for __N_ADOPTION__ schemes, from 174 certificates to over 850,000.'],
-  ['makers-and-users/#map','issuer-map','Map of issuers','World map','Where the issuers sit. All are in eight European countries and the United States.']]},
- {h:'Play',q:'For teaching and outreach.',v:[
-  ['prototypes/#cards','cards','Top Trumps','Card game','A card for every scheme. Pick a stat and deal two.']]}];
-const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-document.getElementById('views').innerHTML=GROUPS.map(g=>`<section class="band group"><div class="wrap"><h2>${esc(g.h)}</h2><p class="q">${esc(g.q)}</p><div class="cards">${g.v.map(([href,img,t,form,d])=>`<a class="card" href="${href}"><img src="img/${img}.jpg" alt="${esc(t)} preview" width="640" height="400" loading="lazy"><div class="t"><span class="form">${esc(form)}</span><h3>${esc(t)}</h3><p>${esc(d)}</p><span class="go">Open view &rarr;</span></div></a>`).join('')}</div></div></section>`).join('');
 document.querySelectorAll('[data-copy]').forEach(b=>{const label=b.textContent;b.addEventListener('click',async()=>{const el=document.getElementById(b.dataset.copy);let ok=true;
  try{await navigator.clipboard.writeText(el.textContent.trim())}catch(e){const r=document.createRange();r.selectNodeContents(el);const s=getSelection();s.removeAllRanges();s.addRange(r);ok=document.execCommand&&document.execCommand('copy')}
  b.textContent=ok?'Copied':'Selected. Press Ctrl or Cmd and C';setTimeout(()=>b.textContent=label,2200)})});

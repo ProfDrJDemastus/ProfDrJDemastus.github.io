@@ -43,7 +43,7 @@ table{border-collapse:collapse;width:100%;font-size:14px;min-width:820px}th,td{t
 </div></header>
 <section class="band gap" id="links"><div class="wrap">
 <h2>Every link and its source</h2>
-<p class="lead">The table follows the link types switched on above. Read each row from left to right. Sources were checked through search excerpts, so open the original before citing it.</p>
+<p class="lead">The table follows the link types switched on above. Read each row from left to right. Most sources were checked through search excerpts, so open the original before citing it.</p>
 <div class="scroll"><table id="t"></table></div>
 </div></section>
 <div class="tip" id="tip" role="status"></div>
@@ -52,7 +52,7 @@ table{border-collapse:collapse;width:100%;font-size:14px;min-width:820px}th,td{t
 const D=__P__;
 const K=['Merged into','Replaced by','Handed over to','Basis for','Required or used by','Aligned with','Rival of'];
 const REV=['Took in','Replaced','Took over from','Based on','Requires or uses','Aligned with','Rival of'];
-const on=new Set([0,1,2,3,6]);let pin=null,cur=null;
+const on=new Set([0,1,2,3,6]);let pin=null,cur=null,found=null;
 const $=i=>document.getElementById(i),esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 D.l.forEach((l,i)=>{l.i=i;l.k=K.indexOf(l.t)});
 const nS=Object.keys(D.n).length-1;
@@ -73,28 +73,33 @@ function draw(){
   E+=`<g class="e" data-l="${l.i}"><path class="k" d="${d}" stroke="var(--k${l.k})" ${l.c[0]==='P'?'stroke-dasharray="5 4"':''} ${l.k===6?'':'marker-end="url(#m'+l.k+')"'}/><path class="hit" d="${d}"/></g>`});
  const last={};D.l.forEach(l=>{if(l.y&&vis(l))last[l.a]=Math.max(last[l.a]||0,l.y)});
  D.g.forEach(([,ids])=>ids.forEach(i=>{const n=D.n[i],a=X(n.y),b=X(n.e||2026.9),yy=Y[i];
-  g+=`<g data-n="${i}" tabindex="0" role="button" aria-label="${esc(n.n)}, ${n.y}${n.e?' to '+n.e:''}"><rect x="${a-6}" y="${yy-20}" width="${Math.max(b-a+12,n.s.length*7.4+16)}" height="27" fill="transparent"/>${i==="issb"?`<line x1="${X(2021.85)}" x2="${a}" y1="${yy}" y2="${yy}" stroke="var(--ink)" stroke-width="1.4" stroke-dasharray="3 3"/>`:""}<line x1="${a}" x2="${b}" y1="${yy}" y2="${yy}" stroke="${n.e?'var(--mut)':'var(--ink)'}" stroke-width="${i==='vrf'?1.4:2.4}" ${i==='vrf'?'stroke-dasharray="3 3"':''}/>`+(n.e?`<path d="M${b-4},${yy-4}l8,8m0,-8l-8,8" stroke="var(--mut)" stroke-width="1.8"/>`:'')+`<circle cx="${a}" cy="${yy}" r="4.5" fill="${n.e?'var(--bg)':'var(--ink)'}" stroke="${n.e?'var(--mut)':'var(--ink)'}" stroke-width="1.8"/>`+(n.v||[]).slice(1).map(([t])=>`<path d="M${X(t)},${yy-5}v10" stroke="var(--ink)" stroke-width="2"/>`).join('')+`<text x="${a+7}" y="${yy-7}">${esc(n.s)}</text></g>`}));
+  g+=`<g data-n="${i}" tabindex="0" role="button" aria-label="${esc(n.n)}, ${n.y}${n.e?' to '+n.e:''}"><rect x="${a-6}" y="${yy-20}" width="${Math.max(b-a+12,n.s.length*7.4+16)}" height="27" fill="transparent"/>${i==="issb"?`<line x1="${X(2021.85)}" x2="${a}" y1="${yy}" y2="${yy}" stroke="var(--ink)" stroke-width="1.4" stroke-dasharray="3 3"/>`:""}<line x1="${a}" x2="${b}" y1="${yy}" y2="${yy}" stroke="${n.e?'var(--mut)':'var(--ink)'}" stroke-width="${i==='vrf'?1.4:2.4}" ${i==='vrf'?'stroke-dasharray="3 3"':''}/>`+(n.e?`<path d="M${b-4},${yy-4}l8,8m0,-8l-8,8" stroke="var(--mut)" stroke-width="1.8"/>`:'')+`<circle cx="${a}" cy="${yy}" r="4.5" fill="${n.e?'var(--bg)':'var(--ink)'}" stroke="${n.e?'var(--mut)':'var(--ink)'}" stroke-width="1.8"/>`+(n.v||[]).slice(1).map(([t])=>`<path d="M${X(t)},${yy-5}v10" stroke="var(--ink)" stroke-width="2"/>`).join('')+`<text x="${a+7}" y="${yy-7}" data-from="${a+7}" data-to="${b-8}">${esc(n.s)}</text></g>`}));
  const mk=K.map((_,i)=>`<marker id="m${i}" viewBox="0 0 8 8" refX="6" refY="4" markerWidth="4.5" markerHeight="4.5" orient="auto"><path d="M0 0L8 4L0 8z" fill="var(--k${i})"/></marker>`).join('');
- el.innerHTML=`<svg viewBox="0 0 ${W} ${H}" height="${H}" role="group" aria-label="Timeline of scheme lifelines and the links between them"><defs>${mk}</defs>${ax}${heads}<g>${E}</g>${g}</svg>`;if(first)sc.scrollLeft=1e4;mark()}
+ el.innerHTML=`<svg viewBox="0 0 ${W} ${H}" height="${H}" role="group" aria-label="Timeline of scheme lifelines and the links between them"><defs>${mk}</defs>${ax}${heads}<g>${E}</g>${g}</svg>`;if(first){sc.scrollLeft=1e4;sc.addEventListener('scroll',follow,{passive:true})}follow();mark()}
+// names and headings of lines that start off screen follow the left edge
+function follow(){const s=$('c').parentNode.scrollLeft;$('c').querySelectorAll('text[data-from]').forEach(t=>{const f=+t.dataset.from;t.setAttribute('x',Math.max(f,Math.min(s+4,+t.dataset.to-t.textContent.length*7)))});$('c').querySelectorAll('text.gh').forEach(t=>t.setAttribute('x',s))}
 function table(){const rows=D.l.filter(vis);
  $('t').innerHTML='<thead><tr><th>From</th><th>Link</th><th>To</th><th>Year</th><th>What happened</th><th>Check</th><th>Source</th></tr></thead><tbody>'+rows.map(l=>`<tr><td>${esc(D.n[l.a].s)}</td><td><i class="sw" style="background:var(--k${l.k})"></i>${l.t}</td><td>${esc(D.n[l.b].s)}</td><td>${l.y||''}</td><td>${esc(l.w)}</td><td>${l.c}</td><td><a href="${esc(l.u)}" target="_blank" rel="noopener">${esc(l.s)}</a></td></tr>`).join('')+'</tbody>'}
 const src=l=>`<a href="${esc(l.u)}" target="_blank" rel="noopener">${esc(l.s)}</a>`;
 function html(k){if(k[0]==='l'){const l=D.l[+k.slice(2)];return`<b>${esc(D.n[l.a].s)} to ${esc(D.n[l.b].s)}</b><span class="m"><i class="sw" style="background:var(--k${l.k})"></i>${l.t}, ${l.y} · ${l.c}</span>${esc(l.w)}<p>Source: ${src(l)}</p>`}
  const i=k.slice(2),n=D.n[i],ls=D.l.filter(l=>vis(l)&&(l.a===i||l.b===i)).sort((a,b)=>(a.y||0)-(b.y||0)),hid=D.l.filter(l=>!vis(l)&&(l.a===i||l.b===i)).length;
- return`<b>${esc(n.n)}</b><span class="m">${n.y}${n.e?' to '+n.e:''} · ${esc(n.f)}${n.st==='Active'?'':' · '+esc(n.st)}</span>`+(n.v?`<p>Versions: ${n.v.map(([t,m])=>esc(m)+(m.includes(t)?'':` (${t})`)).join(', ')}.</p>`:'')+(n.b?`<p>${esc(n.b)}</p>`:'')+(ls.map(l=>`<p><i class="sw" style="background:var(--k${l.k})"></i><b style="font-weight:600">${l.a===i?l.t:REV[l.k]} ${esc(D.n[l.a===i?l.b:l.a].s)}</b>${l.y?' ('+l.y+')':''}. ${esc(l.w)}${pin?' '+src(l):''}</p>`).join('')||'<p>No links of the types shown.</p>')+(hid?`<p class="m">${hid} more with other link types switched on.</p>`:'')}
+ return`<b>${esc(n.n)}</b><span class="m">${n.y}${n.e?' to '+n.e:''} · ${esc(n.f)}${n.st==='Active'?'':' · '+esc(n.st)}</span>`+(n.v?`<p>Versions: ${n.v.map(([t,m])=>esc(m)+(m.includes(t)?'':` (${t})`)).join(', ')}.</p>`:'')+(n.b?`<p>${esc(n.b)}</p>`:'')+(ls.map(l=>`<p><i class="sw" style="background:var(--k${l.k})"></i><b style="font-weight:600">${l.a===i?l.t:REV[l.k]} ${esc(D.n[l.a===i?l.b:l.a].s)}</b>${l.y?' ('+l.y+')':''}. ${esc(l.w)}${pin?' '+src(l):''}</p>`).join('')||'<p>No links of the types shown.</p>')+(hid?`<p class="m">${hid} more with other link types switched on.</p>`:'')+(pin&&i!=='vrf'?`<p><a href="${SV.profile(i)}">Open profile</a></p>`:'')}
 function mark(){const c=$('c');c.classList.toggle('dim',!!cur);c.querySelectorAll('.on').forEach(e=>e.classList.remove('on'));if(!cur)return;const N=new Set(),Es=new Set();
  if(cur[0]==='l'){const l=D.l[+cur.slice(2)];Es.add(l.i);N.add(l.a);N.add(l.b)}else{const i=cur.slice(2);N.add(i);D.l.forEach(l=>{if(vis(l)&&(l.a===i||l.b===i)){Es.add(l.i);N.add(l.a);N.add(l.b)}})}
  c.querySelectorAll('[data-n]').forEach(e=>e.classList.toggle('on',N.has(e.dataset.n)));c.querySelectorAll('[data-l]').forEach(e=>e.classList.toggle('on',Es.has(+e.dataset.l)))}
 const tip=$('tip');
 function show(k,x,y){if(cur!==k||!tip.classList.contains('on')||pin){cur=k;tip.innerHTML=html(k)+`<p class="m">${pin?'Tap elsewhere to close':'Tap to pin and open sources'}</p>`;mark()}tip.classList.add('on');tip.classList.toggle('pin',!!pin);
  const w=tip.offsetWidth,h=tip.offsetHeight,vw=document.documentElement.clientWidth,vh=innerHeight;let l=x+16,t=y+14;if(l+w>vw-8)l=Math.max(8,x-w-16);if(t+h>vh-8)t=Math.max(8,vh-h-8);tip.style.left=l+scrollX+'px';tip.style.top=t+scrollY+'px'}
-function hide(){cur=null;pin=null;tip.classList.remove('on','pin');mark()}
+function hide(){cur=found;pin=null;tip.classList.remove('on','pin');mark()}
 const key=e=>{const t=e.target.closest&&e.target.closest('#c [data-n],#c [data-l]');return t?(t.dataset.n?'n:'+t.dataset.n:'l:'+t.dataset.l):null};
-document.addEventListener('pointermove',e=>{if(pin||e.pointerType==='touch')return;const k=key(e);if(k)show(k,e.clientX,e.clientY);else if(cur)hide()});
+document.addEventListener('pointermove',e=>{if(pin||e.pointerType==='touch')return;const k=key(e);if(k)show(k,e.clientX,e.clientY);else if(cur!==found||tip.classList.contains('on'))hide()});
 document.addEventListener('click',e=>{if(e.target.closest('#tip'))return;const k=key(e);if(!k||pin===k){if(cur)hide();return}pin=k;show(k,e.clientX,e.clientY)});
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&cur){hide();return}if((e.key==='Enter'||e.key===' ')&&e.target.matches&&e.target.matches('#c [data-n]')){e.preventDefault();const b=e.target.getBoundingClientRect();pin='n:'+e.target.dataset.n;show(pin,b.left+140,b.bottom)}});
 $('tg').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const k=+b.dataset.k;on.has(k)?on.delete(k):on.add(k);hide();sync()});
 function sync(){document.querySelectorAll('#tg button').forEach(b=>b.setAttribute('aria-pressed',String(on.has(+b.dataset.k))));draw();table()}
-sync();let w0=$('c').clientWidth;new ResizeObserver(()=>{const w=$('c').clientWidth;if(w!==w0){w0=w;draw()}}).observe($('c'));
+sync();
+// the search lights one lifeline and switches on every link type it has
+SV.finders.push(id=>{found=id&&D.n[id]?'n:'+id:null;if(found&&!D.l.some(l=>vis(l)&&(l.a===id||l.b===id))){D.l.forEach(l=>{if(l.a===id||l.b===id)on.add(l.k)});sync()}hide();return found?$('c').querySelector(`[data-n="${id}"]`):null});
+let w0=$('c').clientWidth;new ResizeObserver(()=>{const w=$('c').clientWidth;if(w!==w0){w0=w;draw()}}).observe($('c'));
 }
 </script></body></html>

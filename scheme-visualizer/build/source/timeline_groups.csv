@@ -34,18 +34,38 @@ Targets and thresholds,pb
 Targets and thresholds,dough
 Targets and thresholds,pbb
 Targets and thresholds,sdpi
-Environmental management,bs
-Environmental management,i26
-Environmental management,emas
+Management systems,bs
+Management systems,i26
+Management systems,emas
+Management systems,ohsas
+Management systems,i45001
 Assurance,isae3000
 Assurance,issa5000
 Assurance,isae3410
 Circularity,circ
 Circularity,bs8001
 Circularity,i59000
-Other pairs,sdgs
-Other pairs,sdgc
-Other pairs,fsc
-Other pairs,pefc
-Other pairs,gstc
-Other pairs,gk
+Tourism,gk
+Tourism,gstc
+Tourism,earthc
+Tourism,biosph
+Tourism,ecoaus
+Tourism,tcert
+Tourism,gglobe
+Tourism,tlife
+Tourism,gsign
+Tourism,gtour
+Tourism,glasgow
+Tourism,nzmh
+Declarations,lca
+Declarations,epd
+Declarations,i14020
+UN agenda,mdgs
+UN agenda,sdgs
+UN agenda,sdgc
+UN agenda,ungc
+UN agenda,prme
+Forests,fsc
+Forests,pefc
+Forests,eutr
+Forests,eudr

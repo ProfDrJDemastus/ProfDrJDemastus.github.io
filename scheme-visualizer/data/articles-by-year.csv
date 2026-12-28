@@ -1,0 +1,2309 @@
+id,name,year,articles
+g21,GRI Standards,1997,1
+g21,GRI Standards,1999,2
+g21,GRI Standards,2000,1
+g21,GRI Standards,2001,7
+g21,GRI Standards,2002,5
+g21,GRI Standards,2003,12
+g21,GRI Standards,2004,11
+g21,GRI Standards,2005,17
+g21,GRI Standards,2006,18
+g21,GRI Standards,2007,25
+g21,GRI Standards,2008,33
+g21,GRI Standards,2009,50
+g21,GRI Standards,2010,75
+g21,GRI Standards,2011,81
+g21,GRI Standards,2012,91
+g21,GRI Standards,2013,118
+g21,GRI Standards,2014,149
+g21,GRI Standards,2015,189
+g21,GRI Standards,2016,180
+g21,GRI Standards,2017,211
+g21,GRI Standards,2018,216
+g21,GRI Standards,2019,274
+g21,GRI Standards,2020,284
+g21,GRI Standards,2021,262
+g21,GRI Standards,2022,292
+g21,GRI Standards,2023,359
+g21,GRI Standards,2024,384
+g21,GRI Standards,2025,550
+g21,GRI Standards,2026,823
+cdsb,CDSB Framework,2011,3
+cdsb,CDSB Framework,2013,1
+cdsb,CDSB Framework,2014,1
+cdsb,CDSB Framework,2015,2
+cdsb,CDSB Framework,2016,2
+cdsb,CDSB Framework,2017,1
+cdsb,CDSB Framework,2018,1
+cdsb,CDSB Framework,2021,3
+cdsb,CDSB Framework,2022,1
+cdsb,CDSB Framework,2023,2
+cdsb,CDSB Framework,2024,1
+cdsb,CDSB Framework,2025,1
+cdsb,CDSB Framework,2026,1
+iirc,Integrated Reporting Framework,2011,1
+iirc,Integrated Reporting Framework,2012,6
+iirc,Integrated Reporting Framework,2013,11
+iirc,Integrated Reporting Framework,2014,31
+iirc,Integrated Reporting Framework,2015,34
+iirc,Integrated Reporting Framework,2016,29
+iirc,Integrated Reporting Framework,2017,54
+iirc,Integrated Reporting Framework,2018,56
+iirc,Integrated Reporting Framework,2019,33
+iirc,Integrated Reporting Framework,2020,52
+iirc,Integrated Reporting Framework,2021,63
+iirc,Integrated Reporting Framework,2022,64
+iirc,Integrated Reporting Framework,2023,49
+iirc,Integrated Reporting Framework,2024,49
+iirc,Integrated Reporting Framework,2025,70
+iirc,Integrated Reporting Framework,2026,69
+tcfd,TCFD,2014,5
+tcfd,TCFD,2015,2
+tcfd,TCFD,2016,2
+tcfd,TCFD,2017,13
+tcfd,TCFD,2018,7
+tcfd,TCFD,2019,23
+tcfd,TCFD,2020,33
+tcfd,TCFD,2021,35
+tcfd,TCFD,2022,62
+tcfd,TCFD,2023,62
+tcfd,TCFD,2024,73
+tcfd,TCFD,2025,173
+tcfd,TCFD,2026,236
+sasb,SASB Standards,2015,13
+sasb,SASB Standards,2016,18
+sasb,SASB Standards,2017,16
+sasb,SASB Standards,2018,34
+sasb,SASB Standards,2019,26
+sasb,SASB Standards,2020,28
+sasb,SASB Standards,2021,41
+sasb,SASB Standards,2022,44
+sasb,SASB Standards,2023,46
+sasb,SASB Standards,2024,78
+sasb,SASB Standards,2025,138
+sasb,SASB Standards,2026,160
+issb,IFRS S1 and S2,2021,2
+issb,IFRS S1 and S2,2022,29
+issb,IFRS S1 and S2,2023,59
+issb,IFRS S1 and S2,2024,75
+issb,IFRS S1 and S2,2025,195
+issb,IFRS S1 and S2,2026,411
+tpt,TPT Framework,2022,1
+tpt,TPT Framework,2023,1
+tpt,TPT Framework,2025,2
+nfrd,NFRD,2015,5
+nfrd,NFRD,2016,7
+nfrd,NFRD,2017,20
+nfrd,NFRD,2018,29
+nfrd,NFRD,2019,23
+nfrd,NFRD,2020,43
+nfrd,NFRD,2021,46
+nfrd,NFRD,2022,52
+nfrd,NFRD,2023,37
+nfrd,NFRD,2024,43
+nfrd,NFRD,2025,55
+nfrd,NFRD,2026,45
+sfdr,SFDR,2021,4
+sfdr,SFDR,2022,8
+sfdr,SFDR,2023,11
+sfdr,SFDR,2024,22
+sfdr,SFDR,2025,39
+sfdr,SFDR,2026,46
+tax,EU Taxonomy,2019,2
+tax,EU Taxonomy,2020,9
+tax,EU Taxonomy,2021,14
+tax,EU Taxonomy,2022,41
+tax,EU Taxonomy,2023,37
+tax,EU Taxonomy,2024,41
+tax,EU Taxonomy,2025,92
+tax,EU Taxonomy,2026,144
+csrd,CSRD,2021,13
+csrd,CSRD,2022,32
+csrd,CSRD,2023,62
+csrd,CSRD,2024,130
+csrd,CSRD,2025,280
+csrd,CSRD,2026,347
+esrs,ESRS,2021,1
+esrs,ESRS,2022,5
+esrs,ESRS,2023,24
+esrs,ESRS,2024,39
+esrs,ESRS,2025,106
+esrs,ESRS,2026,178
+cdp,CDP,2003,2
+cdp,CDP,2004,2
+cdp,CDP,2005,1
+cdp,CDP,2006,1
+cdp,CDP,2007,2
+cdp,CDP,2008,6
+cdp,CDP,2009,4
+cdp,CDP,2010,7
+cdp,CDP,2011,12
+cdp,CDP,2012,12
+cdp,CDP,2013,24
+cdp,CDP,2014,34
+cdp,CDP,2015,23
+cdp,CDP,2016,28
+cdp,CDP,2017,31
+cdp,CDP,2018,29
+cdp,CDP,2019,29
+cdp,CDP,2020,31
+cdp,CDP,2021,38
+cdp,CDP,2022,48
+cdp,CDP,2023,49
+cdp,CDP,2024,55
+cdp,CDP,2025,44
+cdp,CDP,2026,61
+tnfd,TNFD,2021,1
+tnfd,TNFD,2022,1
+tnfd,TNFD,2023,3
+tnfd,TNFD,2024,12
+tnfd,TNFD,2025,27
+tnfd,TNFD,2026,46
+csa,S&P Global CSA,2000,1
+csa,S&P Global CSA,2001,3
+csa,S&P Global CSA,2002,1
+csa,S&P Global CSA,2003,2
+csa,S&P Global CSA,2004,2
+csa,S&P Global CSA,2005,5
+csa,S&P Global CSA,2006,2
+csa,S&P Global CSA,2007,8
+csa,S&P Global CSA,2008,11
+csa,S&P Global CSA,2009,11
+csa,S&P Global CSA,2010,11
+csa,S&P Global CSA,2011,22
+csa,S&P Global CSA,2012,17
+csa,S&P Global CSA,2013,18
+csa,S&P Global CSA,2014,6
+csa,S&P Global CSA,2015,21
+csa,S&P Global CSA,2016,26
+csa,S&P Global CSA,2017,33
+csa,S&P Global CSA,2018,30
+csa,S&P Global CSA,2019,27
+csa,S&P Global CSA,2020,28
+csa,S&P Global CSA,2021,21
+csa,S&P Global CSA,2022,22
+csa,S&P Global CSA,2023,25
+csa,S&P Global CSA,2024,27
+csa,S&P Global CSA,2025,38
+csa,S&P Global CSA,2026,18
+ecov,EcoVadis,2019,2
+ecov,EcoVadis,2022,3
+ecov,EcoVadis,2023,3
+ecov,EcoVadis,2024,6
+ecov,EcoVadis,2025,6
+ecov,EcoVadis,2026,9
+sust,Sustainalytics ESG Risk Ratings,2010,1
+sust,Sustainalytics ESG Risk Ratings,2014,1
+sust,Sustainalytics ESG Risk Ratings,2015,4
+sust,Sustainalytics ESG Risk Ratings,2016,2
+sust,Sustainalytics ESG Risk Ratings,2017,1
+sust,Sustainalytics ESG Risk Ratings,2018,3
+sust,Sustainalytics ESG Risk Ratings,2019,2
+sust,Sustainalytics ESG Risk Ratings,2020,5
+sust,Sustainalytics ESG Risk Ratings,2021,10
+sust,Sustainalytics ESG Risk Ratings,2022,14
+sust,Sustainalytics ESG Risk Ratings,2023,19
+sust,Sustainalytics ESG Risk Ratings,2024,48
+sust,Sustainalytics ESG Risk Ratings,2025,90
+sust,Sustainalytics ESG Risk Ratings,2026,66
+msci,MSCI ESG Ratings,2013,1
+msci,MSCI ESG Ratings,2014,3
+msci,MSCI ESG Ratings,2015,1
+msci,MSCI ESG Ratings,2016,3
+msci,MSCI ESG Ratings,2017,2
+msci,MSCI ESG Ratings,2018,7
+msci,MSCI ESG Ratings,2019,4
+msci,MSCI ESG Ratings,2020,7
+msci,MSCI ESG Ratings,2021,11
+msci,MSCI ESG Ratings,2022,11
+msci,MSCI ESG Ratings,2023,15
+msci,MSCI ESG Ratings,2024,12
+msci,MSCI ESG Ratings,2025,44
+msci,MSCI ESG Ratings,2026,25
+ghgp,GHG Protocol,2000,1
+ghgp,GHG Protocol,2002,2
+ghgp,GHG Protocol,2004,1
+ghgp,GHG Protocol,2005,1
+ghgp,GHG Protocol,2007,4
+ghgp,GHG Protocol,2008,1
+ghgp,GHG Protocol,2009,4
+ghgp,GHG Protocol,2010,11
+ghgp,GHG Protocol,2011,13
+ghgp,GHG Protocol,2012,8
+ghgp,GHG Protocol,2013,17
+ghgp,GHG Protocol,2014,12
+ghgp,GHG Protocol,2015,21
+ghgp,GHG Protocol,2016,15
+ghgp,GHG Protocol,2017,24
+ghgp,GHG Protocol,2018,31
+ghgp,GHG Protocol,2019,18
+ghgp,GHG Protocol,2020,25
+ghgp,GHG Protocol,2021,25
+ghgp,GHG Protocol,2022,41
+ghgp,GHG Protocol,2023,53
+ghgp,GHG Protocol,2024,61
+ghgp,GHG Protocol,2025,140
+ghgp,GHG Protocol,2026,211
+i14064,ISO 14064,2004,1
+i14064,ISO 14064,2006,4
+i14064,ISO 14064,2007,1
+i14064,ISO 14064,2009,1
+i14064,ISO 14064,2010,4
+i14064,ISO 14064,2011,8
+i14064,ISO 14064,2012,1
+i14064,ISO 14064,2013,6
+i14064,ISO 14064,2014,5
+i14064,ISO 14064,2015,3
+i14064,ISO 14064,2016,11
+i14064,ISO 14064,2017,5
+i14064,ISO 14064,2018,12
+i14064,ISO 14064,2019,4
+i14064,ISO 14064,2020,11
+i14064,ISO 14064,2021,10
+i14064,ISO 14064,2022,13
+i14064,ISO 14064,2023,12
+i14064,ISO 14064,2024,19
+i14064,ISO 14064,2025,52
+i14064,ISO 14064,2026,71
+pas2050,PAS 2050,2008,2
+pas2050,PAS 2050,2009,5
+pas2050,PAS 2050,2010,7
+pas2050,PAS 2050,2011,9
+pas2050,PAS 2050,2012,16
+pas2050,PAS 2050,2013,9
+pas2050,PAS 2050,2014,11
+pas2050,PAS 2050,2015,12
+pas2050,PAS 2050,2016,5
+pas2050,PAS 2050,2017,2
+pas2050,PAS 2050,2018,5
+pas2050,PAS 2050,2019,4
+pas2050,PAS 2050,2020,3
+pas2050,PAS 2050,2021,10
+pas2050,PAS 2050,2022,5
+pas2050,PAS 2050,2023,6
+pas2050,PAS 2050,2024,7
+pas2050,PAS 2050,2025,10
+pas2050,PAS 2050,2026,11
+pas2060,PAS 2060,2018,1
+pas2060,PAS 2060,2025,1
+i14067,ISO 14067,2010,1
+i14067,ISO 14067,2012,4
+i14067,ISO 14067,2013,3
+i14067,ISO 14067,2014,4
+i14067,ISO 14067,2015,1
+i14067,ISO 14067,2016,1
+i14067,ISO 14067,2017,4
+i14067,ISO 14067,2018,7
+i14067,ISO 14067,2019,7
+i14067,ISO 14067,2020,5
+i14067,ISO 14067,2021,10
+i14067,ISO 14067,2022,3
+i14067,ISO 14067,2023,13
+i14067,ISO 14067,2024,13
+i14067,ISO 14067,2025,31
+i14067,ISO 14067,2026,49
+pcaf,PCAF Standard,2024,1
+pcaf,PCAF Standard,2025,2
+pcaf,PCAF Standard,2026,1
+i14068,ISO 14068-1,2023,1
+i14068,ISO 14068-1,2025,5
+i14068,ISO 14068-1,2026,2
+lca,ISO 14040 and 14044,1995,1
+lca,ISO 14040 and 14044,1997,3
+lca,ISO 14040 and 14044,1998,3
+lca,ISO 14040 and 14044,1999,7
+lca,ISO 14040 and 14044,2000,4
+lca,ISO 14040 and 14044,2001,5
+lca,ISO 14040 and 14044,2002,18
+lca,ISO 14040 and 14044,2003,6
+lca,ISO 14040 and 14044,2004,9
+lca,ISO 14040 and 14044,2005,14
+lca,ISO 14040 and 14044,2006,11
+lca,ISO 14040 and 14044,2007,14
+lca,ISO 14040 and 14044,2008,19
+lca,ISO 14040 and 14044,2009,30
+lca,ISO 14040 and 14044,2010,27
+lca,ISO 14040 and 14044,2011,39
+lca,ISO 14040 and 14044,2012,41
+lca,ISO 14040 and 14044,2013,54
+lca,ISO 14040 and 14044,2014,57
+lca,ISO 14040 and 14044,2015,73
+lca,ISO 14040 and 14044,2016,81
+lca,ISO 14040 and 14044,2017,72
+lca,ISO 14040 and 14044,2018,79
+lca,ISO 14040 and 14044,2019,73
+lca,ISO 14040 and 14044,2020,79
+lca,ISO 14040 and 14044,2021,98
+lca,ISO 14040 and 14044,2022,95
+lca,ISO 14040 and 14044,2023,99
+lca,ISO 14040 and 14044,2024,136
+lca,ISO 14040 and 14044,2025,254
+lca,ISO 14040 and 14044,2026,494
+ncp,Natural Capital Protocol,2021,1
+ncp,Natural Capital Protocol,2022,2
+ncp,Natural Capital Protocol,2026,2
+aa1000,AA1000,1996,2
+aa1000,AA1000,1998,3
+aa1000,AA1000,2001,3
+aa1000,AA1000,2002,3
+aa1000,AA1000,2003,1
+aa1000,AA1000,2004,3
+aa1000,AA1000,2005,5
+aa1000,AA1000,2006,7
+aa1000,AA1000,2007,6
+aa1000,AA1000,2008,4
+aa1000,AA1000,2009,8
+aa1000,AA1000,2010,13
+aa1000,AA1000,2011,13
+aa1000,AA1000,2012,7
+aa1000,AA1000,2013,6
+aa1000,AA1000,2014,5
+aa1000,AA1000,2015,7
+aa1000,AA1000,2016,11
+aa1000,AA1000,2017,15
+aa1000,AA1000,2018,7
+aa1000,AA1000,2019,10
+aa1000,AA1000,2020,6
+aa1000,AA1000,2021,6
+aa1000,AA1000,2022,9
+aa1000,AA1000,2023,6
+aa1000,AA1000,2024,9
+aa1000,AA1000,2025,7
+aa1000,AA1000,2026,5
+isae3000,ISAE 3000,2006,1
+isae3000,ISAE 3000,2009,1
+isae3000,ISAE 3000,2010,1
+isae3000,ISAE 3000,2011,1
+isae3000,ISAE 3000,2012,3
+isae3000,ISAE 3000,2013,3
+isae3000,ISAE 3000,2014,2
+isae3000,ISAE 3000,2015,3
+isae3000,ISAE 3000,2016,5
+isae3000,ISAE 3000,2017,4
+isae3000,ISAE 3000,2018,6
+isae3000,ISAE 3000,2019,1
+isae3000,ISAE 3000,2020,2
+isae3000,ISAE 3000,2021,7
+isae3000,ISAE 3000,2022,7
+isae3000,ISAE 3000,2023,4
+isae3000,ISAE 3000,2024,8
+isae3000,ISAE 3000,2025,9
+isae3000,ISAE 3000,2026,28
+isae3410,ISAE 3410,2009,1
+isae3410,ISAE 3410,2011,1
+isae3410,ISAE 3410,2012,1
+isae3410,ISAE 3410,2013,2
+isae3410,ISAE 3410,2016,5
+isae3410,ISAE 3410,2019,1
+isae3410,ISAE 3410,2020,1
+isae3410,ISAE 3410,2022,2
+isae3410,ISAE 3410,2024,1
+isae3410,ISAE 3410,2026,3
+issa5000,ISSA 5000,2023,1
+issa5000,ISSA 5000,2024,8
+issa5000,ISSA 5000,2025,15
+issa5000,ISSA 5000,2026,51
+bs,BS 7750,1992,1
+bs,BS 7750,1993,7
+bs,BS 7750,1994,16
+bs,BS 7750,1995,8
+bs,BS 7750,1996,11
+bs,BS 7750,1997,8
+bs,BS 7750,1998,7
+bs,BS 7750,1999,2
+bs,BS 7750,2000,3
+bs,BS 7750,2001,1
+bs,BS 7750,2003,1
+bs,BS 7750,2004,1
+bs,BS 7750,2007,2
+bs,BS 7750,2009,1
+bs,BS 7750,2012,1
+bs,BS 7750,2014,1
+bs,BS 7750,2017,1
+bs,BS 7750,2018,1
+bs,BS 7750,2022,1
+bs,BS 7750,2023,1
+bs,BS 7750,2025,1
+emas,EMAS,1991,1
+emas,EMAS,1993,4
+emas,EMAS,1994,9
+emas,EMAS,1995,11
+emas,EMAS,1996,9
+emas,EMAS,1997,13
+emas,EMAS,1998,11
+emas,EMAS,1999,8
+emas,EMAS,2000,10
+emas,EMAS,2001,9
+emas,EMAS,2002,12
+emas,EMAS,2003,9
+emas,EMAS,2004,14
+emas,EMAS,2005,9
+emas,EMAS,2006,10
+emas,EMAS,2007,12
+emas,EMAS,2008,12
+emas,EMAS,2009,20
+emas,EMAS,2010,12
+emas,EMAS,2011,15
+emas,EMAS,2012,17
+emas,EMAS,2013,20
+emas,EMAS,2014,15
+emas,EMAS,2015,16
+emas,EMAS,2016,18
+emas,EMAS,2017,28
+emas,EMAS,2018,21
+emas,EMAS,2019,20
+emas,EMAS,2020,13
+emas,EMAS,2021,21
+emas,EMAS,2022,9
+emas,EMAS,2023,7
+emas,EMAS,2024,8
+emas,EMAS,2025,22
+emas,EMAS,2026,26
+i26,ISO 14001,1994,1
+i26,ISO 14001,1995,9
+i26,ISO 14001,1996,32
+i26,ISO 14001,1997,104
+i26,ISO 14001,1998,167
+i26,ISO 14001,1999,170
+i26,ISO 14001,2000,210
+i26,ISO 14001,2001,247
+i26,ISO 14001,2002,216
+i26,ISO 14001,2003,173
+i26,ISO 14001,2004,213
+i26,ISO 14001,2005,218
+i26,ISO 14001,2006,209
+i26,ISO 14001,2007,221
+i26,ISO 14001,2008,210
+i26,ISO 14001,2009,191
+i26,ISO 14001,2010,174
+i26,ISO 14001,2011,174
+i26,ISO 14001,2012,198
+i26,ISO 14001,2013,213
+i26,ISO 14001,2014,219
+i26,ISO 14001,2015,267
+i26,ISO 14001,2016,305
+i26,ISO 14001,2017,298
+i26,ISO 14001,2018,236
+i26,ISO 14001,2019,284
+i26,ISO 14001,2020,275
+i26,ISO 14001,2021,210
+i26,ISO 14001,2022,168
+i26,ISO 14001,2023,177
+i26,ISO 14001,2024,223
+i26,ISO 14001,2025,358
+i26,ISO 14001,2026,532
+i50001,ISO 50001,2008,1
+i50001,ISO 50001,2009,3
+i50001,ISO 50001,2010,16
+i50001,ISO 50001,2011,33
+i50001,ISO 50001,2012,42
+i50001,ISO 50001,2013,46
+i50001,ISO 50001,2014,58
+i50001,ISO 50001,2015,46
+i50001,ISO 50001,2016,47
+i50001,ISO 50001,2017,41
+i50001,ISO 50001,2018,61
+i50001,ISO 50001,2019,58
+i50001,ISO 50001,2020,63
+i50001,ISO 50001,2021,36
+i50001,ISO 50001,2022,46
+i50001,ISO 50001,2023,49
+i50001,ISO 50001,2024,52
+i50001,ISO 50001,2025,88
+i50001,ISO 50001,2026,158
+i20121,ISO 20121,2011,1
+i20121,ISO 20121,2012,2
+i20121,ISO 20121,2013,1
+i20121,ISO 20121,2014,8
+i20121,ISO 20121,2015,2
+i20121,ISO 20121,2016,6
+i20121,ISO 20121,2017,4
+i20121,ISO 20121,2019,4
+i20121,ISO 20121,2020,2
+i20121,ISO 20121,2021,3
+i20121,ISO 20121,2022,2
+i20121,ISO 20121,2023,2
+i20121,ISO 20121,2024,7
+i20121,ISO 20121,2025,6
+i20121,ISO 20121,2026,17
+i45001,ISO 45001,2015,16
+i45001,ISO 45001,2016,26
+i45001,ISO 45001,2017,31
+i45001,ISO 45001,2018,53
+i45001,ISO 45001,2019,98
+i45001,ISO 45001,2020,91
+i45001,ISO 45001,2021,84
+i45001,ISO 45001,2022,84
+i45001,ISO 45001,2023,82
+i45001,ISO 45001,2024,115
+i45001,ISO 45001,2025,232
+i45001,ISO 45001,2026,329
+angel,Blue Angel,1997,2
+angel,Blue Angel,2000,2
+angel,Blue Angel,2001,1
+angel,Blue Angel,2003,1
+angel,Blue Angel,2004,1
+angel,Blue Angel,2005,1
+angel,Blue Angel,2006,3
+angel,Blue Angel,2009,1
+angel,Blue Angel,2010,1
+angel,Blue Angel,2011,1
+angel,Blue Angel,2012,2
+angel,Blue Angel,2013,1
+angel,Blue Angel,2015,1
+angel,Blue Angel,2016,2
+angel,Blue Angel,2017,2
+angel,Blue Angel,2018,2
+angel,Blue Angel,2019,3
+angel,Blue Angel,2021,1
+angel,Blue Angel,2022,1
+angel,Blue Angel,2025,1
+angel,Blue Angel,2026,1
+swan,Nordic Swan,1999,1
+swan,Nordic Swan,2002,1
+swan,Nordic Swan,2003,1
+swan,Nordic Swan,2004,2
+swan,Nordic Swan,2008,1
+swan,Nordic Swan,2009,1
+swan,Nordic Swan,2010,1
+swan,Nordic Swan,2011,3
+swan,Nordic Swan,2014,2
+swan,Nordic Swan,2015,3
+swan,Nordic Swan,2016,1
+swan,Nordic Swan,2017,1
+swan,Nordic Swan,2019,1
+swan,Nordic Swan,2021,1
+swan,Nordic Swan,2025,1
+swan,Nordic Swan,2026,4
+euel,EU Ecolabel,1993,1
+euel,EU Ecolabel,1996,2
+euel,EU Ecolabel,1997,1
+euel,EU Ecolabel,1998,1
+euel,EU Ecolabel,1999,1
+euel,EU Ecolabel,2001,5
+euel,EU Ecolabel,2002,3
+euel,EU Ecolabel,2003,3
+euel,EU Ecolabel,2004,5
+euel,EU Ecolabel,2005,1
+euel,EU Ecolabel,2006,2
+euel,EU Ecolabel,2007,3
+euel,EU Ecolabel,2008,2
+euel,EU Ecolabel,2009,6
+euel,EU Ecolabel,2010,9
+euel,EU Ecolabel,2011,5
+euel,EU Ecolabel,2012,6
+euel,EU Ecolabel,2013,4
+euel,EU Ecolabel,2014,7
+euel,EU Ecolabel,2015,9
+euel,EU Ecolabel,2016,6
+euel,EU Ecolabel,2017,9
+euel,EU Ecolabel,2018,7
+euel,EU Ecolabel,2019,11
+euel,EU Ecolabel,2020,10
+euel,EU Ecolabel,2021,9
+euel,EU Ecolabel,2022,5
+euel,EU Ecolabel,2023,6
+euel,EU Ecolabel,2024,7
+euel,EU Ecolabel,2025,13
+euel,EU Ecolabel,2026,21
+gk,Green Key,2002,1
+gk,Green Key,2004,2
+gk,Green Key,2012,1
+gk,Green Key,2014,1
+gk,Green Key,2015,4
+gk,Green Key,2016,5
+gk,Green Key,2017,1
+gk,Green Key,2018,3
+gk,Green Key,2019,3
+gk,Green Key,2020,5
+gk,Green Key,2021,2
+gk,Green Key,2022,2
+gk,Green Key,2023,4
+gk,Green Key,2024,4
+gk,Green Key,2025,24
+gk,Green Key,2026,18
+i14020,ISO 14020 series,1998,1
+i14020,ISO 14020 series,2000,1
+i14020,ISO 14020 series,2002,1
+i14020,ISO 14020 series,2003,2
+i14020,ISO 14020 series,2004,4
+i14020,ISO 14020 series,2006,4
+i14020,ISO 14020 series,2007,2
+i14020,ISO 14020 series,2008,1
+i14020,ISO 14020 series,2009,5
+i14020,ISO 14020 series,2010,3
+i14020,ISO 14020 series,2011,4
+i14020,ISO 14020 series,2012,4
+i14020,ISO 14020 series,2013,7
+i14020,ISO 14020 series,2014,5
+i14020,ISO 14020 series,2015,7
+i14020,ISO 14020 series,2016,4
+i14020,ISO 14020 series,2017,4
+i14020,ISO 14020 series,2018,3
+i14020,ISO 14020 series,2019,3
+i14020,ISO 14020 series,2020,4
+i14020,ISO 14020 series,2021,6
+i14020,ISO 14020 series,2022,2
+i14020,ISO 14020 series,2023,7
+i14020,ISO 14020 series,2024,6
+i14020,ISO 14020 series,2025,9
+i14020,ISO 14020 series,2026,18
+c2c,Cradle to Cradle Certified,2009,1
+c2c,Cradle to Cradle Certified,2010,3
+c2c,Cradle to Cradle Certified,2011,1
+c2c,Cradle to Cradle Certified,2012,2
+c2c,Cradle to Cradle Certified,2015,5
+c2c,Cradle to Cradle Certified,2016,2
+c2c,Cradle to Cradle Certified,2017,3
+c2c,Cradle to Cradle Certified,2018,2
+c2c,Cradle to Cradle Certified,2019,3
+c2c,Cradle to Cradle Certified,2020,3
+c2c,Cradle to Cradle Certified,2021,3
+c2c,Cradle to Cradle Certified,2022,2
+c2c,Cradle to Cradle Certified,2023,5
+c2c,Cradle to Cradle Certified,2024,3
+c2c,Cradle to Cradle Certified,2025,3
+fair,Fairtrade,1993,1
+fair,Fairtrade,1999,1
+fair,Fairtrade,2000,1
+fair,Fairtrade,2001,1
+fair,Fairtrade,2002,1
+fair,Fairtrade,2003,2
+fair,Fairtrade,2004,5
+fair,Fairtrade,2005,10
+fair,Fairtrade,2006,9
+fair,Fairtrade,2007,24
+fair,Fairtrade,2008,29
+fair,Fairtrade,2009,28
+fair,Fairtrade,2010,29
+fair,Fairtrade,2011,50
+fair,Fairtrade,2012,61
+fair,Fairtrade,2013,56
+fair,Fairtrade,2014,72
+fair,Fairtrade,2015,58
+fair,Fairtrade,2016,56
+fair,Fairtrade,2017,45
+fair,Fairtrade,2018,44
+fair,Fairtrade,2019,57
+fair,Fairtrade,2020,61
+fair,Fairtrade,2021,54
+fair,Fairtrade,2022,48
+fair,Fairtrade,2023,44
+fair,Fairtrade,2024,60
+fair,Fairtrade,2025,61
+fair,Fairtrade,2026,63
+ra,Rainforest Alliance,1991,1
+ra,Rainforest Alliance,1993,1
+ra,Rainforest Alliance,1997,1
+ra,Rainforest Alliance,2003,2
+ra,Rainforest Alliance,2004,2
+ra,Rainforest Alliance,2005,1
+ra,Rainforest Alliance,2006,1
+ra,Rainforest Alliance,2007,4
+ra,Rainforest Alliance,2008,3
+ra,Rainforest Alliance,2009,1
+ra,Rainforest Alliance,2010,4
+ra,Rainforest Alliance,2011,6
+ra,Rainforest Alliance,2012,11
+ra,Rainforest Alliance,2013,9
+ra,Rainforest Alliance,2014,13
+ra,Rainforest Alliance,2015,9
+ra,Rainforest Alliance,2016,12
+ra,Rainforest Alliance,2017,14
+ra,Rainforest Alliance,2018,11
+ra,Rainforest Alliance,2019,7
+ra,Rainforest Alliance,2020,13
+ra,Rainforest Alliance,2021,10
+ra,Rainforest Alliance,2022,12
+ra,Rainforest Alliance,2023,12
+ra,Rainforest Alliance,2024,15
+ra,Rainforest Alliance,2025,31
+ra,Rainforest Alliance,2026,33
+fsc,FSC,1994,2
+fsc,FSC,1996,5
+fsc,FSC,1997,4
+fsc,FSC,1998,4
+fsc,FSC,1999,4
+fsc,FSC,2000,9
+fsc,FSC,2001,13
+fsc,FSC,2002,10
+fsc,FSC,2003,19
+fsc,FSC,2004,16
+fsc,FSC,2005,24
+fsc,FSC,2006,16
+fsc,FSC,2007,21
+fsc,FSC,2008,26
+fsc,FSC,2009,21
+fsc,FSC,2010,36
+fsc,FSC,2011,44
+fsc,FSC,2012,38
+fsc,FSC,2013,42
+fsc,FSC,2014,48
+fsc,FSC,2015,39
+fsc,FSC,2016,35
+fsc,FSC,2017,33
+fsc,FSC,2018,48
+fsc,FSC,2019,43
+fsc,FSC,2020,39
+fsc,FSC,2021,38
+fsc,FSC,2022,30
+fsc,FSC,2023,27
+fsc,FSC,2024,28
+fsc,FSC,2025,36
+fsc,FSC,2026,45
+msc,MSC,1996,1
+msc,MSC,1998,1
+msc,MSC,1999,2
+msc,MSC,2000,1
+msc,MSC,2001,2
+msc,MSC,2002,3
+msc,MSC,2003,3
+msc,MSC,2004,4
+msc,MSC,2005,5
+msc,MSC,2006,6
+msc,MSC,2007,3
+msc,MSC,2008,7
+msc,MSC,2009,6
+msc,MSC,2010,10
+msc,MSC,2011,9
+msc,MSC,2012,16
+msc,MSC,2013,22
+msc,MSC,2014,15
+msc,MSC,2015,23
+msc,MSC,2016,22
+msc,MSC,2017,15
+msc,MSC,2018,19
+msc,MSC,2019,17
+msc,MSC,2020,20
+msc,MSC,2021,20
+msc,MSC,2022,10
+msc,MSC,2023,23
+msc,MSC,2024,25
+msc,MSC,2025,23
+msc,MSC,2026,18
+pefc,PEFC,2000,20
+pefc,PEFC,2001,3
+pefc,PEFC,2002,3
+pefc,PEFC,2004,4
+pefc,PEFC,2005,4
+pefc,PEFC,2006,3
+pefc,PEFC,2007,5
+pefc,PEFC,2008,6
+pefc,PEFC,2009,5
+pefc,PEFC,2010,16
+pefc,PEFC,2011,11
+pefc,PEFC,2012,8
+pefc,PEFC,2013,7
+pefc,PEFC,2014,9
+pefc,PEFC,2015,12
+pefc,PEFC,2016,7
+pefc,PEFC,2017,7
+pefc,PEFC,2018,11
+pefc,PEFC,2019,7
+pefc,PEFC,2020,19
+pefc,PEFC,2021,10
+pefc,PEFC,2022,7
+pefc,PEFC,2023,7
+pefc,PEFC,2024,11
+pefc,PEFC,2025,17
+pefc,PEFC,2026,16
+breeam,BREEAM,1991,1
+breeam,BREEAM,1992,1
+breeam,BREEAM,1996,1
+breeam,BREEAM,1997,2
+breeam,BREEAM,1999,3
+breeam,BREEAM,2002,2
+breeam,BREEAM,2003,4
+breeam,BREEAM,2004,4
+breeam,BREEAM,2005,6
+breeam,BREEAM,2006,6
+breeam,BREEAM,2007,11
+breeam,BREEAM,2008,15
+breeam,BREEAM,2009,25
+breeam,BREEAM,2010,25
+breeam,BREEAM,2011,28
+breeam,BREEAM,2012,37
+breeam,BREEAM,2013,67
+breeam,BREEAM,2014,47
+breeam,BREEAM,2015,51
+breeam,BREEAM,2016,47
+breeam,BREEAM,2017,44
+breeam,BREEAM,2018,49
+breeam,BREEAM,2019,68
+breeam,BREEAM,2020,67
+breeam,BREEAM,2021,73
+breeam,BREEAM,2022,65
+breeam,BREEAM,2023,49
+breeam,BREEAM,2024,86
+breeam,BREEAM,2025,122
+breeam,BREEAM,2026,115
+leed,LEED,2002,3
+leed,LEED,2003,9
+leed,LEED,2004,10
+leed,LEED,2005,12
+leed,LEED,2006,35
+leed,LEED,2007,48
+leed,LEED,2008,57
+leed,LEED,2009,82
+leed,LEED,2010,82
+leed,LEED,2011,90
+leed,LEED,2012,97
+leed,LEED,2013,99
+leed,LEED,2014,103
+leed,LEED,2015,99
+leed,LEED,2016,79
+leed,LEED,2017,98
+leed,LEED,2018,87
+leed,LEED,2019,97
+leed,LEED,2020,92
+leed,LEED,2021,89
+leed,LEED,2022,65
+leed,LEED,2023,72
+leed,LEED,2024,82
+leed,LEED,2025,114
+leed,LEED,2026,95
+well,WELL,2016,2
+well,WELL,2017,1
+well,WELL,2018,7
+well,WELL,2019,6
+well,WELL,2020,10
+well,WELL,2021,8
+well,WELL,2022,11
+well,WELL,2023,17
+well,WELL,2024,14
+well,WELL,2025,20
+well,WELL,2026,17
+bc,B Corp,2011,1
+bc,B Corp,2012,4
+bc,B Corp,2013,4
+bc,B Corp,2014,2
+bc,B Corp,2015,2
+bc,B Corp,2016,2
+bc,B Corp,2017,6
+bc,B Corp,2018,15
+bc,B Corp,2019,15
+bc,B Corp,2020,21
+bc,B Corp,2021,24
+bc,B Corp,2022,21
+bc,B Corp,2023,20
+bc,B Corp,2024,18
+bc,B Corp,2025,44
+bc,B Corp,2026,36
+sbti,SBTi,2012,1
+sbti,SBTi,2013,2
+sbti,SBTi,2017,1
+sbti,SBTi,2018,1
+sbti,SBTi,2020,1
+sbti,SBTi,2021,5
+sbti,SBTi,2022,13
+sbti,SBTi,2023,13
+sbti,SBTi,2024,21
+sbti,SBTi,2025,28
+sbti,SBTi,2026,38
+sbtn,SBTN,2024,3
+sbtn,SBTN,2025,4
+sbtn,SBTN,2026,5
+ungc,UN Global Compact,2001,3
+ungc,UN Global Compact,2002,6
+ungc,UN Global Compact,2003,4
+ungc,UN Global Compact,2004,12
+ungc,UN Global Compact,2005,8
+ungc,UN Global Compact,2006,8
+ungc,UN Global Compact,2007,17
+ungc,UN Global Compact,2008,16
+ungc,UN Global Compact,2009,18
+ungc,UN Global Compact,2010,22
+ungc,UN Global Compact,2011,35
+ungc,UN Global Compact,2012,30
+ungc,UN Global Compact,2013,29
+ungc,UN Global Compact,2014,46
+ungc,UN Global Compact,2015,38
+ungc,UN Global Compact,2016,35
+ungc,UN Global Compact,2017,48
+ungc,UN Global Compact,2018,38
+ungc,UN Global Compact,2019,54
+ungc,UN Global Compact,2020,49
+ungc,UN Global Compact,2021,46
+ungc,UN Global Compact,2022,40
+ungc,UN Global Compact,2023,40
+ungc,UN Global Compact,2024,57
+ungc,UN Global Compact,2025,62
+ungc,UN Global Compact,2026,49
+sdgs,SDGs,2012,54
+sdgs,SDGs,2013,98
+sdgs,SDGs,2014,184
+sdgs,SDGs,2015,628
+sdgs,SDGs,2016,1331
+sdgs,SDGs,2017,1974
+sdgs,SDGs,2018,2813
+sdgs,SDGs,2019,3961
+sdgs,SDGs,2020,5621
+sdgs,SDGs,2021,7205
+sdgs,SDGs,2022,8268
+sdgs,SDGs,2023,10516
+sdgs,SDGs,2024,15291
+sdgs,SDGs,2025,24432
+sdgs,SDGs,2026,25203
+sdgc,SDG Compass,2016,3
+sdgc,SDG Compass,2017,1
+sdgc,SDG Compass,2018,2
+sdgc,SDG Compass,2019,2
+sdgc,SDG Compass,2020,3
+sdgc,SDG Compass,2021,4
+sdgc,SDG Compass,2022,4
+sdgc,SDG Compass,2023,5
+sdgc,SDG Compass,2024,2
+sdgc,SDG Compass,2025,9
+sdgc,SDG Compass,2026,4
+oecd,OECD MNE Guidelines,2001,4
+oecd,OECD MNE Guidelines,2004,2
+oecd,OECD MNE Guidelines,2005,3
+oecd,OECD MNE Guidelines,2006,3
+oecd,OECD MNE Guidelines,2007,1
+oecd,OECD MNE Guidelines,2008,1
+oecd,OECD MNE Guidelines,2010,6
+oecd,OECD MNE Guidelines,2011,6
+oecd,OECD MNE Guidelines,2012,7
+oecd,OECD MNE Guidelines,2013,2
+oecd,OECD MNE Guidelines,2014,9
+oecd,OECD MNE Guidelines,2015,5
+oecd,OECD MNE Guidelines,2016,8
+oecd,OECD MNE Guidelines,2017,9
+oecd,OECD MNE Guidelines,2018,7
+oecd,OECD MNE Guidelines,2019,3
+oecd,OECD MNE Guidelines,2020,6
+oecd,OECD MNE Guidelines,2021,12
+oecd,OECD MNE Guidelines,2022,5
+oecd,OECD MNE Guidelines,2023,9
+oecd,OECD MNE Guidelines,2024,7
+oecd,OECD MNE Guidelines,2025,12
+oecd,OECD MNE Guidelines,2026,13
+ungps,UN Guiding Principles,2011,7
+ungps,UN Guiding Principles,2012,20
+ungps,UN Guiding Principles,2013,20
+ungps,UN Guiding Principles,2014,15
+ungps,UN Guiding Principles,2015,31
+ungps,UN Guiding Principles,2016,35
+ungps,UN Guiding Principles,2017,40
+ungps,UN Guiding Principles,2018,58
+ungps,UN Guiding Principles,2019,48
+ungps,UN Guiding Principles,2020,59
+ungps,UN Guiding Principles,2021,67
+ungps,UN Guiding Principles,2022,66
+ungps,UN Guiding Principles,2023,66
+ungps,UN Guiding Principles,2024,56
+ungps,UN Guiding Principles,2025,88
+ungps,UN Guiding Principles,2026,140
+csddd,CSDDD,2021,1
+csddd,CSDDD,2022,9
+csddd,CSDDD,2023,31
+csddd,CSDDD,2024,103
+csddd,CSDDD,2025,161
+csddd,CSDDD,2026,259
+bs8900,BS 8900,2007,2
+bs8900,BS 8900,2014,1
+bs8900,BS 8900,2015,1
+bs8900,BS 8900,2020,1
+i26000,ISO 26000,2007,20
+i26000,ISO 26000,2008,23
+i26000,ISO 26000,2009,29
+i26000,ISO 26000,2010,80
+i26000,ISO 26000,2011,131
+i26000,ISO 26000,2012,104
+i26000,ISO 26000,2013,113
+i26000,ISO 26000,2014,91
+i26000,ISO 26000,2015,89
+i26000,ISO 26000,2016,77
+i26000,ISO 26000,2017,95
+i26000,ISO 26000,2018,68
+i26000,ISO 26000,2019,64
+i26000,ISO 26000,2020,93
+i26000,ISO 26000,2021,60
+i26000,ISO 26000,2022,73
+i26000,ISO 26000,2023,53
+i26000,ISO 26000,2024,60
+i26000,ISO 26000,2025,83
+i26000,ISO 26000,2026,80
+i20400,ISO 20400,2015,2
+i20400,ISO 20400,2016,5
+i20400,ISO 20400,2017,3
+i20400,ISO 20400,2018,2
+i20400,ISO 20400,2019,1
+i20400,ISO 20400,2020,7
+i20400,ISO 20400,2021,2
+i20400,ISO 20400,2023,2
+i20400,ISO 20400,2024,4
+i20400,ISO 20400,2025,10
+i20400,ISO 20400,2026,10
+gstc,GSTC Criteria,2010,2
+gstc,GSTC Criteria,2011,2
+gstc,GSTC Criteria,2013,2
+gstc,GSTC Criteria,2014,1
+gstc,GSTC Criteria,2015,2
+gstc,GSTC Criteria,2016,3
+gstc,GSTC Criteria,2017,5
+gstc,GSTC Criteria,2018,4
+gstc,GSTC Criteria,2019,10
+gstc,GSTC Criteria,2020,9
+gstc,GSTC Criteria,2021,10
+gstc,GSTC Criteria,2022,19
+gstc,GSTC Criteria,2023,17
+gstc,GSTC Criteria,2024,20
+gstc,GSTC Criteria,2025,38
+gstc,GSTC Criteria,2026,53
+tns,The Natural Step,1996,1
+tns,The Natural Step,1997,1
+tns,The Natural Step,1998,2
+tns,The Natural Step,1999,3
+tns,The Natural Step,2000,7
+tns,The Natural Step,2001,4
+tns,The Natural Step,2002,6
+tns,The Natural Step,2003,4
+tns,The Natural Step,2004,1
+tns,The Natural Step,2005,2
+tns,The Natural Step,2006,4
+tns,The Natural Step,2007,5
+tns,The Natural Step,2008,1
+tns,The Natural Step,2009,7
+tns,The Natural Step,2010,6
+tns,The Natural Step,2011,10
+tns,The Natural Step,2012,3
+tns,The Natural Step,2013,6
+tns,The Natural Step,2014,2
+tns,The Natural Step,2015,4
+tns,The Natural Step,2016,14
+tns,The Natural Step,2017,4
+tns,The Natural Step,2018,8
+tns,The Natural Step,2019,8
+tns,The Natural Step,2020,6
+tns,The Natural Step,2021,4
+tns,The Natural Step,2022,4
+tns,The Natural Step,2023,3
+tns,The Natural Step,2024,1
+tns,The Natural Step,2025,5
+tns,The Natural Step,2026,2
+natcap,Natural Capitalism,1999,1
+natcap,Natural Capitalism,2000,2
+natcap,Natural Capitalism,2001,4
+natcap,Natural Capitalism,2002,6
+natcap,Natural Capitalism,2003,2
+natcap,Natural Capitalism,2004,1
+natcap,Natural Capitalism,2005,2
+natcap,Natural Capitalism,2006,1
+natcap,Natural Capitalism,2007,2
+natcap,Natural Capitalism,2008,6
+natcap,Natural Capitalism,2009,4
+natcap,Natural Capitalism,2010,5
+natcap,Natural Capitalism,2011,4
+natcap,Natural Capitalism,2012,1
+natcap,Natural Capitalism,2013,3
+natcap,Natural Capitalism,2014,4
+natcap,Natural Capitalism,2015,2
+natcap,Natural Capitalism,2016,2
+natcap,Natural Capitalism,2018,1
+natcap,Natural Capitalism,2019,2
+natcap,Natural Capitalism,2020,2
+natcap,Natural Capitalism,2022,3
+natcap,Natural Capitalism,2023,1
+natcap,Natural Capitalism,2024,2
+natcap,Natural Capitalism,2025,1
+pb,Planetary Boundaries,2006,3
+pb,Planetary Boundaries,2008,1
+pb,Planetary Boundaries,2009,12
+pb,Planetary Boundaries,2010,6
+pb,Planetary Boundaries,2011,11
+pb,Planetary Boundaries,2012,36
+pb,Planetary Boundaries,2013,40
+pb,Planetary Boundaries,2014,52
+pb,Planetary Boundaries,2015,62
+pb,Planetary Boundaries,2016,63
+pb,Planetary Boundaries,2017,86
+pb,Planetary Boundaries,2018,82
+pb,Planetary Boundaries,2019,117
+pb,Planetary Boundaries,2020,156
+pb,Planetary Boundaries,2021,180
+pb,Planetary Boundaries,2022,199
+pb,Planetary Boundaries,2023,216
+pb,Planetary Boundaries,2024,293
+pb,Planetary Boundaries,2025,402
+pb,Planetary Boundaries,2026,629
+dough,Doughnut Economics,2014,1
+dough,Doughnut Economics,2015,1
+dough,Doughnut Economics,2017,4
+dough,Doughnut Economics,2018,5
+dough,Doughnut Economics,2019,6
+dough,Doughnut Economics,2020,10
+dough,Doughnut Economics,2021,25
+dough,Doughnut Economics,2022,22
+dough,Doughnut Economics,2023,19
+dough,Doughnut Economics,2024,42
+dough,Doughnut Economics,2025,49
+dough,Doughnut Economics,2026,80
+sdpi,SDPI (UNRISD),2021,1
+sdpi,SDPI (UNRISD),2022,2
+sdpi,SDPI (UNRISD),2024,1
+sdpi,SDPI (UNRISD),2025,1
+circ,Circular Economy (Ellen MacArthur Foundation),2013,1
+circ,Circular Economy (Ellen MacArthur Foundation),2014,2
+circ,Circular Economy (Ellen MacArthur Foundation),2015,2
+circ,Circular Economy (Ellen MacArthur Foundation),2016,1
+circ,Circular Economy (Ellen MacArthur Foundation),2017,11
+circ,Circular Economy (Ellen MacArthur Foundation),2018,5
+circ,Circular Economy (Ellen MacArthur Foundation),2019,16
+circ,Circular Economy (Ellen MacArthur Foundation),2020,17
+circ,Circular Economy (Ellen MacArthur Foundation),2021,17
+circ,Circular Economy (Ellen MacArthur Foundation),2022,19
+circ,Circular Economy (Ellen MacArthur Foundation),2023,12
+circ,Circular Economy (Ellen MacArthur Foundation),2024,15
+circ,Circular Economy (Ellen MacArthur Foundation),2025,27
+circ,Circular Economy (Ellen MacArthur Foundation),2026,43
+bs8001,BS 8001,2017,1
+bs8001,BS 8001,2018,2
+bs8001,BS 8001,2019,1
+bs8001,BS 8001,2020,4
+bs8001,BS 8001,2022,2
+bs8001,BS 8001,2023,1
+bs8001,BS 8001,2024,3
+bs8001,BS 8001,2025,2
+bs8001,BS 8001,2026,2
+i59000,ISO 59000 series,2023,1
+i59000,ISO 59000 series,2024,2
+i59000,ISO 59000 series,2025,9
+i59000,ISO 59000 series,2026,34
+re100,RE100,2012,1
+re100,RE100,2015,1
+re100,RE100,2018,2
+re100,RE100,2019,3
+re100,RE100,2020,3
+re100,RE100,2021,8
+re100,RE100,2022,12
+re100,RE100,2023,13
+re100,RE100,2024,12
+re100,RE100,2025,23
+re100,RE100,2026,15
+gfanz,GFANZ,2022,2
+gfanz,GFANZ,2023,1
+gfanz,GFANZ,2024,1
+gfanz,GFANZ,2025,1
+gfanz,GFANZ,2026,2
+iwa42,IWA 42 net zero guidelines,2025,3
+vcmi,VCMI Claims Code,2026,2
+king,King Code on Corporate Governance (South Africa),1994,1
+king,King Code on Corporate Governance (South Africa),1997,1
+king,King Code on Corporate Governance (South Africa),2000,1
+king,King Code on Corporate Governance (South Africa),2002,2
+king,King Code on Corporate Governance (South Africa),2003,2
+king,King Code on Corporate Governance (South Africa),2004,2
+king,King Code on Corporate Governance (South Africa),2005,4
+king,King Code on Corporate Governance (South Africa),2006,4
+king,King Code on Corporate Governance (South Africa),2007,1
+king,King Code on Corporate Governance (South Africa),2008,4
+king,King Code on Corporate Governance (South Africa),2009,5
+king,King Code on Corporate Governance (South Africa),2010,7
+king,King Code on Corporate Governance (South Africa),2011,5
+king,King Code on Corporate Governance (South Africa),2012,8
+king,King Code on Corporate Governance (South Africa),2013,5
+king,King Code on Corporate Governance (South Africa),2014,6
+king,King Code on Corporate Governance (South Africa),2015,8
+king,King Code on Corporate Governance (South Africa),2016,9
+king,King Code on Corporate Governance (South Africa),2017,10
+king,King Code on Corporate Governance (South Africa),2018,6
+king,King Code on Corporate Governance (South Africa),2019,13
+king,King Code on Corporate Governance (South Africa),2020,11
+king,King Code on Corporate Governance (South Africa),2021,6
+king,King Code on Corporate Governance (South Africa),2022,9
+king,King Code on Corporate Governance (South Africa),2023,15
+king,King Code on Corporate Governance (South Africa),2024,11
+king,King Code on Corporate Governance (South Africa),2025,15
+king,King Code on Corporate Governance (South Africa),2026,26
+incsr,"Companies Act 2013, Section 135 (India)",2012,1
+incsr,"Companies Act 2013, Section 135 (India)",2013,4
+incsr,"Companies Act 2013, Section 135 (India)",2014,20
+incsr,"Companies Act 2013, Section 135 (India)",2015,27
+incsr,"Companies Act 2013, Section 135 (India)",2016,24
+incsr,"Companies Act 2013, Section 135 (India)",2017,40
+incsr,"Companies Act 2013, Section 135 (India)",2018,31
+incsr,"Companies Act 2013, Section 135 (India)",2019,35
+incsr,"Companies Act 2013, Section 135 (India)",2020,35
+incsr,"Companies Act 2013, Section 135 (India)",2021,40
+incsr,"Companies Act 2013, Section 135 (India)",2022,35
+incsr,"Companies Act 2013, Section 135 (India)",2023,46
+incsr,"Companies Act 2013, Section 135 (India)",2024,43
+incsr,"Companies Act 2013, Section 135 (India)",2025,77
+incsr,"Companies Act 2013, Section 135 (India)",2026,172
+pojk,POJK 51 on sustainable finance (Indonesia),2018,1
+pojk,POJK 51 on sustainable finance (Indonesia),2019,2
+pojk,POJK 51 on sustainable finance (Indonesia),2020,3
+pojk,POJK 51 on sustainable finance (Indonesia),2021,3
+pojk,POJK 51 on sustainable finance (Indonesia),2022,7
+pojk,POJK 51 on sustainable finance (Indonesia),2023,13
+pojk,POJK 51 on sustainable finance (Indonesia),2024,15
+pojk,POJK 51 on sustainable finance (Indonesia),2025,53
+pojk,POJK 51 on sustainable finance (Indonesia),2026,104
+brsr,Business Responsibility and Sustainability Report (India),2018,3
+brsr,Business Responsibility and Sustainability Report (India),2019,7
+brsr,Business Responsibility and Sustainability Report (India),2020,3
+brsr,Business Responsibility and Sustainability Report (India),2021,5
+brsr,Business Responsibility and Sustainability Report (India),2022,13
+brsr,Business Responsibility and Sustainability Report (India),2023,14
+brsr,Business Responsibility and Sustainability Report (India),2024,26
+brsr,Business Responsibility and Sustainability Report (India),2025,61
+brsr,Business Responsibility and Sustainability Report (India),2026,214
+eiti,EITI Standard,2003,1
+eiti,EITI Standard,2005,3
+eiti,EITI Standard,2006,3
+eiti,EITI Standard,2007,2
+eiti,EITI Standard,2008,8
+eiti,EITI Standard,2009,6
+eiti,EITI Standard,2010,8
+eiti,EITI Standard,2011,5
+eiti,EITI Standard,2012,9
+eiti,EITI Standard,2013,10
+eiti,EITI Standard,2014,21
+eiti,EITI Standard,2015,22
+eiti,EITI Standard,2016,24
+eiti,EITI Standard,2017,24
+eiti,EITI Standard,2018,16
+eiti,EITI Standard,2019,23
+eiti,EITI Standard,2020,17
+eiti,EITI Standard,2021,13
+eiti,EITI Standard,2022,15
+eiti,EITI Standard,2023,8
+eiti,EITI Standard,2024,14
+eiti,EITI Standard,2025,28
+eiti,EITI Standard,2026,28
+i37120,ISO 37120,2015,3
+i37120,ISO 37120,2016,4
+i37120,ISO 37120,2017,10
+i37120,ISO 37120,2018,10
+i37120,ISO 37120,2019,18
+i37120,ISO 37120,2020,16
+i37120,ISO 37120,2021,18
+i37120,ISO 37120,2022,15
+i37120,ISO 37120,2023,12
+i37120,ISO 37120,2024,14
+i37120,ISO 37120,2025,18
+i37120,ISO 37120,2026,25
+kld,KLD ratings,1993,1
+kld,KLD ratings,1995,1
+kld,KLD ratings,1996,1
+kld,KLD ratings,1997,1
+kld,KLD ratings,1999,1
+kld,KLD ratings,2002,1
+kld,KLD ratings,2003,2
+kld,KLD ratings,2006,2
+kld,KLD ratings,2007,2
+kld,KLD ratings,2008,8
+kld,KLD ratings,2009,2
+kld,KLD ratings,2010,7
+kld,KLD ratings,2011,6
+kld,KLD ratings,2012,10
+kld,KLD ratings,2013,5
+kld,KLD ratings,2014,14
+kld,KLD ratings,2015,13
+kld,KLD ratings,2016,13
+kld,KLD ratings,2017,13
+kld,KLD ratings,2018,10
+kld,KLD ratings,2019,5
+kld,KLD ratings,2020,13
+kld,KLD ratings,2021,16
+kld,KLD ratings,2022,13
+kld,KLD ratings,2023,6
+kld,KLD ratings,2024,10
+kld,KLD ratings,2025,9
+kld,KLD ratings,2026,8
+refi,LSEG ESG Scores,2012,1
+refi,LSEG ESG Scores,2013,3
+refi,LSEG ESG Scores,2014,2
+refi,LSEG ESG Scores,2015,2
+refi,LSEG ESG Scores,2016,7
+refi,LSEG ESG Scores,2017,5
+refi,LSEG ESG Scores,2018,7
+refi,LSEG ESG Scores,2019,13
+refi,LSEG ESG Scores,2020,8
+refi,LSEG ESG Scores,2021,23
+refi,LSEG ESG Scores,2022,34
+refi,LSEG ESG Scores,2023,28
+refi,LSEG ESG Scores,2024,33
+refi,LSEG ESG Scores,2025,47
+refi,LSEG ESG Scores,2026,130
+blmesg,Bloomberg ESG Disclosure Scores,2014,1
+blmesg,Bloomberg ESG Disclosure Scores,2016,1
+blmesg,Bloomberg ESG Disclosure Scores,2017,1
+blmesg,Bloomberg ESG Disclosure Scores,2018,9
+blmesg,Bloomberg ESG Disclosure Scores,2019,5
+blmesg,Bloomberg ESG Disclosure Scores,2020,9
+blmesg,Bloomberg ESG Disclosure Scores,2021,9
+blmesg,Bloomberg ESG Disclosure Scores,2022,10
+blmesg,Bloomberg ESG Disclosure Scores,2023,21
+blmesg,Bloomberg ESG Disclosure Scores,2024,15
+blmesg,Bloomberg ESG Disclosure Scores,2025,36
+blmesg,Bloomberg ESG Disclosure Scores,2026,89
+proper,PROPER (Indonesia),1997,1
+proper,PROPER (Indonesia),2007,1
+proper,PROPER (Indonesia),2008,1
+proper,PROPER (Indonesia),2011,2
+proper,PROPER (Indonesia),2012,3
+proper,PROPER (Indonesia),2013,7
+proper,PROPER (Indonesia),2014,6
+proper,PROPER (Indonesia),2015,5
+proper,PROPER (Indonesia),2016,7
+proper,PROPER (Indonesia),2017,8
+proper,PROPER (Indonesia),2018,12
+proper,PROPER (Indonesia),2019,15
+proper,PROPER (Indonesia),2020,20
+proper,PROPER (Indonesia),2021,21
+proper,PROPER (Indonesia),2022,20
+proper,PROPER (Indonesia),2023,31
+proper,PROPER (Indonesia),2024,50
+proper,PROPER (Indonesia),2025,92
+proper,PROPER (Indonesia),2026,193
+ftse,FTSE4Good Index Series,2004,1
+ftse,FTSE4Good Index Series,2006,2
+ftse,FTSE4Good Index Series,2007,3
+ftse,FTSE4Good Index Series,2008,6
+ftse,FTSE4Good Index Series,2009,4
+ftse,FTSE4Good Index Series,2010,2
+ftse,FTSE4Good Index Series,2011,7
+ftse,FTSE4Good Index Series,2012,7
+ftse,FTSE4Good Index Series,2013,12
+ftse,FTSE4Good Index Series,2014,8
+ftse,FTSE4Good Index Series,2015,5
+ftse,FTSE4Good Index Series,2016,6
+ftse,FTSE4Good Index Series,2017,9
+ftse,FTSE4Good Index Series,2018,9
+ftse,FTSE4Good Index Series,2019,6
+ftse,FTSE4Good Index Series,2020,9
+ftse,FTSE4Good Index Series,2021,2
+ftse,FTSE4Good Index Series,2022,5
+ftse,FTSE4Good Index Series,2023,3
+ftse,FTSE4Good Index Series,2024,6
+ftse,FTSE4Good Index Series,2025,10
+ftse,FTSE4Good Index Series,2026,8
+ise,Corporate Sustainability Index ISE B3 (Brazil),2004,1
+ise,Corporate Sustainability Index ISE B3 (Brazil),2006,2
+ise,Corporate Sustainability Index ISE B3 (Brazil),2007,4
+ise,Corporate Sustainability Index ISE B3 (Brazil),2008,5
+ise,Corporate Sustainability Index ISE B3 (Brazil),2009,12
+ise,Corporate Sustainability Index ISE B3 (Brazil),2010,10
+ise,Corporate Sustainability Index ISE B3 (Brazil),2011,16
+ise,Corporate Sustainability Index ISE B3 (Brazil),2012,25
+ise,Corporate Sustainability Index ISE B3 (Brazil),2013,28
+ise,Corporate Sustainability Index ISE B3 (Brazil),2014,20
+ise,Corporate Sustainability Index ISE B3 (Brazil),2015,28
+ise,Corporate Sustainability Index ISE B3 (Brazil),2016,39
+ise,Corporate Sustainability Index ISE B3 (Brazil),2017,34
+ise,Corporate Sustainability Index ISE B3 (Brazil),2018,46
+ise,Corporate Sustainability Index ISE B3 (Brazil),2019,37
+ise,Corporate Sustainability Index ISE B3 (Brazil),2020,33
+ise,Corporate Sustainability Index ISE B3 (Brazil),2021,38
+ise,Corporate Sustainability Index ISE B3 (Brazil),2022,24
+ise,Corporate Sustainability Index ISE B3 (Brazil),2023,36
+ise,Corporate Sustainability Index ISE B3 (Brazil),2024,43
+ise,Corporate Sustainability Index ISE B3 (Brazil),2025,44
+ise,Corporate Sustainability Index ISE B3 (Brazil),2026,46
+srik,SRI-KEHATI Index (Indonesia),2011,3
+srik,SRI-KEHATI Index (Indonesia),2012,4
+srik,SRI-KEHATI Index (Indonesia),2013,3
+srik,SRI-KEHATI Index (Indonesia),2014,7
+srik,SRI-KEHATI Index (Indonesia),2015,14
+srik,SRI-KEHATI Index (Indonesia),2016,11
+srik,SRI-KEHATI Index (Indonesia),2017,24
+srik,SRI-KEHATI Index (Indonesia),2018,22
+srik,SRI-KEHATI Index (Indonesia),2019,42
+srik,SRI-KEHATI Index (Indonesia),2020,41
+srik,SRI-KEHATI Index (Indonesia),2021,31
+srik,SRI-KEHATI Index (Indonesia),2022,45
+srik,SRI-KEHATI Index (Indonesia),2023,68
+srik,SRI-KEHATI Index (Indonesia),2024,91
+srik,SRI-KEHATI Index (Indonesia),2025,120
+srik,SRI-KEHATI Index (Indonesia),2026,104
+bist,BIST Sustainability Index (Türkiye),2015,2
+bist,BIST Sustainability Index (Türkiye),2016,10
+bist,BIST Sustainability Index (Türkiye),2017,5
+bist,BIST Sustainability Index (Türkiye),2018,6
+bist,BIST Sustainability Index (Türkiye),2019,4
+bist,BIST Sustainability Index (Türkiye),2020,14
+bist,BIST Sustainability Index (Türkiye),2021,15
+bist,BIST Sustainability Index (Türkiye),2022,17
+bist,BIST Sustainability Index (Türkiye),2023,26
+bist,BIST Sustainability Index (Türkiye),2024,22
+bist,BIST Sustainability Index (Türkiye),2025,31
+bist,BIST Sustainability Index (Türkiye),2026,29
+uigm,UI GreenMetric World University Rankings,2011,4
+uigm,UI GreenMetric World University Rankings,2012,1
+uigm,UI GreenMetric World University Rankings,2013,2
+uigm,UI GreenMetric World University Rankings,2014,1
+uigm,UI GreenMetric World University Rankings,2015,2
+uigm,UI GreenMetric World University Rankings,2016,8
+uigm,UI GreenMetric World University Rankings,2017,9
+uigm,UI GreenMetric World University Rankings,2018,19
+uigm,UI GreenMetric World University Rankings,2019,20
+uigm,UI GreenMetric World University Rankings,2020,11
+uigm,UI GreenMetric World University Rankings,2021,33
+uigm,UI GreenMetric World University Rankings,2022,34
+uigm,UI GreenMetric World University Rankings,2023,50
+uigm,UI GreenMetric World University Rankings,2024,57
+uigm,UI GreenMetric World University Rankings,2025,81
+uigm,UI GreenMetric World University Rankings,2026,83
+their,THE Impact Rankings,2016,2
+their,THE Impact Rankings,2017,1
+their,THE Impact Rankings,2018,1
+their,THE Impact Rankings,2019,1
+their,THE Impact Rankings,2020,4
+their,THE Impact Rankings,2021,10
+their,THE Impact Rankings,2022,11
+their,THE Impact Rankings,2023,16
+their,THE Impact Rankings,2024,34
+their,THE Impact Rankings,2025,34
+their,THE Impact Rankings,2026,38
+vcs,Verified Carbon Standard,2012,3
+vcs,Verified Carbon Standard,2013,4
+vcs,Verified Carbon Standard,2015,2
+vcs,Verified Carbon Standard,2016,6
+vcs,Verified Carbon Standard,2017,3
+vcs,Verified Carbon Standard,2018,5
+vcs,Verified Carbon Standard,2019,3
+vcs,Verified Carbon Standard,2020,2
+vcs,Verified Carbon Standard,2022,5
+vcs,Verified Carbon Standard,2023,8
+vcs,Verified Carbon Standard,2024,8
+vcs,Verified Carbon Standard,2025,18
+vcs,Verified Carbon Standard,2026,36
+epd,Environmental Product Declarations (ISO 14025),2000,1
+epd,Environmental Product Declarations (ISO 14025),2001,2
+epd,Environmental Product Declarations (ISO 14025),2002,2
+epd,Environmental Product Declarations (ISO 14025),2003,5
+epd,Environmental Product Declarations (ISO 14025),2004,4
+epd,Environmental Product Declarations (ISO 14025),2005,3
+epd,Environmental Product Declarations (ISO 14025),2006,7
+epd,Environmental Product Declarations (ISO 14025),2007,3
+epd,Environmental Product Declarations (ISO 14025),2008,10
+epd,Environmental Product Declarations (ISO 14025),2009,7
+epd,Environmental Product Declarations (ISO 14025),2010,8
+epd,Environmental Product Declarations (ISO 14025),2011,18
+epd,Environmental Product Declarations (ISO 14025),2012,17
+epd,Environmental Product Declarations (ISO 14025),2013,13
+epd,Environmental Product Declarations (ISO 14025),2014,15
+epd,Environmental Product Declarations (ISO 14025),2015,22
+epd,Environmental Product Declarations (ISO 14025),2016,23
+epd,Environmental Product Declarations (ISO 14025),2017,38
+epd,Environmental Product Declarations (ISO 14025),2018,18
+epd,Environmental Product Declarations (ISO 14025),2019,25
+epd,Environmental Product Declarations (ISO 14025),2020,31
+epd,Environmental Product Declarations (ISO 14025),2021,32
+epd,Environmental Product Declarations (ISO 14025),2022,42
+epd,Environmental Product Declarations (ISO 14025),2023,57
+epd,Environmental Product Declarations (ISO 14025),2024,56
+epd,Environmental Product Declarations (ISO 14025),2025,99
+epd,Environmental Product Declarations (ISO 14025),2026,155
+pef,Product Environmental Footprint,2010,1
+pef,Product Environmental Footprint,2011,1
+pef,Product Environmental Footprint,2012,2
+pef,Product Environmental Footprint,2013,7
+pef,Product Environmental Footprint,2014,8
+pef,Product Environmental Footprint,2015,15
+pef,Product Environmental Footprint,2016,20
+pef,Product Environmental Footprint,2017,12
+pef,Product Environmental Footprint,2018,18
+pef,Product Environmental Footprint,2019,23
+pef,Product Environmental Footprint,2020,13
+pef,Product Environmental Footprint,2021,17
+pef,Product Environmental Footprint,2022,24
+pef,Product Environmental Footprint,2023,25
+pef,Product Environmental Footprint,2024,30
+pef,Product Environmental Footprint,2025,30
+pef,Product Environmental Footprint,2026,55
+ecofp,Ecological Footprint,2001,2
+ecofp,Ecological Footprint,2004,2
+ecofp,Ecological Footprint,2005,2
+ecofp,Ecological Footprint,2006,7
+ecofp,Ecological Footprint,2007,5
+ecofp,Ecological Footprint,2008,8
+ecofp,Ecological Footprint,2009,4
+ecofp,Ecological Footprint,2010,6
+ecofp,Ecological Footprint,2011,9
+ecofp,Ecological Footprint,2012,4
+ecofp,Ecological Footprint,2013,7
+ecofp,Ecological Footprint,2014,11
+ecofp,Ecological Footprint,2015,10
+ecofp,Ecological Footprint,2016,11
+ecofp,Ecological Footprint,2017,14
+ecofp,Ecological Footprint,2018,12
+ecofp,Ecological Footprint,2019,8
+ecofp,Ecological Footprint,2020,15
+ecofp,Ecological Footprint,2021,12
+ecofp,Ecological Footprint,2022,16
+ecofp,Ecological Footprint,2023,13
+ecofp,Ecological Footprint,2024,25
+ecofp,Ecological Footprint,2025,33
+ecofp,Ecological Footprint,2026,42
+chsb,Cornell Hotel Sustainability Benchmarking Index,2014,2
+chsb,Cornell Hotel Sustainability Benchmarking Index,2015,1
+chsb,Cornell Hotel Sustainability Benchmarking Index,2018,1
+chsb,Cornell Hotel Sustainability Benchmarking Index,2019,1
+chsb,Cornell Hotel Sustainability Benchmarking Index,2023,2
+chsb,Cornell Hotel Sustainability Benchmarking Index,2024,1
+chsb,Cornell Hotel Sustainability Benchmarking Index,2025,1
+chsb,Cornell Hotel Sustainability Benchmarking Index,2026,3
+ohsas,OHSAS 18001,1999,2
+ohsas,OHSAS 18001,2000,5
+ohsas,OHSAS 18001,2001,8
+ohsas,OHSAS 18001,2002,14
+ohsas,OHSAS 18001,2003,12
+ohsas,OHSAS 18001,2004,20
+ohsas,OHSAS 18001,2005,34
+ohsas,OHSAS 18001,2006,28
+ohsas,OHSAS 18001,2007,33
+ohsas,OHSAS 18001,2008,45
+ohsas,OHSAS 18001,2009,39
+ohsas,OHSAS 18001,2010,48
+ohsas,OHSAS 18001,2011,41
+ohsas,OHSAS 18001,2012,63
+ohsas,OHSAS 18001,2013,62
+ohsas,OHSAS 18001,2014,78
+ohsas,OHSAS 18001,2015,106
+ohsas,OHSAS 18001,2016,120
+ohsas,OHSAS 18001,2017,75
+ohsas,OHSAS 18001,2018,90
+ohsas,OHSAS 18001,2019,54
+ohsas,OHSAS 18001,2020,42
+ohsas,OHSAS 18001,2021,43
+ohsas,OHSAS 18001,2022,21
+ohsas,OHSAS 18001,2023,27
+ohsas,OHSAS 18001,2024,19
+ohsas,OHSAS 18001,2025,22
+ohsas,OHSAS 18001,2026,14
+estar,ENERGY STAR,1994,2
+estar,ENERGY STAR,1996,4
+estar,ENERGY STAR,1997,8
+estar,ENERGY STAR,1998,4
+estar,ENERGY STAR,2000,2
+estar,ENERGY STAR,2001,2
+estar,ENERGY STAR,2002,7
+estar,ENERGY STAR,2003,12
+estar,ENERGY STAR,2004,14
+estar,ENERGY STAR,2005,12
+estar,ENERGY STAR,2006,17
+estar,ENERGY STAR,2007,15
+estar,ENERGY STAR,2008,34
+estar,ENERGY STAR,2009,21
+estar,ENERGY STAR,2010,23
+estar,ENERGY STAR,2011,21
+estar,ENERGY STAR,2012,26
+estar,ENERGY STAR,2013,24
+estar,ENERGY STAR,2014,30
+estar,ENERGY STAR,2015,24
+estar,ENERGY STAR,2016,16
+estar,ENERGY STAR,2017,19
+estar,ENERGY STAR,2018,19
+estar,ENERGY STAR,2019,20
+estar,ENERGY STAR,2020,19
+estar,ENERGY STAR,2021,13
+estar,ENERGY STAR,2022,15
+estar,ENERGY STAR,2023,16
+estar,ENERGY STAR,2024,14
+estar,ENERGY STAR,2025,19
+estar,ENERGY STAR,2026,12
+oeko,OEKO-TEX,1996,1
+oeko,OEKO-TEX,1998,1
+oeko,OEKO-TEX,1999,3
+oeko,OEKO-TEX,2000,3
+oeko,OEKO-TEX,2001,2
+oeko,OEKO-TEX,2002,1
+oeko,OEKO-TEX,2003,5
+oeko,OEKO-TEX,2004,4
+oeko,OEKO-TEX,2005,6
+oeko,OEKO-TEX,2006,6
+oeko,OEKO-TEX,2007,5
+oeko,OEKO-TEX,2008,2
+oeko,OEKO-TEX,2009,17
+oeko,OEKO-TEX,2010,10
+oeko,OEKO-TEX,2011,13
+oeko,OEKO-TEX,2012,5
+oeko,OEKO-TEX,2013,10
+oeko,OEKO-TEX,2014,3
+oeko,OEKO-TEX,2015,9
+oeko,OEKO-TEX,2016,7
+oeko,OEKO-TEX,2017,9
+oeko,OEKO-TEX,2018,5
+oeko,OEKO-TEX,2019,5
+oeko,OEKO-TEX,2020,10
+oeko,OEKO-TEX,2021,5
+oeko,OEKO-TEX,2022,6
+oeko,OEKO-TEX,2023,4
+oeko,OEKO-TEX,2024,5
+oeko,OEKO-TEX,2025,17
+oeko,OEKO-TEX,2026,25
+rspo,RSPO,2005,1
+rspo,RSPO,2006,2
+rspo,RSPO,2007,6
+rspo,RSPO,2008,10
+rspo,RSPO,2009,7
+rspo,RSPO,2010,7
+rspo,RSPO,2011,6
+rspo,RSPO,2012,18
+rspo,RSPO,2013,16
+rspo,RSPO,2014,19
+rspo,RSPO,2015,23
+rspo,RSPO,2016,17
+rspo,RSPO,2017,20
+rspo,RSPO,2018,35
+rspo,RSPO,2019,27
+rspo,RSPO,2020,35
+rspo,RSPO,2021,32
+rspo,RSPO,2022,27
+rspo,RSPO,2023,29
+rspo,RSPO,2024,33
+rspo,RSPO,2025,66
+rspo,RSPO,2026,83
+ispo,Indonesian Sustainable Palm Oil,2011,1
+ispo,Indonesian Sustainable Palm Oil,2012,3
+ispo,Indonesian Sustainable Palm Oil,2013,1
+ispo,Indonesian Sustainable Palm Oil,2014,7
+ispo,Indonesian Sustainable Palm Oil,2015,2
+ispo,Indonesian Sustainable Palm Oil,2016,3
+ispo,Indonesian Sustainable Palm Oil,2017,3
+ispo,Indonesian Sustainable Palm Oil,2018,15
+ispo,Indonesian Sustainable Palm Oil,2019,12
+ispo,Indonesian Sustainable Palm Oil,2020,14
+ispo,Indonesian Sustainable Palm Oil,2021,19
+ispo,Indonesian Sustainable Palm Oil,2022,12
+ispo,Indonesian Sustainable Palm Oil,2023,24
+ispo,Indonesian Sustainable Palm Oil,2024,28
+ispo,Indonesian Sustainable Palm Oil,2025,53
+ispo,Indonesian Sustainable Palm Oil,2026,70
+iscc,ISCC PLUS,2016,1
+iscc,ISCC PLUS,2019,2
+iscc,ISCC PLUS,2020,2
+iscc,ISCC PLUS,2023,1
+iscc,ISCC PLUS,2024,2
+iscc,ISCC PLUS,2025,1
+iscc,ISCC PLUS,2026,4
+ggap,GLOBALG.A.P.,2002,3
+ggap,GLOBALG.A.P.,2003,6
+ggap,GLOBALG.A.P.,2004,9
+ggap,GLOBALG.A.P.,2005,16
+ggap,GLOBALG.A.P.,2006,20
+ggap,GLOBALG.A.P.,2007,20
+ggap,GLOBALG.A.P.,2008,30
+ggap,GLOBALG.A.P.,2009,24
+ggap,GLOBALG.A.P.,2010,19
+ggap,GLOBALG.A.P.,2011,25
+ggap,GLOBALG.A.P.,2012,22
+ggap,GLOBALG.A.P.,2013,23
+ggap,GLOBALG.A.P.,2014,18
+ggap,GLOBALG.A.P.,2015,9
+ggap,GLOBALG.A.P.,2016,13
+ggap,GLOBALG.A.P.,2017,14
+ggap,GLOBALG.A.P.,2018,11
+ggap,GLOBALG.A.P.,2019,6
+ggap,GLOBALG.A.P.,2020,13
+ggap,GLOBALG.A.P.,2021,14
+ggap,GLOBALG.A.P.,2022,3
+ggap,GLOBALG.A.P.,2023,10
+ggap,GLOBALG.A.P.,2024,12
+ggap,GLOBALG.A.P.,2025,26
+ggap,GLOBALG.A.P.,2026,41
+vietgap,VietGAP,2011,2
+vietgap,VietGAP,2014,1
+vietgap,VietGAP,2015,3
+vietgap,VietGAP,2016,3
+vietgap,VietGAP,2017,6
+vietgap,VietGAP,2018,7
+vietgap,VietGAP,2019,10
+vietgap,VietGAP,2020,7
+vietgap,VietGAP,2021,17
+vietgap,VietGAP,2022,9
+vietgap,VietGAP,2023,7
+vietgap,VietGAP,2024,11
+vietgap,VietGAP,2025,21
+vietgap,VietGAP,2026,9
+usdaorg,USDA Organic,1998,2
+usdaorg,USDA Organic,1999,1
+usdaorg,USDA Organic,2000,1
+usdaorg,USDA Organic,2001,3
+usdaorg,USDA Organic,2002,2
+usdaorg,USDA Organic,2003,2
+usdaorg,USDA Organic,2004,8
+usdaorg,USDA Organic,2005,7
+usdaorg,USDA Organic,2006,13
+usdaorg,USDA Organic,2007,7
+usdaorg,USDA Organic,2008,7
+usdaorg,USDA Organic,2009,9
+usdaorg,USDA Organic,2010,13
+usdaorg,USDA Organic,2011,9
+usdaorg,USDA Organic,2012,6
+usdaorg,USDA Organic,2013,13
+usdaorg,USDA Organic,2014,19
+usdaorg,USDA Organic,2015,14
+usdaorg,USDA Organic,2016,11
+usdaorg,USDA Organic,2017,7
+usdaorg,USDA Organic,2018,8
+usdaorg,USDA Organic,2019,14
+usdaorg,USDA Organic,2020,16
+usdaorg,USDA Organic,2021,8
+usdaorg,USDA Organic,2022,9
+usdaorg,USDA Organic,2023,15
+usdaorg,USDA Organic,2024,10
+usdaorg,USDA Organic,2025,16
+usdaorg,USDA Organic,2026,21
+euorg,EU organic label,1997,1
+euorg,EU organic label,2001,1
+euorg,EU organic label,2002,2
+euorg,EU organic label,2003,1
+euorg,EU organic label,2004,1
+euorg,EU organic label,2005,3
+euorg,EU organic label,2006,1
+euorg,EU organic label,2007,6
+euorg,EU organic label,2008,2
+euorg,EU organic label,2009,5
+euorg,EU organic label,2012,5
+euorg,EU organic label,2013,5
+euorg,EU organic label,2014,7
+euorg,EU organic label,2015,7
+euorg,EU organic label,2016,4
+euorg,EU organic label,2017,4
+euorg,EU organic label,2018,2
+euorg,EU organic label,2019,13
+euorg,EU organic label,2020,5
+euorg,EU organic label,2021,11
+euorg,EU organic label,2022,5
+euorg,EU organic label,2023,5
+euorg,EU organic label,2024,7
+euorg,EU organic label,2025,15
+euorg,EU organic label,2026,13
+casbee,CASBEE,2003,7
+casbee,CASBEE,2004,8
+casbee,CASBEE,2005,13
+casbee,CASBEE,2006,26
+casbee,CASBEE,2007,31
+casbee,CASBEE,2008,36
+casbee,CASBEE,2009,22
+casbee,CASBEE,2010,18
+casbee,CASBEE,2011,31
+casbee,CASBEE,2012,27
+casbee,CASBEE,2013,34
+casbee,CASBEE,2014,20
+casbee,CASBEE,2015,25
+casbee,CASBEE,2016,22
+casbee,CASBEE,2017,18
+casbee,CASBEE,2018,16
+casbee,CASBEE,2019,21
+casbee,CASBEE,2020,28
+casbee,CASBEE,2021,23
+casbee,CASBEE,2022,22
+casbee,CASBEE,2023,16
+casbee,CASBEE,2024,16
+casbee,CASBEE,2025,13
+casbee,CASBEE,2026,14
+passive,Passive House,1994,1
+passive,Passive House,1996,1
+passive,Passive House,1998,1
+passive,Passive House,1999,1
+passive,Passive House,2000,2
+passive,Passive House,2001,4
+passive,Passive House,2002,4
+passive,Passive House,2003,7
+passive,Passive House,2004,4
+passive,Passive House,2005,2
+passive,Passive House,2006,4
+passive,Passive House,2007,1
+passive,Passive House,2008,22
+passive,Passive House,2009,13
+passive,Passive House,2010,25
+passive,Passive House,2011,17
+passive,Passive House,2012,28
+passive,Passive House,2013,36
+passive,Passive House,2014,35
+passive,Passive House,2015,37
+passive,Passive House,2016,34
+passive,Passive House,2017,44
+passive,Passive House,2018,41
+passive,Passive House,2019,44
+passive,Passive House,2020,44
+passive,Passive House,2021,38
+passive,Passive House,2022,31
+passive,Passive House,2023,29
+passive,Passive House,2024,25
+passive,Passive House,2025,16
+passive,Passive House,2026,30
+gstar,Green Star (Australia),2004,1
+gstar,Green Star (Australia),2005,1
+gstar,Green Star (Australia),2006,1
+gstar,Green Star (Australia),2007,3
+gstar,Green Star (Australia),2008,4
+gstar,Green Star (Australia),2009,6
+gstar,Green Star (Australia),2010,2
+gstar,Green Star (Australia),2011,2
+gstar,Green Star (Australia),2012,4
+gstar,Green Star (Australia),2013,7
+gstar,Green Star (Australia),2014,9
+gstar,Green Star (Australia),2015,5
+gstar,Green Star (Australia),2016,8
+gstar,Green Star (Australia),2017,11
+gstar,Green Star (Australia),2018,5
+gstar,Green Star (Australia),2019,8
+gstar,Green Star (Australia),2020,7
+gstar,Green Star (Australia),2021,5
+gstar,Green Star (Australia),2022,6
+gstar,Green Star (Australia),2023,3
+gstar,Green Star (Australia),2024,8
+gstar,Green Star (Australia),2025,9
+gstar,Green Star (Australia),2026,5
+gmark,Green Mark (Singapore),2009,1
+gmark,Green Mark (Singapore),2010,4
+gmark,Green Mark (Singapore),2011,6
+gmark,Green Mark (Singapore),2012,1
+gmark,Green Mark (Singapore),2013,7
+gmark,Green Mark (Singapore),2014,3
+gmark,Green Mark (Singapore),2015,4
+gmark,Green Mark (Singapore),2016,8
+gmark,Green Mark (Singapore),2017,9
+gmark,Green Mark (Singapore),2018,8
+gmark,Green Mark (Singapore),2019,5
+gmark,Green Mark (Singapore),2020,7
+gmark,Green Mark (Singapore),2021,4
+gmark,Green Mark (Singapore),2022,6
+gmark,Green Mark (Singapore),2023,8
+gmark,Green Mark (Singapore),2024,6
+gmark,Green Mark (Singapore),2025,6
+gmark,Green Mark (Singapore),2026,16
+dgnb,DGNB System,2008,6
+dgnb,DGNB System,2009,4
+dgnb,DGNB System,2010,14
+dgnb,DGNB System,2011,1
+dgnb,DGNB System,2012,10
+dgnb,DGNB System,2013,15
+dgnb,DGNB System,2014,7
+dgnb,DGNB System,2015,16
+dgnb,DGNB System,2016,13
+dgnb,DGNB System,2017,20
+dgnb,DGNB System,2018,24
+dgnb,DGNB System,2019,22
+dgnb,DGNB System,2020,14
+dgnb,DGNB System,2021,18
+dgnb,DGNB System,2022,21
+dgnb,DGNB System,2023,15
+dgnb,DGNB System,2024,26
+dgnb,DGNB System,2025,29
+dgnb,DGNB System,2026,26
+gbi,Green Building Index (Malaysia),2010,3
+gbi,Green Building Index (Malaysia),2011,5
+gbi,Green Building Index (Malaysia),2012,7
+gbi,Green Building Index (Malaysia),2013,8
+gbi,Green Building Index (Malaysia),2014,6
+gbi,Green Building Index (Malaysia),2015,9
+gbi,Green Building Index (Malaysia),2016,4
+gbi,Green Building Index (Malaysia),2017,12
+gbi,Green Building Index (Malaysia),2018,13
+gbi,Green Building Index (Malaysia),2019,6
+gbi,Green Building Index (Malaysia),2020,6
+gbi,Green Building Index (Malaysia),2021,7
+gbi,Green Building Index (Malaysia),2022,9
+gbi,Green Building Index (Malaysia),2023,8
+gbi,Green Building Index (Malaysia),2024,9
+gbi,Green Building Index (Malaysia),2025,16
+gbi,Green Building Index (Malaysia),2026,17
+greenship,Greenship (Indonesia),2011,2
+greenship,Greenship (Indonesia),2012,1
+greenship,Greenship (Indonesia),2013,7
+greenship,Greenship (Indonesia),2014,12
+greenship,Greenship (Indonesia),2015,5
+greenship,Greenship (Indonesia),2016,6
+greenship,Greenship (Indonesia),2017,18
+greenship,Greenship (Indonesia),2018,22
+greenship,Greenship (Indonesia),2019,14
+greenship,Greenship (Indonesia),2020,32
+greenship,Greenship (Indonesia),2021,29
+greenship,Greenship (Indonesia),2022,33
+greenship,Greenship (Indonesia),2023,44
+greenship,Greenship (Indonesia),2024,30
+greenship,Greenship (Indonesia),2025,53
+greenship,Greenship (Indonesia),2026,39
+beam,BEAM Plus (Hong Kong),1993,3
+beam,BEAM Plus (Hong Kong),1994,2
+beam,BEAM Plus (Hong Kong),1995,7
+beam,BEAM Plus (Hong Kong),1996,3
+beam,BEAM Plus (Hong Kong),1997,2
+beam,BEAM Plus (Hong Kong),1998,6
+beam,BEAM Plus (Hong Kong),1999,3
+beam,BEAM Plus (Hong Kong),2000,7
+beam,BEAM Plus (Hong Kong),2001,1
+beam,BEAM Plus (Hong Kong),2002,3
+beam,BEAM Plus (Hong Kong),2003,1
+beam,BEAM Plus (Hong Kong),2004,3
+beam,BEAM Plus (Hong Kong),2005,1
+beam,BEAM Plus (Hong Kong),2006,4
+beam,BEAM Plus (Hong Kong),2007,1
+beam,BEAM Plus (Hong Kong),2008,1
+beam,BEAM Plus (Hong Kong),2009,1
+beam,BEAM Plus (Hong Kong),2011,7
+beam,BEAM Plus (Hong Kong),2012,6
+beam,BEAM Plus (Hong Kong),2013,6
+beam,BEAM Plus (Hong Kong),2014,6
+beam,BEAM Plus (Hong Kong),2015,5
+beam,BEAM Plus (Hong Kong),2016,7
+beam,BEAM Plus (Hong Kong),2017,7
+beam,BEAM Plus (Hong Kong),2018,7
+beam,BEAM Plus (Hong Kong),2019,8
+beam,BEAM Plus (Hong Kong),2020,8
+beam,BEAM Plus (Hong Kong),2021,4
+beam,BEAM Plus (Hong Kong),2022,3
+beam,BEAM Plus (Hong Kong),2023,5
+beam,BEAM Plus (Hong Kong),2024,3
+beam,BEAM Plus (Hong Kong),2025,1
+beam,BEAM Plus (Hong Kong),2026,9
+sa8000,SA8000,1998,1
+sa8000,SA8000,1999,2
+sa8000,SA8000,2000,1
+sa8000,SA8000,2001,5
+sa8000,SA8000,2002,8
+sa8000,SA8000,2003,6
+sa8000,SA8000,2004,20
+sa8000,SA8000,2005,35
+sa8000,SA8000,2006,32
+sa8000,SA8000,2007,23
+sa8000,SA8000,2008,28
+sa8000,SA8000,2009,28
+sa8000,SA8000,2010,17
+sa8000,SA8000,2011,10
+sa8000,SA8000,2012,14
+sa8000,SA8000,2013,12
+sa8000,SA8000,2014,13
+sa8000,SA8000,2015,11
+sa8000,SA8000,2016,7
+sa8000,SA8000,2017,11
+sa8000,SA8000,2018,9
+sa8000,SA8000,2019,11
+sa8000,SA8000,2020,7
+sa8000,SA8000,2021,6
+sa8000,SA8000,2022,8
+sa8000,SA8000,2023,4
+sa8000,SA8000,2024,8
+sa8000,SA8000,2025,4
+sa8000,SA8000,2026,6
+biohot,BIO HOTELS,2022,1
+darksky,DarkSky Approved Lodging,2020,16
+darksky,DarkSky Approved Lodging,2021,8
+darksky,DarkSky Approved Lodging,2022,12
+darksky,DarkSky Approved Lodging,2023,11
+darksky,DarkSky Approved Lodging,2024,23
+darksky,DarkSky Approved Lodging,2025,30
+darksky,DarkSky Approved Lodging,2026,35
+tlife,Travelife for Accommodation,2008,1
+tlife,Travelife for Accommodation,2011,1
+tlife,Travelife for Accommodation,2018,4
+tlife,Travelife for Accommodation,2019,2
+tlife,Travelife for Accommodation,2021,1
+tlife,Travelife for Accommodation,2022,1
+tlife,Travelife for Accommodation,2024,1
+tlife,Travelife for Accommodation,2025,2
+tlife,Travelife for Accommodation,2026,2
+biosph,Biosphere Tourism,2024,1
+earthc,EarthCheck Company Standard,2006,1
+earthc,EarthCheck Company Standard,2010,1
+earthc,EarthCheck Company Standard,2011,1
+earthc,EarthCheck Company Standard,2012,1
+earthc,EarthCheck Company Standard,2014,1
+earthc,EarthCheck Company Standard,2017,1
+earthc,EarthCheck Company Standard,2020,1
+earthc,EarthCheck Company Standard,2021,2
+earthc,EarthCheck Company Standard,2023,1
+earthc,EarthCheck Company Standard,2024,2
+earthc,EarthCheck Company Standard,2025,3
+earthc,EarthCheck Company Standard,2026,6
+ecoaus,ECO Certification (Ecotourism Australia),2004,1
+ecoaus,ECO Certification (Ecotourism Australia),2005,1
+ecoaus,ECO Certification (Ecotourism Australia),2007,1
+ecoaus,ECO Certification (Ecotourism Australia),2009,1
+ecoaus,ECO Certification (Ecotourism Australia),2010,1
+ecoaus,ECO Certification (Ecotourism Australia),2014,1
+ecoaus,ECO Certification (Ecotourism Australia),2018,1
+ecoaus,ECO Certification (Ecotourism Australia),2021,1
+ecoaus,ECO Certification (Ecotourism Australia),2024,1
+gtour,Green Tourism,2004,1
+gtour,Green Tourism,2010,3
+gtour,Green Tourism,2011,3
+gtour,Green Tourism,2014,1
+gtour,Green Tourism,2016,2
+gtour,Green Tourism,2017,1
+gtour,Green Tourism,2020,1
+gtour,Green Tourism,2022,1
+gtour,Green Tourism,2023,1
+gglobe,Green Globe,1995,1
+gglobe,Green Globe,2000,1
+gglobe,Green Globe,2002,2
+gglobe,Green Globe,2004,1
+gglobe,Green Globe,2005,6
+gglobe,Green Globe,2006,2
+gglobe,Green Globe,2007,1
+gglobe,Green Globe,2008,1
+gglobe,Green Globe,2010,1
+gglobe,Green Globe,2014,2
+gglobe,Green Globe,2016,1
+gglobe,Green Globe,2017,3
+gglobe,Green Globe,2018,3
+gglobe,Green Globe,2020,4
+gglobe,Green Globe,2021,1
+gglobe,Green Globe,2022,1
+gglobe,Green Globe,2023,1
+gglobe,Green Globe,2025,2
+gglobe,Green Globe,2026,5
+gts,Good Travel Seal,2024,1
+gts,Good Travel Seal,2025,3
+gts,Good Travel Seal,2026,2
+tcert,TourCert,2024,1
+bflag,Blue Flag,1992,1
+bflag,Blue Flag,1993,1
+bflag,Blue Flag,1995,1
+bflag,Blue Flag,1997,2
+bflag,Blue Flag,1998,1
+bflag,Blue Flag,1999,2
+bflag,Blue Flag,2000,1
+bflag,Blue Flag,2002,1
+bflag,Blue Flag,2004,2
+bflag,Blue Flag,2005,1
+bflag,Blue Flag,2007,3
+bflag,Blue Flag,2008,4
+bflag,Blue Flag,2009,5
+bflag,Blue Flag,2010,3
+bflag,Blue Flag,2011,4
+bflag,Blue Flag,2012,4
+bflag,Blue Flag,2013,4
+bflag,Blue Flag,2014,9
+bflag,Blue Flag,2015,6
+bflag,Blue Flag,2016,7
+bflag,Blue Flag,2017,5
+bflag,Blue Flag,2018,7
+bflag,Blue Flag,2019,5
+bflag,Blue Flag,2020,13
+bflag,Blue Flag,2021,8
+bflag,Blue Flag,2022,8
+bflag,Blue Flag,2023,5
+bflag,Blue Flag,2024,13
+bflag,Blue Flag,2025,11
+bflag,Blue Flag,2026,22
+rcare,Responsible Care,1991,1
+rcare,Responsible Care,1992,10
+rcare,Responsible Care,1993,4
+rcare,Responsible Care,1994,1
+rcare,Responsible Care,1995,2
+rcare,Responsible Care,1996,5
+rcare,Responsible Care,1997,2
+rcare,Responsible Care,1998,4
+rcare,Responsible Care,1999,5
+rcare,Responsible Care,2000,5
+rcare,Responsible Care,2001,6
+rcare,Responsible Care,2002,5
+rcare,Responsible Care,2003,1
+rcare,Responsible Care,2004,4
+rcare,Responsible Care,2005,6
+rcare,Responsible Care,2006,2
+rcare,Responsible Care,2007,2
+rcare,Responsible Care,2008,4
+rcare,Responsible Care,2009,6
+rcare,Responsible Care,2010,4
+rcare,Responsible Care,2011,3
+rcare,Responsible Care,2012,2
+rcare,Responsible Care,2013,3
+rcare,Responsible Care,2014,3
+rcare,Responsible Care,2015,3
+rcare,Responsible Care,2016,2
+rcare,Responsible Care,2017,2
+rcare,Responsible Care,2018,5
+rcare,Responsible Care,2019,5
+rcare,Responsible Care,2021,2
+rcare,Responsible Care,2024,1
+rcare,Responsible Care,2025,1
+rcare,Responsible Care,2026,2
+gme,Green Marine Europe,2025,1
+mdgs,Millennium Development Goals,1997,1
+mdgs,Millennium Development Goals,1998,1
+mdgs,Millennium Development Goals,2000,2
+mdgs,Millennium Development Goals,2002,21
+mdgs,Millennium Development Goals,2003,105
+mdgs,Millennium Development Goals,2004,177
+mdgs,Millennium Development Goals,2005,410
+mdgs,Millennium Development Goals,2006,440
+mdgs,Millennium Development Goals,2007,460
+mdgs,Millennium Development Goals,2008,493
+mdgs,Millennium Development Goals,2009,622
+mdgs,Millennium Development Goals,2010,715
+mdgs,Millennium Development Goals,2011,804
+mdgs,Millennium Development Goals,2012,870
+mdgs,Millennium Development Goals,2013,992
+mdgs,Millennium Development Goals,2014,1033
+mdgs,Millennium Development Goals,2015,1056
+mdgs,Millennium Development Goals,2016,844
+mdgs,Millennium Development Goals,2017,554
+mdgs,Millennium Development Goals,2018,502
+mdgs,Millennium Development Goals,2019,393
+mdgs,Millennium Development Goals,2020,360
+mdgs,Millennium Development Goals,2021,301
+mdgs,Millennium Development Goals,2022,233
+mdgs,Millennium Development Goals,2023,220
+mdgs,Millennium Development Goals,2024,213
+mdgs,Millennium Development Goals,2025,182
+mdgs,Millennium Development Goals,2026,151
+prme,PRME,2008,1
+prme,PRME,2009,1
+prme,PRME,2010,4
+prme,PRME,2011,5
+prme,PRME,2012,4
+prme,PRME,2013,8
+prme,PRME,2014,8
+prme,PRME,2015,10
+prme,PRME,2016,5
+prme,PRME,2017,20
+prme,PRME,2018,10
+prme,PRME,2019,9
+prme,PRME,2020,6
+prme,PRME,2021,11
+prme,PRME,2022,10
+prme,PRME,2023,17
+prme,PRME,2024,11
+prme,PRME,2025,18
+prme,PRME,2026,20
+pri,Principles for Responsible Investment,2005,1
+pri,Principles for Responsible Investment,2006,1
+pri,Principles for Responsible Investment,2008,1
+pri,Principles for Responsible Investment,2009,1
+pri,Principles for Responsible Investment,2010,1
+pri,Principles for Responsible Investment,2011,6
+pri,Principles for Responsible Investment,2012,5
+pri,Principles for Responsible Investment,2013,2
+pri,Principles for Responsible Investment,2014,3
+pri,Principles for Responsible Investment,2015,3
+pri,Principles for Responsible Investment,2016,9
+pri,Principles for Responsible Investment,2017,7
+pri,Principles for Responsible Investment,2018,4
+pri,Principles for Responsible Investment,2019,3
+pri,Principles for Responsible Investment,2020,3
+pri,Principles for Responsible Investment,2021,8
+pri,Principles for Responsible Investment,2022,11
+pri,Principles for Responsible Investment,2023,16
+pri,Principles for Responsible Investment,2024,13
+pri,Principles for Responsible Investment,2025,17
+pri,Principles for Responsible Investment,2026,23
+equator,Equator Principles,2003,1
+equator,Equator Principles,2004,4
+equator,Equator Principles,2005,4
+equator,Equator Principles,2006,5
+equator,Equator Principles,2007,6
+equator,Equator Principles,2008,10
+equator,Equator Principles,2009,11
+equator,Equator Principles,2010,10
+equator,Equator Principles,2011,10
+equator,Equator Principles,2012,15
+equator,Equator Principles,2013,10
+equator,Equator Principles,2014,13
+equator,Equator Principles,2015,10
+equator,Equator Principles,2016,7
+equator,Equator Principles,2017,8
+equator,Equator Principles,2018,7
+equator,Equator Principles,2019,11
+equator,Equator Principles,2020,5
+equator,Equator Principles,2021,4
+equator,Equator Principles,2022,7
+equator,Equator Principles,2023,4
+equator,Equator Principles,2024,7
+equator,Equator Principles,2025,8
+equator,Equator Principles,2026,12
+ukmsa,UK Modern Slavery Act,2015,4
+ukmsa,UK Modern Slavery Act,2016,9
+ukmsa,UK Modern Slavery Act,2017,23
+ukmsa,UK Modern Slavery Act,2018,24
+ukmsa,UK Modern Slavery Act,2019,23
+ukmsa,UK Modern Slavery Act,2020,22
+ukmsa,UK Modern Slavery Act,2021,19
+ukmsa,UK Modern Slavery Act,2022,13
+ukmsa,UK Modern Slavery Act,2023,18
+ukmsa,UK Modern Slavery Act,2024,15
+ukmsa,UK Modern Slavery Act,2025,19
+ukmsa,UK Modern Slavery Act,2026,21
+lksg,German Supply Chain Act,2021,12
+lksg,German Supply Chain Act,2022,22
+lksg,German Supply Chain Act,2023,24
+lksg,German Supply Chain Act,2024,18
+lksg,German Supply Chain Act,2025,16
+lksg,German Supply Chain Act,2026,25
+eutr,EU Timber Regulation,2011,3
+eutr,EU Timber Regulation,2012,4
+eutr,EU Timber Regulation,2013,7
+eutr,EU Timber Regulation,2014,16
+eutr,EU Timber Regulation,2015,9
+eutr,EU Timber Regulation,2016,1
+eutr,EU Timber Regulation,2017,5
+eutr,EU Timber Regulation,2018,3
+eutr,EU Timber Regulation,2019,5
+eutr,EU Timber Regulation,2020,5
+eutr,EU Timber Regulation,2021,8
+eutr,EU Timber Regulation,2022,3
+eutr,EU Timber Regulation,2023,4
+eutr,EU Timber Regulation,2024,8
+eutr,EU Timber Regulation,2025,5
+eutr,EU Timber Regulation,2026,6
+eudr,EU Deforestation Regulation,2020,1
+eudr,EU Deforestation Regulation,2021,1
+eudr,EU Deforestation Regulation,2022,1
+eudr,EU Deforestation Regulation,2023,11
+eudr,EU Deforestation Regulation,2024,56
+eudr,EU Deforestation Regulation,2025,166
+eudr,EU Deforestation Regulation,2026,305
+gcet,Global Code of Ethics for Tourism,2001,1
+gcet,Global Code of Ethics for Tourism,2003,1
+gcet,Global Code of Ethics for Tourism,2006,1
+gcet,Global Code of Ethics for Tourism,2007,7
+gcet,Global Code of Ethics for Tourism,2010,1
+gcet,Global Code of Ethics for Tourism,2012,2
+gcet,Global Code of Ethics for Tourism,2013,1
+gcet,Global Code of Ethics for Tourism,2014,1
+gcet,Global Code of Ethics for Tourism,2015,3
+gcet,Global Code of Ethics for Tourism,2016,3
+gcet,Global Code of Ethics for Tourism,2017,1
+gcet,Global Code of Ethics for Tourism,2018,7
+gcet,Global Code of Ethics for Tourism,2019,2
+gcet,Global Code of Ethics for Tourism,2020,5
+gcet,Global Code of Ethics for Tourism,2021,2
+gcet,Global Code of Ethics for Tourism,2022,1
+gcet,Global Code of Ethics for Tourism,2023,7
+gcet,Global Code of Ethics for Tourism,2025,3
+gcet,Global Code of Ethics for Tourism,2026,12
+eut2030,European Agenda for Tourism 2030,2022,1
+eut2030,European Agenda for Tourism 2030,2024,2
+eut2030,European Agenda for Tourism 2030,2025,4
+glasgow,Glasgow Declaration on Climate Action in Tourism,2021,2
+glasgow,Glasgow Declaration on Climate Action in Tourism,2023,1
+glasgow,Glasgow Declaration on Climate Action in Tourism,2024,3
+glasgow,Glasgow Declaration on Climate Action in Tourism,2025,2
+earthch,Earth Charter,1997,6
+earthch,Earth Charter,1998,1
+earthch,Earth Charter,1999,3
+earthch,Earth Charter,2000,6
+earthch,Earth Charter,2001,5
+earthch,Earth Charter,2002,12
+earthch,Earth Charter,2003,5
+earthch,Earth Charter,2004,17
+earthch,Earth Charter,2005,6
+earthch,Earth Charter,2006,7
+earthch,Earth Charter,2007,16
+earthch,Earth Charter,2008,9
+earthch,Earth Charter,2009,7
+earthch,Earth Charter,2010,29
+earthch,Earth Charter,2011,8
+earthch,Earth Charter,2012,11
+earthch,Earth Charter,2013,6
+earthch,Earth Charter,2014,12
+earthch,Earth Charter,2015,5
+earthch,Earth Charter,2016,9
+earthch,Earth Charter,2017,6
+earthch,Earth Charter,2018,4
+earthch,Earth Charter,2019,9
+earthch,Earth Charter,2020,6
+earthch,Earth Charter,2021,8
+earthch,Earth Charter,2022,7
+earthch,Earth Charter,2023,6
+earthch,Earth Charter,2024,3
+earthch,Earth Charter,2025,9
+earthch,Earth Charter,2026,15

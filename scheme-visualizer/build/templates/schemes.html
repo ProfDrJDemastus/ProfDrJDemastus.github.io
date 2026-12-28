@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Schemes A to Z</title>
+<meta name="description" content="Look up any of __N_SCHEMES__ sustainability schemes: what it does, who issues and backs it, how binding it is, how many use it, how often articles name it, and how it connects to other schemes, with sources.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Libre+Caslon+Text:wght@400;700&display=swap">
+<style>
+/* VOICE work, a research reference tool
+   IDEA a library card catalog: a list that filters fast, and one full card per scheme
+   PICTURE the open card on top with its codes, backers, reach and sourced links; the sortable list below
+   COLOUR white ground, ink, deep teal lead; one colored dot per scheme
+   TYPE Libre Caslon Text titles, Inter text
+   LAYOUT title, open card when a scheme is chosen, filters, list, then the rule for what gets in */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0d1416);--ink:light-dark(#14161a,#e6ecee);--mut:light-dark(#5a6068,#9aa5aa);--rule:light-dark(#d9dde0,#26343a);--tint:light-dark(#f2f6f6,#13201f);--acc:light-dark(#0b5d63,#5fbcc2);__PALETTE__}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2{font-family:"Libre Caslon Text",Georgia,serif;font-weight:400;line-height:1.1;letter-spacing:-.02em;margin:0;text-wrap:balance}
+h1{font-size:clamp(30px,4.6vw,46px)}h2{font-size:clamp(24px,3vw,32px)}h3{font:600 15px Inter,sans-serif;margin:0 0 6px}a{color:var(--acc)}
+.band{padding:clamp(24px,3.6vw,44px) max(4vw,16px)}.wrap{max-width:1320px;margin:0 auto}.gap{border-top:1px solid var(--rule)}
+.lead{color:var(--mut);max-width:76ch;margin:12px 0 0}
+.dot{display:inline-block;width:12px;height:12px;border-radius:50%;border:2px solid;flex:none}
+button,select,input{font:15px Inter,system-ui,sans-serif;color:var(--ink);background:var(--bg)}
+button:focus-visible,select:focus-visible,input:focus-visible,a:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+.btn{font:15px Inter,system-ui,sans-serif;display:inline-flex;align-items:center;min-height:42px;padding:0 14px;border:1px solid var(--acc);border-radius:6px;color:var(--acc);background:var(--bg);text-decoration:none;cursor:pointer}
+.card0{background:var(--tint)}.head{display:flex;flex-wrap:wrap;gap:14px 28px;justify-content:space-between;align-items:flex-start}
+.head h2{display:flex;gap:12px;align-items:center;font-size:clamp(28px,4vw,42px)}.head h2 .dot{width:18px;height:18px}.head p{margin:6px 0 0;color:var(--mut)}.acts{display:flex;flex-wrap:wrap;gap:8px}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:26px 44px;margin-top:26px}
+.cols p{margin:0 0 8px;font-size:15px;max-width:60ch}.cols .m,.m{color:var(--mut)}
+dl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:3px 16px;margin:0;font-size:15px}dt{color:var(--mut)}dd{margin:0}
+.ls{list-style:none;margin:0;padding:0;font-size:15px}.ls li{padding:8px 0;border-top:1px solid var(--rule)}.ls li:first-child{border:0;padding-top:0}.ls b{font-weight:600}
+.go{display:flex;flex-wrap:wrap;gap:4px 16px;font-size:15px}.go a{padding:4px 0}
+.spark{display:block;width:100%;max-width:360px;height:74px;margin:6px 0 4px}
+.flt{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,170px),1fr));gap:10px 14px;margin-top:20px;align-items:end}.flt label{display:block;font-size:13px;color:var(--mut)}.flt select,.flt input{width:100%;min-height:42px;border:1px solid var(--rule);border-radius:6px;padding:0 10px;margin-top:3px}
+.bar{display:flex;flex-wrap:wrap;gap:6px 20px;align-items:center;margin:16px 0 6px;font-size:15px}.bar button{border:0;background:none;color:var(--acc);text-decoration:underline;cursor:pointer;min-height:40px;padding:0}
+table{border-collapse:collapse;width:100%;font-size:15px}th,td{text-align:left;padding:9px 14px 9px 0;border-bottom:1px solid var(--rule);vertical-align:top}thead th{position:sticky;top:0;background:var(--bg);z-index:2;padding:0}
+th button{border:0;background:none;font-weight:600;font-size:14px;padding:10px 14px 10px 0;cursor:pointer;text-align:left;width:100%}th[aria-sort] button::after{content:" ↑"}th[aria-sort=descending] button::after{content:" ↓"}
+td .nm{display:flex;gap:10px;align-items:baseline}td a{text-decoration:none;font-weight:500}td a:hover{text-decoration:underline}td small{display:block;color:var(--mut);font-size:13px;font-weight:400}td .dot{transform:translateY(1px)}
+.num,th.num button{text-align:right;font-variant-numeric:tabular-nums}tr.cur td{background:var(--tint)}
+.tests{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:20px 40px;margin:22px 0}.tests b{display:block;font:400 30px/1 "Libre Caslon Text",Georgia,serif;margin-bottom:6px}.tests p{margin:0;font-size:15px}
+details summary{cursor:pointer;color:var(--acc);min-height:44px;padding:10px 0}
+@media(max-width:1000px){.c4,.c5{display:none}}@media(max-width:700px){.c2,.c3,.c6,.c7{display:none}td,thead th{padding-right:8px}}
+</style></head><body>
+<header class="band" style="padding-bottom:18px"><div class="wrap">
+<h1>Schemes A to Z</h1>
+<p class="lead">All __N_SCHEMES__ schemes on the site. Open one for its codes, the bodies behind it, its users, the articles that name it and every sourced link to other schemes.</p>
+</div></header>
+<section class="band card0" id="card" aria-live="polite" hidden><div class="wrap" id="prof"></div></section>
+<section class="band" style="padding-top:20px"><div class="wrap">
+<div class="flt" id="flt"></div>
+<div class="bar"><span id="cnt" role="status"></span><button type="button" id="reset" hidden>Show all schemes</button></div>
+<table><thead><tr id="hd"></tr></thead><tbody id="tb"></tbody></table>
+<p class="m" style="font-size:14px;max-width:90ch">Users are published counts in the unit named in the scheme's profile, so compare them with care. Articles are works in OpenAlex whose title or abstract names the scheme, counted on __COUNTED__.</p>
+</div></section>
+<section class="band gap" id="rule"><div class="wrap">
+<h2>Which schemes get in</h2>
+<p class="lead">A scheme is a named, published set of principles, rules, criteria or methods that organizations, products or places are managed, measured, certified, rated or reported against for sustainability. It gets in when it meets one of three tests.</p>
+<div class="tests"><div><b>__N_STUDIED__</b><p><strong>Studied.</strong> It is in one of the author's studies of schemes, such as Demastus and Landrum (2023).</p></div>
+<div><b>__N_PAPERED__</b><p><strong>Articles.</strong> At least __N_ENOUGH__ articles in OpenAlex name it in the title or abstract.</p></div>
+<div><b>__N_RELATED__</b><p><strong>Lineage.</strong> It directly replaced, fed into or grew out of a scheme that is in.</p></div>
+<div><b>__N_KEPT__</b><p><strong>Kept.</strong> It meets none of the three, but was on the site before the rule existed.</p></div></div>
+<p style="max-width:80ch">Each scheme is counted under the first test it meets. In all, __N_SCREENED__ schemes were checked. The list of candidates came from the author's studies, the industry literature and a search for national schemes outside Europe and North America, so it is broad but not complete. Counts favor schemes with a distinctive English name.</p>
+<details id="outd"><summary>See the __N_LEFTOUT__ that were checked and left out</summary><div style="overflow-x:auto"><table style="min-width:520px"><thead><tr><th style="padding:8px 14px 8px 0">Scheme</th><th class="num" style="padding:8px 14px 8px 0">Articles</th><th style="padding:8px 0">Why it is out</th></tr></thead><tbody id="out"></tbody></table></div></details>
+<p>Download: <a href="../data/schemes.csv">schemes.csv</a>, <a href="../data/screening.csv">screening.csv</a>, <a href="../data/coding-guide.csv">coding-guide.csv</a>, <a href="../data/open-questions.csv">open-questions.csv</a></p>
+</div></section>
+<script>
+{
+const DATA=__DATA__,MU=__MAKERS__,PRO=__PROFILES__,OUT=__SCREENED__,VIEWS=__VIEWS_JS__,GUIDE=__GUIDE__;
+const S=DATA.schemes,SC={};S.forEach(s=>SC[s.id]=s);const $=i=>document.getElementById(i),esc=SV.esc,num=n=>n.toLocaleString('en-US'),live=s=>s.alive==='Active';
+const MN={F:'Financial',I:'Impact',D:'Double',T:'Threshold-based',N:'Not stated',X:'Not applicable'},USE={},WHERE={},ART={};MU.use.forEach(u=>USE[u.id]=u);MU.used.forEach(u=>WHERE[u.id]=u);S.forEach(s=>ART[s.id]=Object.values(MU.papers[s.id]).reduce((a,b)=>a+b,0));
+const dot=s=>`<i class="dot" style="border-color:var(--c-${s.id});background:${live(s)?`var(--c-${s.id})`:'transparent'}"></i>`,out=(u,t)=>`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(t)}</a>`,nameOf=i=>SC[i]?SC[i].short:i==='vrf'?'Value Reporting Foundation':i;
+
+/* the open card */
+const TRAIT=[['function','Function'],['materiality','Materiality'],['legal','Legal force'],['assurance','Checked by'],['issuer','Kind of issuer'],['unit','Applies to'],['sector','Sector'],['breadth','Breadth'],['pillars','Pillars'],['audience','Written for']];
+const BACK={'Merged into':'took in','Replaced by':'replaced','Handed over to':'took over from','Basis for':'is based on','Required or used by':'requires or uses','Aligned with':'is aligned with','Rival of':'is a rival of'},FWD={'Merged into':'merged into','Replaced by':'was replaced by','Handed over to':'was handed over to','Basis for':'is a basis for','Required or used by':'is required or used by','Aligned with':'is aligned with','Rival of':'is a rival of'};
+const linked=new Set(DATA.links.flatMap(l=>[l.a,l.b])),cited=new Set(DATA.cit.flat()),shows={'genealogy/':i=>linked.has(i),'prototypes/#gedcom':i=>DATA.parents.flat().includes(i),'prototypes/#inherit':i=>DATA.parents.flat().includes(i),'prototypes/#web':i=>cited.has(i),'makers-and-users/#adoption':i=>USE[i],'makers-and-users/#used':i=>WHERE[i],'makers-and-users/#attention':i=>ART[i]>=100};
+const spark=id=>{const P=MU.papers[id],y0=Math.min(2000,...Object.keys(P).map(Number)),y1=__N_LASTYEAR__,n=y1-y0+1,mx=Math.max(1,...Object.values(P)),w=360/n;let g='';for(let y=y0;y<=y1;y++){const v=P[y]||0,h=v/mx*56;g+=`<rect x="${((y-y0)*w+.6).toFixed(1)}" y="${(58-h).toFixed(1)}" width="${(w-1.2).toFixed(1)}" height="${Math.max(v?1.5:0,h).toFixed(1)}" fill="var(--acc)"><title>${y}: ${num(v)}</title></rect>`}
+ return`<svg class="spark" viewBox="0 0 360 74" role="img" aria-label="Articles per year from ${y0} to ${y1}, highest ${mx}"><line x1="0" x2="360" y1="58.5" y2="58.5" stroke="var(--rule)"/>${g}<text x="0" y="72" font-size="11" fill="var(--mut)">${y0}</text><text x="360" y="72" font-size="11" text-anchor="end" fill="var(--mut)">${y1}</text></svg>`};
+function card(id){const s=SC[id],p=PRO[id],i=MU.iss[id],g=MU.gov[id],u=USE[id],w=WHERE[id],L=DATA.links.filter(l=>l.a===id||l.b===id).sort((a,b)=>(a.y||0)-(b.y||0)),vs=DATA.versions.filter(v=>v.scheme===id&&v.id!==id),near=S.filter(o=>o.id!==id).map(o=>[o,DATA.traits.filter(t=>o[t]===s[t]).length]).sort((a,b)=>b[1]-a[1]||a[0].year-b[0].year).slice(0,4);
+ const zone=[...g.z].map(z=>({S:'the state',B:'business',C:'civil society'})[z]).join(' and ').replace('the state and business and','the state, business and');
+ return`<div class="head"><div><h2>${dot(s)}${esc(s.short)}</h2><p>${s.name!==s.short?esc(s.name)+'. ':''}First version ${s.year} · ${esc(s.family)} · ${esc(s.superfamily)} · ${esc(s.status)}</p></div><div class="acts">${`<a class="btn" href="${esc(p.site[1])}" target="_blank" rel="noopener">Official site</a>`}<button type="button" class="btn" id="cl">Copy link</button><button type="button" class="btn" id="cx">Close</button></div></div>
+ <div class="cols"><div><h3>Codes</h3><dl>${TRAIT.map(([k,t])=>`<dt>${t}</dt><dd>${esc(k==='materiality'?MN[s[k]]+(s.recode?` since ${s.recode.year}, ${MN[s.recode.from].toLowerCase()} before`:''):k==='pillars'?{E:'Environmental',S:'Social',ESG:'Environmental, social and governance'}[s[k]]:s[k])}</dd>`).join('')}</dl>${vs.length?`<p class="m" style="margin-top:10px">Versions: ${vs.map(v=>esc(v.name)+(v.name.includes(v.year)?'':` (${v.year})`)).join(', ')}</p>`:''}<details style="margin-top:4px"><summary>What these codes mean</summary><dl>${TRAIT.map(([k,t])=>`<dt>${t}</dt><dd>${esc(GUIDE[k][s[k]])}</dd>`).join('')}</dl></details></div>
+ <div><h3>Who stands behind it</h3><p>${esc(g.who)}.</p><p class="m">Backed by ${zone}${g.ss?', by default: industry drafts these standards, and public bodies take part, oversee or endorse them':''}.</p><p>Issued by ${esc(i.i)}, ${esc(i.c)}, ${esc(i.k)}. ${i.note?esc(i.note)+'. ':''}<span class="m">${i.s?`Location: ${out(i.u,i.s)}.`:'Location not sourced yet.'}</span></p><h3 style="margin-top:18px">Most alike by codes</h3><p>${near.map(([o,n])=>`<a href="?s=${o.id}" data-s="${o.id}">${esc(o.short)}</a> <span class="m">${n} of 10</span>`).join(', ')}</p></div>
+ <div><h3>Use</h3>${u?`<p>${u.q?u.q[0].toUpperCase()+u.q.slice(1)+' ':''}${num(u.n)} ${esc(u.unit)} (${esc(u.at)}). ${u.note?esc(u.note)+' ':''}${out(u.u,u.s)}</p>`:'<p class="m">No public count found.</p>'}${w?`<p>Used most in ${w.by.slice(0,3).map(([k,n])=>`${esc(k)} (${Math.round(n/w.total*100)}%)`).join(', ')}. ${out(w.u,w.s)}</p>`:''}<h3 style="margin-top:18px">Articles that name it</h3>${ART[id]?`<p>${num(ART[id])} in OpenAlex</p>${spark(id)}`:'<p class="m">None found.</p>'}</div></div>
+ <div class="cols"><div style="grid-column:span 2"><h3>${L.length?`${L.length} recorded link${L.length>1?'s':''}`:'Links'}</h3>${L.length?`<ul class="ls">${L.map(l=>{const f=l.a===id,o=f?l.b:l.a;return`<li><b>${esc(s.short)} ${(f?FWD:BACK)[l.t]} ${SC[o]?`<a href="?s=${o}" data-s="${o}">${esc(nameOf(o))}</a>`:esc(nameOf(o))}</b>${l.y?`, ${l.y}`:''}. ${esc(l.w)} <span class="m">${esc(l.c)}.</span> ${out(l.u,l.s)}</li>`}).join('')}</ul>`:'<p class="m">No sourced link to another scheme is recorded yet.</p>'}</div>
+ <div><h3>See it in</h3><div class="go">${VIEWS.filter(([,h])=>!shows[h]||shows[h](id)).map(([t,h])=>{const [a,b]=h.split('#');return`<a href="../${a}?s=${id}${b?'#'+b:''}">${esc(t)}</a>`}).join('')}</div><h3 style="margin-top:18px">Why it is on the site</h3><p>${esc(p.why[0]==='Papers'?'Articles':p.why[0])}: ${esc(p.why[1][0].toLowerCase()+p.why[1].slice(1))}.</p>${p.q.length?`<h3 style="margin-top:18px">Still to settle</h3>${p.q.map(q=>`<p><strong>${esc(q[0][0].toUpperCase()+q[0].slice(1))}.</strong> ${esc(q[1])}</p>`).join('')}`:''}</div></div>`}
+let cur=null;
+function open(id,push){cur=SC[id]?id:null;$('card').hidden=!cur;$('prof').innerHTML=cur?card(cur):'';document.title=cur?`${SC[cur].short} | Schemes A to Z`:'Schemes A to Z';if(push)history.pushState(null,'',cur?'?s='+cur:location.pathname);
+ document.querySelectorAll('#tb tr').forEach(r=>r.classList.toggle('cur',r.dataset.s===cur));if(!cur)return;
+ $('cx').addEventListener('click',()=>open(null,1));$('cl').addEventListener('click',e=>{const b=e.target,u=location.origin==='null'||location.protocol==='file:'?location.href:location.origin+location.pathname+'?s='+cur;navigator.clipboard.writeText(u).then(()=>b.textContent='Copied',()=>{b.textContent='Copy the address above'});setTimeout(()=>b.textContent='Copy link',2000)});if(push)$('card').scrollIntoView({block:'start'})}
+document.addEventListener('click',e=>{const a=e.target.closest&&e.target.closest('a[data-s]');if(!a||e.metaKey||e.ctrlKey||e.shiftKey)return;e.preventDefault();open(a.dataset.s,1)});
+addEventListener('popstate',()=>open(new URLSearchParams(location.search).get('s')));SV.onpick=id=>open(id,1);
+
+/* the list */
+const COL=[['Scheme','c0',s=>s.short.toLowerCase()],['First year','c1',s=>s.year],['Family','c2',s=>s.family],['Materiality','c3',s=>'FIDTNX'.indexOf(s.materiality)],['Legal force','c4',s=>['Voluntary','Referenced in law','Mandatory'].indexOf(s.legal)],['Issued by','c5',s=>MU.iss[s.id].i.toLowerCase()],['Users','c6 num',s=>USE[s.id]?USE[s.id].n:-1],['Articles','c7 num',s=>ART[s.id]]];
+const FL=[['superfamily','Kind of scheme'],['family','Family'],['materiality','Materiality'],['legal','Legal force'],['country','Issued from'],['alive','Status']],val=(s,f)=>f==='country'?MU.iss[s.id].k:f==='materiality'?MN[s[f]]:s[f],st={q:'',sort:0,dir:1};
+$('flt').innerHTML='<label>Words in the name<input id="fq" type="search" autocomplete="off"></label>'+FL.map(([f,t])=>`<label>${t}<select data-f="${f}"><option value="">Any</option>${[...new Set(S.map(s=>val(s,f)))].sort().map(v=>`<option>${esc(v)}</option>`).join('')}</select></label>`).join('');
+$('hd').innerHTML=COL.map(([t,c],i)=>`<th scope="col" class="${c}"><button type="button" data-i="${i}">${t}</button></th>`).join('');
+function list(){let r=S.filter(s=>FL.every(([f])=>!st[f]||val(s,f)===st[f]));if(st.q){const h=new Set(SV.hits(st.q).map(x=>x.id));r=r.filter(s=>h.has(s.id))}
+ const k=COL[st.sort][2];r.sort((a,b)=>{const x=k(a),y=k(b);return(x<y?-1:x>y?1:0)*st.dir||a.short.localeCompare(b.short)});
+ $('tb').innerHTML=r.map(s=>{const i=MU.iss[s.id],u=USE[s.id];return`<tr data-s="${s.id}" class="${s.id===cur?'cur':''}"><td><div class="nm">${dot(s)}<span><a href="?s=${s.id}" data-s="${s.id}">${esc(s.short)}</a>${s.name!==s.short?`<small>${esc(s.name)}</small>`:''}</span></div></td><td>${s.year}${s.ended?` to ${s.ended}`:''}</td><td class="c2">${esc(s.family)}</td><td class="c3">${MN[s.materiality]}</td><td class="c4">${esc(s.legal)}</td><td class="c5">${esc(i.i)}<small>${esc(i.k)}</small></td><td class="c6 num">${u?num(u.n):''}</td><td class="c7 num">${num(ART[s.id])}</td></tr>`}).join('')||'<tr><td colspan="8">No scheme matches these filters.</td></tr>';
+ $('cnt').textContent=r.length===S.length?`${S.length} schemes`:`${r.length} of ${S.length} schemes`;$('reset').hidden=r.length===S.length;
+ [...$('hd').children].forEach((th,i)=>i===st.sort?th.setAttribute('aria-sort',st.dir>0?'ascending':'descending'):th.removeAttribute('aria-sort'))}
+$('flt').addEventListener('input',e=>{if(e.target.id==='fq')st.q=e.target.value;else st[e.target.dataset.f]=e.target.value;list()});
+$('hd').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const i=+b.dataset.i;if(st.sort===i)st.dir*=-1;else{st.sort=i;st.dir=i>5?-1:1}list()});
+$('reset').addEventListener('click',()=>{st.q='';FL.forEach(([f])=>st[f]='');$('flt').querySelectorAll('select,input').forEach(x=>x.value='');list()});
+$('out').innerHTML=OUT.map(([,n,a,,,why])=>`<tr><td>${esc(n)}</td><td class="num">${num(a)}</td><td>${esc(why)}</td></tr>`).join('');
+list();open(new URLSearchParams(location.search).get('s'));
+}
+</script></body></html>

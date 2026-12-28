@@ -1,8 +1,28 @@
 {
-  "F": {"light": "#0b5d63", "dark": "#5fbcc2"},
-  "I": {"light": "#d1831a", "dark": "#da8e34"},
-  "D": {"light": "#6b4fa0", "dark": "#a18bf5"},
-  "T": {"light": "#3f7d2a", "dark": "#8de57f"},
-  "N": {"light": "#7a808a", "dark": "#788187"},
-  "X": {"light": "#c6ccd2", "dark": "#4a555c"}
+ "materiality": {"label": "Materiality basis", "items": [
+  ["F", "F financial", "F", "#0b5d63", "#5fbcc2"],
+  ["I", "I impact", "I", "#d1831a", "#da8e34"],
+  ["D", "D double", "D", "#6b4fa0", "#a18bf5"],
+  ["T", "T threshold-based", "T", "#3f7d2a", "#8de57f"],
+  ["N", "N not stated", "N", "#7a808a", "#788187"],
+  ["X", "X not applicable", "X", "#c6ccd2", "#4a555c"]
+ ]},
+ "superfamily": {"label": "Kind of scheme", "items": [
+  ["Disclosure", "Disclosure", "k0", "#3792fd", "#207fe8"],
+  ["Measurement", "Measurement", "k1", "#a55d0c", "#c46016"],
+  ["Conformity", "Conformity", "k2", "#2fbea0", "#23b79a"],
+  ["Principles", "Principles", "k3", "#93126b", "#b53989"]
+ ]},
+ "legal": {"label": "Legal force", "items": [
+  ["Voluntary", "Voluntary", "l0", "#b4bbc2", "#55616a"],
+  ["Referenced in law", "Referenced in law", "l1", "#3c98a0", "#3c98a0"],
+  ["Mandatory", "Mandatory", "l2", "#073f44", "#b5eef0"]
+ ]},
+ "issuerGroup": {"label": "Who issues it", "items": [
+  ["State", "State", "i0", "#8a63de", "#a96de6"],
+  ["Standard setter", "Standard setter", "i1", "#b74b21", "#a55d0c"],
+  ["Multi-stakeholder", "Multi-stakeholder", "i2", "#10bdaf", "#3eb3a7"],
+  ["Civil society", "Civil society", "i3", "#da950b", "#c29733"],
+  ["Business", "Business", "i4", "#93126b", "#b53989"]
+ ]}
 }

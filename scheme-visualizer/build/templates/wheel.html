@@ -26,7 +26,7 @@ h1{font:400 clamp(30px,4.6vw,46px)/1.06 "Libre Caslon Text",Georgia,serif;letter
 .tg button[aria-pressed=true]{border-color:var(--ink)}.tg button[aria-pressed=false]{opacity:.5}
 .tg button:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
 .tg i{width:22px;height:0;border-top:3px solid currentColor;display:inline-block}
-.mk{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:14px;margin-top:12px}.mk span{display:inline-flex;gap:7px;align-items:center;white-space:nowrap}.mk b{width:12px;height:12px;border-radius:50%;display:inline-block}
+.mk{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:14px;margin-top:12px}.mk span{display:inline-flex;gap:7px;align-items:center;white-space:nowrap}.mk i{width:13px;height:13px;border-radius:50%;display:inline-block;flex:none}
 </style>
 <header class="band" style="padding-bottom:4px"><div class="wrap">
 <h1>The magnificent multitude of schemes</h1>
@@ -36,13 +36,14 @@ h1{font:400 clamp(30px,4.6vw,46px)/1.06 "Libre Caslon Text",Georgia,serif;letter
 <button type="button" data-t="org" aria-pressed="true" style="color:var(--Lorg)"><i></i><span style="color:var(--ink)">Shared founding body</span></button>
 <button type="button" data-t="cit" aria-pressed="true" style="color:var(--Lcit)"><i></i><span style="color:var(--ink)">Relies on or aligned with</span></button>
 </div>
-<div class="mk"><span><b style="background:var(--F)"></b>F financial</span><span><b style="background:var(--I)"></b>I impact</span><span><b style="background:var(--D)"></b>D double</span><span><b style="background:var(--T)"></b>T threshold-based</span><span><b style="background:var(--N)"></b>N not stated</span><span><b style="background:var(--X)"></b>X not applicable</span><span><b style="border:2px solid var(--ink)"></b>Absorbed, superseded or ended</span></div>
+<div class="sv-cby" data-cby></div>
+<div class="mk" data-legend></div>
 </div></header>
 
 <style>
 .main{display:grid;grid-template-columns:minmax(0,1fr);gap:20px}
 .scroll{overflow-x:auto}
-.fig{position:relative;aspect-ratio:1/1;min-width:920px;max-width:1240px;margin:0 auto}
+.fig{position:relative;aspect-ratio:1/1;min-width:1120px;max-width:1240px;margin:0 auto}
 .fig svg{position:absolute;inset:0;width:100%;height:100%}
 .fig text{font:12px Inter,system-ui,sans-serif;fill:var(--ink)}
 .leaf,.grp{cursor:pointer}.grp:focus-visible rect,.grp:focus-visible circle{stroke:var(--acc);stroke-width:3}
@@ -55,10 +56,10 @@ h1{font:400 clamp(30px,4.6vw,46px)/1.06 "Libre Caslon Text",Georgia,serif;letter
 </style>
 <section class="band" style="padding-top:12px"><div class="wrap">
 <div class="main">
-<div class="scroll"><div class="fig" id="fig"><div class="tip" id="tip" role="tooltip"></div><svg id="svg" role="img" aria-label="Radial family tree of sustainability schemes with cross-family links"></svg></div></div>
+<div class="scroll" data-mid><div class="fig" id="fig"><div class="tip" id="tip" role="tooltip"></div><svg id="svg" role="img" aria-label="Radial family tree of sustainability schemes with cross-family links"></svg></div></div>
 <aside class="side" id="side" aria-live="polite"></aside>
 </div>
-<p class="note">Prototype. Schemes, versions, years and materiality codes are provisional, from desk knowledge, and need checking; lineage and reliance ties each have a published source, listed on the <a href="../genealogy/#links" style="color:var(--acc)">genealogy timeline</a>. Shared founding bodies are still hand-entered. Sustainability stages are not used. Layout method: radial hierarchy with edge bundling (Holten, 2006).</p>
+<p class="note">Years and codes are provisional and still being checked. Lineage and reliance ties each have a published source, listed on the <a href="../genealogy/#links" style="color:var(--acc)">genealogy timeline</a>. Shared founding bodies are entered by hand and show selected pairs only. Layout method: radial hierarchy with edge bundling (Holten, 2006).</p>
 </div></section>
 
 <script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.8.5/d3.min.js"></script>
@@ -77,11 +78,22 @@ const GR={};root.descendants().filter(n=>n.depth===1||n.depth===2).forEach((n,i)
 const node=id=>byId[id]||GR[id],members=id=>node(id).leaves().map(l=>l.data.id);
 const deg={};LINKS.forEach(([a,b])=>{deg[a]=(deg[a]||0)+1;deg[b]=(deg[b]||0)+1});
 const MN={F:'Financial',I:'Impact',D:'Double',T:'Threshold-based',N:'Not stated',X:'Not applicable'};
-const svg=d3.select('#svg');
+const svg=d3.select('#svg'),pen=document.createElement('canvas').getContext('2d');
+// Family labels start on one ring, then each one in turn takes the free place nearest to it until none overlap.
+let laid=0;const PILLS=root.descendants().filter(n=>n.depth===2);PILLS.forEach(n=>n.x0=n.x);
+function place(R){
+ if(laid!==R){laid=R;pen.font='600 12px Inter,sans-serif';
+  const spot=(n,f,t)=>{const x=R*f*Math.sin(n.x0+t),y=-R*f*Math.cos(n.x0+t);return[x-n.w/2-4,y-16,x+n.w/2+4,y+16]},over=(a,b)=>Math.max(0,Math.min(a[2],b[2])-Math.max(a[0],b[0]))*Math.max(0,Math.min(a[3],b[3])-Math.max(a[1],b[1]));
+  const fixed=root.children.map(n=>{const x=n.r*Math.sin(n.x),y=-n.r*Math.cos(n.x);return[x-48,y-48,x+48,y+48]});fixed.push([-R*.15,-R*.15,R*.15,R*.15]);
+  PILLS.forEach(n=>{n.w=Math.max(66,Math.ceil(pen.measureText(n.data.name).width)+22);n.opt=[];
+   for(let f=.42;f<.93;f+=.02)for(let k=-5;k<6;k++){const t=k*.03,b=spot(n,f,t);if(Math.max(...[[b[0],b[1]],[b[2],b[1]],[b[0],b[3]],[b[2],b[3]]].map(p=>Math.hypot(...p)))>R-9)continue;n.opt.push({f,t,b,own:Math.abs(f-.68)*10+Math.abs(t)*14+fixed.reduce((s,q)=>s+over(b,q),0)})}
+   n.at=n.opt.reduce((a,b)=>b.own<a.own?b:a)});
+  for(let go=0,moved=true;go<40&&moved;go++){moved=false;PILLS.forEach(n=>{const cost=o=>o.own+PILLS.reduce((s,m)=>m===n?s:s+over(o.b,m.at.b),0);let best=n.at,c=cost(best);n.opt.forEach(o=>{const v=cost(o);if(v<c-1e-6){best=o;c=v}});if(best!==n.at){n.at=best;moved=true}})}}
+ PILLS.forEach(n=>{n.r=R*n.at.f;n.x=n.x0+n.at.t})}
 function draw(){
- const box=document.getElementById('fig'),W=box.clientWidth,H=box.clientHeight,R=Math.min(W,H)/2-158,cx=W/2,cy=H/2;
+ const box=document.getElementById('fig'),W=box.clientWidth,H=box.clientHeight,R=Math.min(W,H)/2-182,cx=W/2,cy=H/2;
  const RAD=[0,R*.36,R*.66,R];root.each(n=>n.r=RAD[n.depth]);
- let prevF=null;root.descendants().filter(n=>n.depth===2).forEach(n=>{n.w=Math.max(70,n.data.name.length*6.6+18);if(prevF){const [ax,ay]=[cx+prevF.r*Math.sin(prevF.x),cy-prevF.r*Math.cos(prevF.x)],[bx,by]=[cx+n.r*Math.sin(n.x),cy-n.r*Math.cos(n.x)];if(Math.abs(ax-bx)<(prevF.w+n.w)/2+6&&Math.abs(ay-by)<30)n.r=prevF.r===R*.66?R*.78:R*.66}prevF=n});
+ place(R);
  const P=n=>[cx+n.r*Math.sin(n.x),cy-n.r*Math.cos(n.x)];
  const line=d3.lineRadial().curve(d3.curveBundle.beta(.82)).radius(d=>d.r).angle(d=>d.x);
  const foc=hov||sel,fset=new Set(foc?members(foc):[]),active=new Set(fset);if(foc)LINKS.forEach(([a,b,t])=>{if(!on[t])return;if(fset.has(a))active.add(b);if(fset.has(b))active.add(a)});
@@ -92,12 +104,12 @@ function draw(){
  LINKS.forEach(([a,b,t,why])=>{if(!on[t])return;const hit=foc&&(fset.has(a)||fset.has(b));const op=foc?(hit?.95:.08):.55;
   g+=`<path d="${line(byId[a].path(byId[b]))}" fill="none" stroke="var(--L${t})" stroke-width="${hit?2.6:1.5}" stroke-opacity="${op}" ${t==='lin'?'stroke-dasharray="5 3"':''}><title>${esc(why)}</title></path>`});
  g+='</g>';
- root.children.forEach(n=>{const [x,y]=P(n),on1=fn===n;g+=`<g class="grp" data-id="${n.data.gid}" tabindex="0" role="button" aria-label="${esc(n.data.name)} super-family"><circle cx="${x}" cy="${y}" r="44" fill="${on1?'var(--tint)':'var(--bg)'}" stroke="var(--ink)" stroke-width="${on1?3:2}"/><circle cx="${x}" cy="${y}" r="39" fill="none" stroke="var(--ink)" stroke-width=".8"/><text x="${x}" y="${y}" dy=".35em" text-anchor="middle" style="font:700 13px 'Libre Caslon Text',Georgia,serif">${esc(n.data.name)}</text></g>`});
+ root.children.forEach(n=>{const [x,y]=P(n),on1=fn===n;g+=`<g class="grp" data-id="${n.data.gid}" tabindex="0" role="button" aria-label="${esc(n.data.name)} super-family"><circle cx="${x}" cy="${y}" r="44" fill="${on1?'var(--tint)':'var(--bg)'}" stroke="var(--ink)" stroke-width="${on1?3:2}"/><circle cx="${x}" cy="${y}" r="39" fill="none" stroke="var(--ink)" stroke-width=".8"/><text x="${x}" y="${y}" dy=".35em" text-anchor="middle" style="font:700 ${n.data.name.length>10?12:13}px 'Libre Caslon Text',Georgia,serif">${esc(n.data.name)}</text></g>`});
  root.descendants().filter(n=>n.depth===2).forEach(n=>{const [x,y]=P(n),w=n.w;
   const on2=fn===n;g+=`<g class="grp" data-id="${n.data.gid}" tabindex="0" role="button" aria-label="${esc(n.data.name)} family"><rect x="${x-w/2}" y="${y-13}" width="${w}" height="26" rx="13" fill="${on2?'var(--ink)':'var(--bg)'}" stroke="var(--ink)" stroke-width="1.2"/><text x="${x}" y="${y}" dy=".35em" text-anchor="middle" style="font:600 12px Inter,sans-serif;fill:${on2?'var(--bg)':'var(--ink)'}">${esc(n.data.name)}</text></g>`});
  const cr=Math.max(38,R*.13);g+=`<circle cx="${cx}" cy="${cy}" r="${cr}" fill="var(--ink)"/><circle cx="${cx}" cy="${cy}" r="${cr-5}" fill="none" stroke="var(--bg)" stroke-width="1"/><text x="${cx}" y="${cy-8}" text-anchor="middle" style="font:700 ${Math.round(cr/3.6)}px 'Libre Caslon Text',Georgia,serif;fill:var(--bg)">Schemes</text><text x="${cx}" y="${cy+14}" text-anchor="middle" style="font:12px Inter,sans-serif;fill:var(--bg)">${leaves.length} members</text>`;
  leaves.forEach(n=>{const [x,y]=P(n),d=n.data,deg=n.x*180/Math.PI,flip=n.x>Math.PI,dim=foc&&!active.has(d.id),inF=fset.has(d.id);
-  const col=`var(--${d.m})`;
+  const col=`var(--c-${d.id})`;
   g+=`<g class="leaf" tabindex="0" role="button" aria-label="${esc(d.name)}, ${d.year}" data-id="${d.id}" opacity="${dim?.25:1}"><circle cx="${x}" cy="${y}" r="${d.id===foc?8:6}" fill="${d.ended?'var(--bg)':col}" stroke="${col}" stroke-width="2"/>`+
   `<text transform="translate(${x},${y}) rotate(${flip?deg+90:deg-90})" x="${flip?-12:12}" dy=".35em" text-anchor="${flip?'end':'start'}" style="${inF?'font-weight:600':''}">${esc(d.name)} <tspan fill="var(--mut)">${d.year}</tspan></text></g>`});
  svg.attr('viewBox',`0 0 ${W} ${H}`).html(g);
@@ -106,13 +118,13 @@ function side(){
  const el=document.getElementById('side');
  if(!sel){const top=Object.entries(deg).sort((a,b)=>b[1]-a[1]).slice(0,3).map(([id,n])=>`${byId[id].data.name} (${n})`).join(', ');
   const fams={};LINKS.forEach(([a,b])=>{const fa=byId[a].parent.parent.data.name,fb=byId[b].parent.parent.data.name;if(fa!==fb){const k=[fa,fb].sort().join(' and ');fams[k]=(fams[k]||0)+1}});
-  el.innerHTML=`<h2>Reading the poster</h2><p>The rim holds every scheme and version, oldest first within each family. Hollow dots are absorbed, superseded or ended.</p><h3>In this sample</h3><ul><li>${LINKS.length} cross-ties among ${leaves.length} members.</li><li>Most tied: ${esc(top)}.</li><li>Ties between super-families: ${Object.entries(fams).map(([k,v])=>esc(k)+' '+v).join('; ')}.</li><li>Current schemes with no cross-ties yet: ${esc(leaves.filter(l=>!deg[l.data.id]&&!l.data.ended).map(l=>l.data.name).join(', '))}.</li></ul><h3>Next step</h3><p>Add the sector schemes from the industry scheme list as extra families.</p>`;return}
+  el.innerHTML=`<h2>Reading the poster</h2><p>The rim holds every scheme and version, oldest first within each family. Hollow dots are absorbed, superseded or ended.</p><h3>In this sample</h3><ul><li>${LINKS.length} cross-ties among ${leaves.length} members.</li><li>Most tied: ${esc(top)}.</li><li>Ties between super-families: ${Object.entries(fams).map(([k,v])=>esc(k)+' '+v).join('; ')}.</li><li>${leaves.filter(l=>!deg[l.data.id]&&!l.data.ended).length} current schemes have no recorded tie to another family yet.</li></ul>`;return}
  const btn=`<p style="margin-top:12px"><button type="button" id="clr" style="font:14px Inter,sans-serif;min-height:40px;padding:0 14px;border:1px solid var(--acc);color:var(--acc);background:var(--bg);border-radius:6px;cursor:pointer">Show all ties</button></p>`;
  if(GR[sel]){const s=sumGroup(sel);
   el.innerHTML=`<h2>${esc(s.n.data.name)}</h2><p class="m">${s.n.depth===1?'Super-family':'Family in '+esc(s.n.parent.data.name)} · ${s.ms.length} members · ${Math.min(...s.ys)} to ${Math.max(...s.ys)}</p><p>${s.inner} ties inside and ${s.out} to other ${s.n.depth===1?'super-families':'families'}.${s.part.length?' Most tied to '+s.part.slice(0,3).map(([f,c])=>esc(f)+' ('+c+')').join(', ')+'.':' It has no outside ties in this sample.'}</p><h3>Members</h3><p>${s.ms.slice().sort((a,b)=>a.year-b.year).map(m=>esc(m.name)+' <span class="m">'+m.year+'</span>').join(', ')}</p>${s.outs.length?`<h3>Ties to other ${s.n.depth===1?'super-families':'families'}</h3><ul>${s.outs.map(([a,b,t,why])=>{const ia=s.set.has(a),me=byId[ia?a:b].data.name,o=byId[ia?b:a].data.name;return`<li><b>${esc(me)}</b> and <b>${esc(o)}</b>: ${esc(why)} <span class="m">(${TYPES[t].toLowerCase()})</span></li>`}).join('')}</ul>`:''}`+btn;
   document.getElementById('clr').addEventListener('click',()=>{sel=null;draw();side()});return}
  const n=byId[sel],d=n.data,ties=LINKS.filter(([a,b,t])=>on[t]&&(a===sel||b===sel));
- el.innerHTML=`<h2>${esc(d.name)}</h2><p class="m">${d.year} · ${esc(n.parent.data.name)} · ${esc(n.parent.parent.data.name)}</p><p>Materiality: ${MN[d.m]}${d.ended?'. No longer current.':'.'}</p><h3>${ties.length} ties shown</h3><ul>${ties.map(([a,b,t,why])=>`<li><b>${esc(byId[a===sel?b:a].data.name)}</b>: ${esc(why)} <span class="m">(${TYPES[t].toLowerCase()})</span></li>`).join('')||'<li>None in this sample.</li>'}</ul><p style="margin-top:12px"><button type="button" id="clr" style="font:14px Inter,sans-serif;min-height:40px;padding:0 14px;border:1px solid var(--acc);color:var(--acc);background:var(--bg);border-radius:6px;cursor:pointer">Show all ties</button></p>`;
+ el.innerHTML=`<h2>${esc(d.name)}</h2><p class="m">${d.year} · ${esc(n.parent.data.name)} · ${esc(n.parent.parent.data.name)}</p><p>Materiality: ${MN[d.m]}${d.ended?'. No longer current.':'.'} <a href="${SV.profile(SV.of(d.id))}" style="color:var(--acc)">Open profile</a></p><h3>${ties.length} ties shown</h3><ul>${ties.map(([a,b,t,why])=>`<li><b>${esc(byId[a===sel?b:a].data.name)}</b>: ${esc(why)} <span class="m">(${TYPES[t].toLowerCase()})</span></li>`).join('')||'<li>None in this sample.</li>'}</ul><p style="margin-top:12px"><button type="button" id="clr" style="font:14px Inter,sans-serif;min-height:40px;padding:0 14px;border:1px solid var(--acc);color:var(--acc);background:var(--bg);border-radius:6px;cursor:pointer">Show all ties</button></p>`;
  document.getElementById('clr').addEventListener('click',()=>{sel=null;draw();side()});
 }
 const tip=document.getElementById('tip'),fig=document.getElementById('fig');
@@ -133,7 +145,8 @@ const pick=t=>{const g=t.closest('.leaf, .grp');if(!g)return;sel=sel===g.dataset
 document.getElementById('svg').addEventListener('click',e=>pick(e.target));
 document.getElementById('svg').addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();pick(e.target)}});
 document.getElementById('tg').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const t=b.dataset.t;on[t]=!on[t];b.setAttribute('aria-pressed',String(on[t]));draw();side()});
-const ro=new ResizeObserver(draw);ro.observe(document.getElementById('fig'));side();
+const ro=new ResizeObserver(draw);ro.observe(document.getElementById('fig'));side();if(document.fonts)document.fonts.ready.then(()=>{laid=0;draw()});
+SV.finders.push(id=>{sel=id&&byId[id]?id:null;draw();side();return sel?svgEl.querySelector(`[data-id="${id}"]`):null});
 }
 </script>
 </body></html>

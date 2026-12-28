@@ -1,0 +1,30 @@
+<style>
+.sv{border-bottom:1px solid var(--rule,#d9dde0);font:15px/1.4 Inter,system-ui,sans-serif;background:var(--bg,#fff);position:relative;z-index:30}
+.sv-in{display:flex;flex-wrap:wrap;align-items:center;gap:4px 22px;padding:6px max(__GUTTER__,16px)}
+.sv a{color:var(--acc,#0b5d63);text-decoration:none}.sv a:hover{text-decoration:underline}
+.sv-in>a,.sv-menu>summary{display:inline-flex;align-items:center;min-height:44px}
+.sv-menu>summary{cursor:pointer;color:var(--acc,#0b5d63);list-style:none;gap:6px}.sv-menu>summary::-webkit-details-marker{display:none}
+.sv-menu>summary::after{content:"";width:7px;height:7px;border:solid currentColor;border-width:0 1.5px 1.5px 0;transform:translateY(-2px) rotate(45deg)}
+.sv-menu[open]>summary::after{transform:translateY(2px) rotate(225deg)}
+.sv-menu nav{position:absolute;left:0;right:0;top:100%;background:var(--bg,#fff);border-bottom:1px solid var(--ink,#14161a);padding:18px max(__GUTTER__,16px) 24px;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr));gap:18px 28px;max-height:80vh;overflow:auto}
+.sv-menu nav b{display:block;font-weight:600;font-size:14px;margin-bottom:2px}.sv-menu nav a{display:block;padding:5px 0}.sv-menu nav a[aria-current]{color:var(--ink,#14161a);font-weight:600}
+.sv-find{position:relative;margin-left:auto;flex:0 1 300px}.sv-find label{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.sv-find input{width:100%;min-height:42px;padding:0 12px;font:15px Inter,system-ui,sans-serif;color:var(--ink,#14161a);background:var(--bg,#fff);border:1px solid var(--mut,#5a6068);border-radius:6px}
+.sv-find ul{position:absolute;left:0;right:0;top:calc(100% + 4px);margin:0;padding:4px;list-style:none;background:var(--bg,#fff);border:1px solid var(--ink,#14161a);border-radius:8px;box-shadow:0 6px 22px rgba(0,0,0,.16);max-height:60vh;overflow:auto;z-index:60}
+.sv-find li{padding:8px 10px;border-radius:5px;cursor:pointer}.sv-find li small{display:block;font-size:13px;color:var(--mut,#5a6068)}.sv-find li[aria-selected=true],.sv-find li:hover{background:var(--tint,#f2f6f6)}
+.sv-find li.none{cursor:default;color:var(--mut,#5a6068);background:none}
+.sv-note{display:flex;flex-wrap:wrap;align-items:center;gap:2px 18px;padding:8px max(__GUTTER__,16px);background:var(--tint,#f2f6f6);border-bottom:1px solid var(--rule,#d9dde0);font:15px/1.4 Inter,system-ui,sans-serif;position:sticky;top:0;z-index:25}.sv-note[hidden]{display:none}
+.sv-note a,.sv-note button{color:var(--acc,#0b5d63);min-height:36px;display:inline-flex;align-items:center}.sv-note button{font:inherit;border:0;background:none;padding:0;cursor:pointer;text-decoration:underline}
+.sv a:focus-visible,.sv summary:focus-visible,.sv input:focus-visible,.sv-note a:focus-visible,.sv-note button:focus-visible,.sv-cby button:focus-visible{outline:2px solid var(--acc,#0b5d63);outline-offset:2px}
+.sv-cby{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-top:18px;font-size:14px}.sv-cby>span{color:var(--mut)}
+.sv-cby button{font:14px Inter,system-ui,sans-serif;min-height:40px;padding:0 13px;border:1px solid var(--rule);border-radius:20px;background:var(--bg);color:var(--ink);cursor:pointer}.sv-cby button[aria-pressed=true]{border-color:var(--acc);background:var(--acc);color:var(--bg)}
+.sv-pick{margin-top:18px}.sv-pick label{display:block;font-size:14px;color:var(--mut);margin-bottom:4px}.sv-pick select{width:100%;min-height:46px;font:16px Inter,system-ui,sans-serif;padding:0 10px;border:1px solid var(--acc);border-radius:6px;background:var(--bg);color:var(--ink)}
+body.sv-one section.band[id]:not(.sv-on),body.sv-one .nav{display:none}
+@media(max-width:700px){.sv-w{display:none}.sv-in{font-size:14.5px}.sv-find{flex:1 1 100%;margin-left:0;padding-bottom:4px}.sv-in{gap:0 18px}.sv-note{position:static}}
+</style>
+<div class="sv"><div class="sv-in"><a href="__ROOT__"><span class="sv-w">Sustainability&nbsp;</span>Scheme Visualizer</a><details class="sv-menu"><summary>All views</summary><nav aria-label="All views">__MENU__</nav></details><a href="__ROOT__schemes/">Schemes A to Z</a>
+<div class="sv-find"><label for="svq">Find a scheme</label><input id="svq" type="search" autocomplete="off" spellcheck="false" role="combobox" aria-expanded="false" aria-autocomplete="list" aria-controls="svl" placeholder="Find a scheme or issuer"><ul id="svl" role="listbox" aria-label="Matching schemes" hidden></ul></div></div></div>
+<div class="sv-note" id="svn" role="status" hidden></div>
+<script>
+__BARJS__
+</script>
