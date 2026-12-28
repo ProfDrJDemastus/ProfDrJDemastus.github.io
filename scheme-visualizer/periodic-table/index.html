@@ -122,9 +122,11 @@ const SV=(()=>{
  q.addEventListener('blur',()=>setTimeout(close,120));
 
  /* highlight one scheme in every chart on the page */
- function find(id,go){if(!BY[id])return;now=id;const on=finders.map(f=>f(id)).filter(Boolean),s=BY[id],n=$('svn');n.hidden=false;
+ function find(id,go,part){if(!BY[id])return;now=id;const on=finders.map(f=>f(id)).filter(Boolean),s=BY[id],n=$('svn');n.hidden=false;
   n.innerHTML=`<span><b>${esc(s.short)}</b> ${on.length?'is highlighted on this page.':'is not on this page, because it has no recorded link.'}</span><a href="${ROOT}schemes/?s=${id}">Open its profile</a><button type="button" id="svc">Clear</button>`;
-  $('svc').addEventListener('click',clear);const first=on.filter(e=>e.getClientRects&&e.getClientRects().length).sort((a,b)=>a.getBoundingClientRect().top-b.getBoundingClientRect().top)[0];if(go&&first)first.scrollIntoView({block:'center',behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})}
+  $('svc').addEventListener('click',clear);const first=on.filter(e=>e.getClientRects&&e.getClientRects().length).sort((a,b)=>a.getBoundingClientRect().top-b.getBoundingClientRect().top)[0];if(go&&first)first.scrollIntoView({block:'center',behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'});
+  // opened at one chart: bring the scheme into view there
+  const m=part&&[...on,...part.querySelectorAll(`[data-k="s:${id}"]`)].find(e=>part.contains(e)&&e.getClientRects().length);if(m){const b=m.getBoundingClientRect();if(b.top<60||b.bottom>innerHeight-20||b.left<0||b.right>innerWidth)m.scrollIntoView({block:'center',inline:'center'})}}
  function clear(){now=null;finders.forEach(f=>f(null));$('svn').hidden=true}
 
  /* color switch: every mark of a scheme uses --c-<id>, and text on it --o-<id> */
@@ -149,7 +151,7 @@ const SV=(()=>{
   sel.addEventListener('change',()=>{history.replaceState(null,'','#'+sel.value);show(sel.value)});small.addEventListener('change',set);addEventListener('hashchange',()=>{if(small.matches){set();const el=document.getElementById(location.hash.slice(1));if(el)el.scrollIntoView()}});set()}
 
  function start(){document.querySelectorAll('[data-cby]').forEach(c=>{c.innerHTML='<span>Color by</span>'+names.map(m=>`<button type="button" data-m="${m}">${esc(MODES[m].label)}</button>`).join('');c.addEventListener('click',e=>{const b=e.target.closest('button');if(b)color(b.dataset.m)})});
-  paintAll();plates();setTimeout(mid,60);const id=new URLSearchParams(location.search).get('s');if(id&&BY[id]&&finders.length)setTimeout(()=>find(id,!location.hash),350)}
+  paintAll();plates();setTimeout(mid,60);const id=new URLSearchParams(location.search).get('s');if(id&&BY[id]&&finders.length)setTimeout(()=>{const part=location.hash&&document.getElementById(location.hash.slice(1));find(id,!part,part)},350)}
  const menu=document.querySelector('.sv-menu');document.addEventListener('click',e=>{if(!e.target.closest('.sv-menu')||e.target.closest('.sv-menu nav a'))menu.open=false});document.addEventListener('keydown',e=>{if(e.key==='Escape')menu.open=false});
  paintAll();
  const api={onpick:null,ALL,BY,MODES,ROOT,finders,find,clear,color,start,esc,hits,on:f=>listeners.push(f),get mode(){return mode},get now(){return now},of:id=>VER[id]?VER[id][0]:id,rank:s=>BY[s.id].at[names.indexOf(mode)],profile:id=>`${ROOT}schemes/?s=${id}`};return api})();
