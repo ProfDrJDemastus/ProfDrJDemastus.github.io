@@ -66,7 +66,7 @@ The site itself is built from the tables in `source/`. When a code changes in th
 - **Add a scheme.** Add its search terms to `paper_queries.csv` and count again. If it passes the rule, add a row to `schemes.csv`, `governance.csv`, `issuers.csv` and `official.csv`, with a new id and an unused symbol. A new city also needs a row in `places.csv`.
 - **Add a link.** Add a row to `links.csv`. A scheme that had no link before also needs a row in `timeline_groups.csv`.
 - **Update an adoption figure.** Change the number, date and source in `adoption.csv`. `kind` is `current`, `running total` or `estimate`.
-- **Release a new version.** Change `version` and `released` in `about.json`. The citation on the landing page and `CITATION.cff` follow.
+- **Release a new version.** Change `version` and `released` in `about.json`. If the version has a DOI, put it in `doi`, without `https://doi.org/`. The citation on the landing page and `CITATION.cff` follow.
 
 Counts in the text come from the tables. Headlines that state a finding are typed by hand in the templates. `tools/claims.py` tests each one against the data.
 

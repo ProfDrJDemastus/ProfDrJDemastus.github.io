@@ -481,14 +481,16 @@ WORDS = ("Zero One Two Three Four Five Six Seven Eight Nine Ten Eleven Twelve Th
 def citation(about, counts):
     """Citation texts and tags for the landing page, and the CITATION.cff file."""
     a, year = about, about["released"][:4]
-    esc = markup.escape
-    apa = f"{a['family']}, {a['given'][0]}. ({year}). <i>{esc(a['title'])}</i> (Version {a['version']}) [Data set]. {a['url']}"
+    esc, doi = markup.escape, a.get("doi", "")
+    apa = (f"{a['family']}, {a['given'][0]}. ({year}). <i>{esc(a['title'])}</i> (Version {a['version']}) [Data set]. "
+           + (f"Zenodo. https://doi.org/{doi}" if doi else a["url"]))
     bib = (f"@misc{{{a['family'].lower()}{year}scheme,\n  author  = {{{a['family']}, {a['given']}}},\n  title   = {{{a['title']}}},\n"
-           f"  year    = {{{year}}},\n  version = {{{a['version']}}},\n  note    = {{Data set}},\n  url     = {{{a['url']}}}\n}}")
+           f"  year    = {{{year}}},\n  version = {{{a['version']}}},\n  note    = {{Data set}},\n" + (f"  doi     = {{{doi}}},\n" if doi else "") + f"  url     = {{{a['url']}}}\n}}")
     about_it = (f"{counts['SCHEMES']} sustainability schemes, standards and frameworks coded on ten traits, with {counts['LINKS']} sourced links "
                 f"between them, {counts['ADOPTION']} sourced adoption figures, the bodies behind each scheme and {counts['VIEWS']} interactive charts.")
     files = {"sustainability-scheme-codebook.xlsx": "Master workbook with the codebook, coding, links, makers and adoption figures",
-             "codebook.csv": "Definition and allowed values of every field", "schemes.csv": "One row per scheme with every coded trait", "links.csv": "One row per link between schemes, with source",
+             "codebook.csv": "Definition and allowed values of every field", "coding-guide.csv": "Definition and decision rule behind every code",
+             "schemes.csv": "One row per scheme with every coded trait", "links.csv": "One row per link between schemes, with source",
              "makers.csv": "Issuer, location and kinds of body behind each scheme", "adoption.csv": "Published user counts, with date and source",
              "use-by-country.csv": "Use by country for the schemes that publish it", "articles-by-year.csv": "Articles in OpenAlex that name each scheme, by year",
              "screening.csv": "Every scheme considered, with the decision and the reason", "open-questions.csv": "Codes that still need a decision or a source",
@@ -500,16 +502,18 @@ def citation(about, counts):
                         "identifier": f"https://orcid.org/{a['orcid']}", "affiliation": {"@type": "Organization", "name": a["affiliation"]}},
             "distribution": [{"@type": "DataDownload", "name": f, "description": d, "encodingFormat": kinds[Path(f).suffix],
                               "contentUrl": f"{a['url']}data/{f}"} for f, d in files.items()]}
+    if doi:
+        card["identifier"] = f"https://doi.org/{doi}"
     tags = {"citation_title": a["title"], "citation_author": f"{a['family']}, {a['given']}", "citation_author_institution": a["affiliation"],
             "citation_author_orcid": f"https://orcid.org/{a['orcid']}", "citation_publication_date": a["released"].replace("-", "/"),
-            "citation_public_url": a["url"]}
+            "citation_public_url": a["url"], **({"citation_doi": doi} if doi else {})}
     meta = "\n".join(f'<meta name="{k}" content="{esc(v)}">' for k, v in tags.items())
     meta += f'\n<script type="application/ld+json">{js(card)}</script>'
     q = json.dumps
     cff = "\n".join(["cff-version: 1.2.0", "message: If you use this dataset or its charts, please cite it as below.", "type: dataset",
                      f"title: {a['title']}", f"abstract: {q(about_it)}", "authors:", f"  - family-names: {a['family']}",
                      f"    given-names: {a['given']}", f"    orcid: {q('https://orcid.org/' + a['orcid'])}", f"    affiliation: {a['affiliation']}",
-                     f"version: {q(a['version'])}", f"date-released: {q(a['released'])}", f"url: {q(a['url'])}", "license: CC-BY-4.0", "keywords:"]
+                     f"version: {q(a['version'])}", f"date-released: {q(a['released'])}", f"url: {q(a['url'])}", *([f"doi: {doi}"] if doi else []), "license: CC-BY-4.0", "keywords:"]
                     + [f"  - {k}" for k in a["keywords"]]) + "\n"
     return {"__APA__": apa, "__BIBTEX__": esc(bib), "__CITE_META__": meta, "__ORCID__": a["orcid"], "__CODE_URL__": a["code"]}, cff
 
