@@ -1,0 +1,43 @@
+name: Scheme paper counts
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main, improvements]
+    paths:   # count again whenever the search terms or the script change
+      - "scheme-visualizer/build/source/paper_queries.csv"
+      - "scheme-visualizer/build/tools/paper_counts.py"
+      - ".github/workflows/scheme-paper-counts.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: site-data-sweeps
+  cancel-in-progress: false
+
+jobs:
+  count:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Count papers in OpenAlex
+        env:
+          OPENALEX_API_KEY: ${{ secrets.OPENALEX_API_KEY }}
+        run: python3 scheme-visualizer/build/tools/paper_counts.py
+
+      - name: Save results
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add scheme-visualizer/build/source/papers.csv scheme-visualizer/build/source/paper_checks.csv
+          if git diff --cached --quiet; then
+            echo "No changes to save."
+            exit 0
+          fi
+          git commit -m "Scheme paper counts $(date -u +%Y-%m-%d)"
+          git pull --rebase origin "${{ github.ref_name }}"
+          git push origin "HEAD:${{ github.ref_name }}"
