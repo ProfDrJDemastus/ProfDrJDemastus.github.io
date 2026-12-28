@@ -4,7 +4,10 @@
 Reads source/paper_queries.csv and writes
 
     source/papers.csv         scheme, year, papers
-    source/paper_checks.csv   scheme, total, and six random titles to judge the search terms by
+    source/paper_checks.csv   scheme, search terms, total, date, and six random titles to judge the terms by
+
+Schemes whose search terms have not changed keep their last count. Add --all to count
+every scheme again, for example once a year.
 
 It counts articles and reviews from 1990 whose title or abstract matches the search
 terms. Runs from .github/workflows/scheme-paper-counts.yml. Standard library only.
@@ -59,8 +62,18 @@ def main():
         sys.exit("OPENALEX_API_KEY is not set.")
     with open(SRC / "paper_queries.csv", newline="", encoding="utf-8") as f:
         queries = list(csv.DictReader(f))
-    counts, checks, failed = [], [], []
+    def old(name):
+        return list(csv.DictReader(open(SRC / name, newline="", encoding="utf-8"))) if (SRC / name).exists() else []
+
+    keep = {} if "--all" in sys.argv else {r["id"]: r for r in old("paper_checks.csv") if r.get("query")}
+    years_kept = old("papers.csv")
+    counts, checks, failed, today = [], [], [], time.strftime("%Y-%m-%d", time.gmtime())
     for n, r in enumerate(queries, 1):
+        last = keep.get(r["id"])
+        if last and last["query"] == r["query"]:
+            counts += [(y["id"], y["year"], y["papers"]) for y in years_kept if y["id"] == r["id"]]
+            checks.append((r["id"], r["query"], last["total"], last["counted"], last["six_random_titles"]))
+            continue
         found = {"filter": f"title_and_abstract.search:{r['query']},type:article|review,from_publication_date:1990-01-01"}
         try:
             years = get({**found, "group_by": "publication_year", "per_page": 200})
@@ -73,10 +86,10 @@ def main():
             continue
         per_year = sorted((int(g["key"]), g["count"]) for g in years["group_by"] if str(g["key"]).isdigit())
         counts += [(r["id"], y, c) for y, c in per_year if c]
-        checks.append((r["id"], sum(c for _, c in per_year), " | ".join(f"{t['display_name']} ({t['publication_year']})" for t in titles["results"])))
+        checks.append((r["id"], r["query"], sum(c for _, c in per_year), today, " | ".join(f"{t['display_name']} ({t['publication_year']})" for t in titles["results"])))
         time.sleep(0.12)
     write("papers.csv", ["id", "year", "papers"], counts)
-    write("paper_checks.csv", ["id", "total", "six_random_titles"], checks)
+    write("paper_checks.csv", ["id", "query", "total", "counted", "six_random_titles"], checks)
     print(f"Counted {len(checks)} of {len(queries)} schemes. Failed: {', '.join(failed) or 'none'}.")
     if len(checks) < 0.9 * len(queries):
         sys.exit("Too many are missing.")
