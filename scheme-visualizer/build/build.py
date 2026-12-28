@@ -18,6 +18,7 @@ from pathlib import Path
 
 import numpy as np
 from scipy.cluster.hierarchy import leaves_list, linkage
+from scipy.stats import fisher_exact
 
 HERE = Path(__file__).resolve().parent
 SRC, TPL, SITE = HERE / "source", HERE / "templates", HERE.parent
@@ -634,6 +635,9 @@ def main():
             "__VIEWS__": WORDS[n_views] if n_views < len(WORDS) else str(n_views)}
     fill.update({f"__N_{k}__": f"{v:,}" for k, v in counts.items()})
     fill["__N_LASTYEAR__"] = about["released"][:4]
+    # do threshold-based schemes have civil society behind them more often than schemes with another stated basis?
+    civil = lambda codes: Counter(behind[s["id"]]["civil_society"] == "yes" for s in schemes if s["materiality"] in codes)
+    fill["__LIMITS_P__"] = f"{fisher_exact([[civil(c)[True], civil(c)[False]] for c in ('T', 'FID')])[1]:.3f}".lstrip("0")
     fill.update(cite)
     bar = (TPL / "bar.html").read_text(encoding="utf-8").replace("__BARJS__", (TPL / "bar.js").read_text(encoding="utf-8"))
     bar = bar.replace("__MODES__", js(modes)).replace("__INDEX__", js(index)).replace("__VERSION_OF__", js(version_of))
