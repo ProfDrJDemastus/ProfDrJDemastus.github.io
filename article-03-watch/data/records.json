@@ -1,5 +1,29 @@
 [
  {
+  "id": "W7253959147",
+  "doi": "10.1108/srj-09-2025-1001",
+  "title": "Symbolic versus substantive corporate ESG engagement: a financial economics framework for distinguishing rhetoric from reality",
+  "authors": [
+   "Saurabh Ahluwalia",
+   "Douglas Edward Thomas"
+  ],
+  "journal": "Social Responsibility Journal",
+  "journal_id": "srj",
+  "year": 2026,
+  "published": "2026-12-22",
+  "type": "article",
+  "language": "en",
+  "stream": "adjacent",
+  "terms": {
+   "adjacent": [
+    "greenwashing"
+   ]
+  },
+  "has_abstract": true,
+  "mentions_sustainability": true,
+  "first_seen": "2026-12-28"
+ },
+ {
   "id": "W7252942892",
   "doi": "10.1108/sampj-01-2026-0112",
   "title": "From symbolic decoupling to substantive coupling: semantic alignment between bank sustainability reports and sustainable finance standards",
@@ -131,7 +155,7 @@
    "Nicolás Cattaneo",
    "Paal Krokene",
    "Marta Vergarechea",
-   "Rasmus Astrup"
+   "Rasmus Andreas Astrup"
   ],
   "journal": "Journal of Environmental Management",
   "journal_id": "jem",
@@ -615,7 +639,7 @@
   "title": "The Recycling Illusion: How the Mobius Loop Fuels Greenwashing",
   "authors": [
    "Micael‐Lee Johnstone",
-   "J. W. Williams",
+   "Janine L. Williams",
    "Nicholas Jeremy Ashill",
    "Aaron Gazley"
   ],
@@ -663,7 +687,7 @@
   "doi": "10.1002/bse.71736",
   "title": "Greenwashing or Sustainability Misalignment? Analysing Organisational, Workplace and Real Estate Strategies Through an Iceberg Lens",
   "authors": [
-   "O. Oladiran",
+   "Olayiwola Oladiran",
    "P. Hallam",
    "Shilpa Taneja",
    "Henrie Westlake",
@@ -1759,6 +1783,31 @@
   "first_seen": "2026-11-17"
  },
  {
+  "id": "W7196962163",
+  "doi": "10.1007/s10098-026-03472-1",
+  "title": "Does reusable actually contribute to lower GHG emissions? Evidence from food delivery packaging in South Korea",
+  "authors": [
+   "Dahye Yang",
+   "Haneol Jang",
+   "Hyemin Park"
+  ],
+  "journal": "Clean Technologies and Environmental Policy",
+  "journal_id": "ctep",
+  "year": 2026,
+  "published": "2026-08-07",
+  "type": "article",
+  "language": "en",
+  "stream": "adjacent",
+  "terms": {
+   "adjacent": [
+    "greenwashing"
+   ]
+  },
+  "has_abstract": false,
+  "mentions_sustainability": false,
+  "first_seen": "2026-11-17"
+ },
+ {
   "id": "W7201841145",
   "doi": "10.1002/csr.70904",
   "title": "How Government Environmental Targets Shape Firms' Environmental Disclosure Strategy: Evidence From LLM ‐Based Textual Analysis",
@@ -1792,7 +1841,7 @@
    "Premaratne Samaranayake",
    "Muhammad Salman Asif",
    "Richard Yang",
-   "Pauline Ross",
+   "Pauline Mary Ross",
    "Abdul Babar"
   ],
   "journal": "Business Strategy and the Environment",
@@ -1864,31 +1913,6 @@
   "first_seen": "2026-11-17"
  },
  {
-  "id": "W7196962163",
-  "doi": "10.1007/s10098-026-03472-1",
-  "title": "Does reusable actually contribute to lower GHG emissions? Evidence from food delivery packaging in South Korea",
-  "authors": [
-   "Dahye Yang",
-   "Haneol Jang",
-   "HyeMin Park"
-  ],
-  "journal": "Clean Technologies and Environmental Policy",
-  "journal_id": "ctep",
-  "year": 2026,
-  "published": "2026-08-01",
-  "type": "article",
-  "language": "en",
-  "stream": "adjacent",
-  "terms": {
-   "adjacent": [
-    "greenwashing"
-   ]
-  },
-  "has_abstract": false,
-  "mentions_sustainability": false,
-  "first_seen": "2026-11-17"
- },
- {
   "id": "W7202100290",
   "doi": "10.1016/j.jclepro.2026.149167",
   "title": "Life cycle assessment of the Mekong Delta rice supply chain: emission inventory and mitigation pathways toward food security synergies",
@@ -1947,7 +1971,7 @@
   "authors": [
    "John B. Thøgersen",
    "Lucía Romero‐Verdú",
-   "Anne O. Peschel"
+   "Anne Odile Peschel"
   ],
   "journal": "Business Strategy and the Environment",
   "journal_id": "bse",
@@ -2076,7 +2100,7 @@
   "authors": [
    "Miguel Pombinho",
    "Ana Fialho",
-   "Andreia Dionísio"
+   "Andreia Teixeira Marques Dionísio"
   ],
   "journal": "Business Strategy and the Environment",
   "journal_id": "bse",
@@ -3854,7 +3878,7 @@
   "title": "Beyond Greenwashing: Impact of Circular Economy Practices on Green Collaborative Practices and Sustainable Supply Chain Integration Through Green Value Co‐Creation",
   "authors": [
    "Adriana Santos",
-   "Arnaldo F. Matos Coelho",
+   "Arnaldo Coelho",
    "Maria Elisabete Duarte Neves"
   ],
   "journal": "Business Strategy and the Environment",
@@ -3908,7 +3932,7 @@
    "Gen‐Fu Feng",
    "Lawrence Loh",
    "Xiaoyan Niu",
-   "Chun Ping Chang"
+   "Chun‐Ping Chang"
   ],
   "journal": "Business Strategy and the Environment",
   "journal_id": "bse",
@@ -5644,7 +5668,7 @@
   "doi": "10.1016/j.jclepro.2025.145965",
   "title": "Determining the potential global sustainability outcomes of three Business-as-Usual scenarios 2016–2050 from a Doughnut model perspective",
   "authors": [
-   "Jason Phillips"
+   "Jason Joe Phillips"
   ],
   "journal": "Journal of Cleaner Production",
   "journal_id": "jclp",
@@ -6103,7 +6127,7 @@
   "authors": [
    "Halit Keskin",
    "Ekrem Tatoğlu",
-   "Ali E. Akgün",
+   "Ali Ekber Akgün",
    "Emel Esen",
    "Esin Salt"
   ],
@@ -6538,7 +6562,7 @@
   "authors": [
    "Rosella Carè",
    "Massimiliano Cerciello",
-   "R. Fatima",
+   "Rabia Fatima",
    "Simone Taddeo"
   ],
   "journal": "Journal of Environmental Management",
@@ -8622,7 +8646,7 @@
    "Cristina G. Lima",
    "João C. Campos",
    "Adrián Regos",
-   "João P. Honrado",
+   "João Pradinho Honrado",
    "Paulo M. Fernandes",
    "Teresa R. Freitas",
    "João A. Santos",
@@ -9043,7 +9067,7 @@
   "title": "Transparency of sustainability disclosures among luxury and mass-market fashion brands: Longitudinal approach",
   "authors": [
    "Iva M Jestratijevic",
-   "James Uanhoro",
+   "James Ohisei Uanhoro",
    "Md. Rafiqul Islam Rana"
   ],
   "journal": "Journal of Cleaner Production",
@@ -10466,7 +10490,7 @@
   "authors": [
    "Fan Xia",
    "Jiaying Chen",
-   "Xue Zhi Yang",
+   "Xue Yang",
    "Xiaoliang Li",
    "Bing Zhang"
   ],
@@ -13174,7 +13198,7 @@
   "title": "Insights on the United Nations Sustainable Development Goals scope: Are they aligned with a ‘strong’ sustainable development?",
   "authors": [
    "Biagio F. Giannetti",
-   "Feni Agostinho",
+   "Feni Dalano Roosevelt Agostinho",
    "C.M.V.B. Almeida",
    "Gengyuan Liu",
    "Luis E.V. Contreras",
@@ -14423,7 +14447,8 @@
   },
   "has_abstract": false,
   "mentions_sustainability": true,
-  "first_seen": "2026-11-17"
+  "first_seen": "2026-11-17",
+  "missing_since": "2026-12-28"
  },
  {
   "id": "W2565312388",
@@ -15585,7 +15610,7 @@
   "journal": "Corporate Social Responsibility and Environmental Management",
   "journal_id": "csrem",
   "year": 2010,
-  "published": "2010-03-01",
+  "published": "2010-03-21",
   "type": "article",
   "language": "en",
   "stream": "adjacent",
