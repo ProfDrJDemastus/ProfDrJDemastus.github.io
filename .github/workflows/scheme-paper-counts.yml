@@ -1,13 +1,9 @@
 name: Scheme paper counts
 
+# Start it by hand from the Actions tab after changing the search terms.
+# Then run build.py, because the pages use the new counts only after a build.
 on:
   workflow_dispatch:
-  push:
-    branches: [main, improvements]
-    paths:   # count again whenever the search terms or the script change
-      - "scheme-visualizer/build/source/paper_queries.csv"
-      - "scheme-visualizer/build/tools/paper_counts.py"
-      - ".github/workflows/scheme-paper-counts.yml"
 
 permissions:
   contents: write

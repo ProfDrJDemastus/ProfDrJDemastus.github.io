@@ -80,7 +80,7 @@ Counts in the text come from the tables. Headlines that state a finding are type
 
 - `python3 tools/check.py` opens every page at desktop and phone width, in light and dark mode. It reports script errors, sideways scrolling, broken links, a search box that finds nothing and claims that no longer hold.
 - `python3 tools/thumbs.py` retakes the preview pictures on the landing page, the link preview and the phone icon.
-- `python3 tools/paper_counts.py` counts the articles. It runs as a GitHub Action when `paper_queries.csv` changes and needs an OpenAlex key.
+- `python3 tools/paper_counts.py` counts the articles and needs an OpenAlex key. The GitHub Action "Scheme paper counts" runs it when started by hand. Run `build.py` afterward.
 - `tools/map.mjs` redraws the base maps. It is needed only when the shape or extent of a map should change.
 
 `check.py` and `thumbs.py` need Playwright (`playwright install chromium`).
