@@ -56,7 +56,7 @@ Schemes in `studied.csv` marked "Kept from version 1.0" meet none of the three. 
 
 ## The codebook workbook
 
-`../data/sustainability-scheme-codebook.xlsx` is a copy of the master codebook sheet, exported on 28 December 2026. `codebook.csv` and `references.csv` in the same folder hold its first two tabs as plain text. The build does not touch these three files.
+`../data/sustainability-scheme-codebook.xlsx` is a copy of the master codebook sheet, exported on 28 December 2026. It has ten tabs: Codebook, Coding guide, References, Scheme coding, Links, Makers, Adoption, Use by country, Open questions and Screening. `codebook.csv` and `references.csv` in the same folder hold two of them as plain text. The build does not touch these three files. On the export date the codes, makers, links and figures were the same in the workbook and in `source/`. Some notes in the workbook are longer, because they keep working remarks.
 
 The site itself is built from the tables in `source/`. When a code changes in the master sheet, change it in `source/` too and export the workbook again.
 
